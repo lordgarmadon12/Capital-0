@@ -972,6 +972,116 @@ label.cAnswer:not(.radio),.cTool label.grow:not(.radio){display:flex;margin-top:
 @media(max-width:730px){.cPreview .cText .actions{display:none}}
 .cPhone{display:none}
 @media(max-width:730px){.cPhone{display:block}.cPhone button{width:100%}}
+/* Academia · nivel de lectura, glosario y casos */
+.c4{--accent:#aa3152;--light:#ffe2ea}
+@media(min-width:1121px){
+ .cGrid{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+ .cDesc{padding:16px}
+ .cDesc .grow{gap:4px;font-size:13px}
+ .cDesc h3{font-size:21px}
+ .cGrid .cArt span{left:10px;top:9px;font-size:10px}
+ .cGrid .cPixels svg{width:66px}
+}
+.edtitle .btn.plain{margin-left:auto;color:var(--blue);padding:6px 10px;background:#e5edff;border-radius:10px;min-height:40px}
+.deep{margin:14px 0 20px}
+.terms,.rLink,.deep summary,.caseLine,.qGraph>div{display:flex;align-items:center;gap:10px}
+.terms{flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.terms .btn.plain{padding:7px 13px;background:white;border:1px solid var(--line);border-radius:12px;color:var(--accent);min-height:44px}
+.deep details,.qGraph,.wordMain{border:1px solid var(--line);background:white;border-radius:16px;margin-bottom:10px;padding:0 19px}
+.deep summary{justify-content:space-between;border:none;min-height:50px;font-size:17px;padding:14px 0}
+.deep summary small{margin:3px 0 0;font-weight:400}
+.deep details[open]{border-color:var(--accent)}
+.lessonText,.curve .chart{padding:0 0 10px}
+.lessonText p{max-width:70ch;color:#344666;font-size:16.5px;line-height:1.65;margin:0 0 14px}
+.lessonText h3{margin:20px 0 10px}
+.eq,.rEquation{padding:16px 19px;border-radius:13px;background:var(--light);color:var(--accent);font-weight:700;line-height:1.55}
+.curve label.grow{display:flex;gap:10px;flex-wrap:wrap}
+.curve input[type=range]{min-height:40px}
+.curve .points{flex-wrap:wrap}
+.curve .chart,.curve .points button{min-width:0}
+#wordFind{display:block;border-radius:10px;border:1px solid #b2bfd5;padding:13px;width:100%;margin:8px auto 15px}
+#wordList>div{padding:12px 0;border-bottom:1px solid var(--line)}
+#wordList p,.wordMain p{margin:6px 0}
+.wordMain{padding:18px;background:#eaf1ff;margin-top:18px}
+.qGraph{background:#eff4ff;padding:14px 20px;margin-bottom:18px}
+.qGraph>div{font-size:14px;margin:11px 0;justify-content:space-between}
+.qGraph span{width:29%}
+.qGraph strong{min-width:65px;text-align:right}
+.qGraph div>div{flex:1;height:13px;background:#dae5ff;border-radius:6px;overflow:hidden}
+.qGraph i{display:block;height:100%;background:#3054ec}
+.qGraph>div:nth-child(2) i{background:#09816a}
+.qGraph>div:nth-child(3) i{background:#834bbe}
+.rLink{color:var(--blue);font-weight:650;justify-content:center;background:#eaf0ff;border:1px solid #cad9fe;border-radius:12px;padding:13px;margin:8px auto 14px;max-width:630px}
+.raise .wrap{max-width:1010px}
+.raise .rHero{position:relative;overflow:hidden;isolation:isolate;border-radius:26px;background:#e4f1ff}
+.raise .rHero .edcopy{padding:clamp(32px,5vw,70px)}
+.rHero .edcopy p{margin:18px 0 26px;font-size:19px}
+.raise h1{font-size:clamp(32px,4vw,52px);margin:8px 0 24px}
+.raise .rHero h1{font-size:clamp(40px,5.3vw,74px);letter-spacing:-.06em;line-height:1.03}
+.rHero h1 span,.rAmount{color:var(--blue)}
+.caseLine{margin:15px 0 20px;color:var(--blue)}
+.caseLine small{margin:0}
+.raise .panel{padding:clamp(18px,2.3vw,30px)}
+.raise .dchoice{padding:14px}
+.raise .dchoice span{font-size:15px}
+.raiseBars .grow{margin:18px 0 7px;flex-wrap:wrap;gap:6px}
+.rTrack{position:relative;background:#dce7fb;height:20px;border-radius:6px;overflow:hidden}
+.rTrack i:first-child{display:block;height:100%;background:#2650f7}
+.raiseBars>div:nth-child(2) .rTrack i:first-child{background:#e66d32}
+.rTrack i+i{position:absolute;height:100%;border-left:2px dashed white;left:87.72%;top:0}
+.rEquation{margin:15px 0;background:#edf2ff;color:#1841c9}
+.rAmount{font-size:36px;font-weight:750;letter-spacing:-.04em}
+.reserve{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;gap:6px;margin-top:20px}
+.reserve strong{font-size:14px}
+.reserve div>div{height:98px;border-radius:7px;overflow:hidden;display:flex;align-items:flex-end;background:#edf2ff;margin-top:6px}
+.reserve i{display:block;width:100%;background:#1f54ed}
+.reserve>div:last-child i{background:#008365}
+.rSummary .edfilters{gap:7px}
+.rSummary .edfilters button{padding-inline:9px}
+.transfer{max-width:690px;margin:auto}
+.transfer>.pixel{float:right}
+@media(max-width:700px){
+ .raise .rHero{padding-bottom:135px}
+ .raise .rHero .edcopy{padding:24px 20px 0}
+ .rHero .edcopy p{font-size:16px;margin:14px 0 18px}
+ .raise .rHero h1{font-size:clamp(34px,9vw,46px)}
+ .raise .rHero .btn{font-size:14px;padding-inline:10px}
+ .edtitle{gap:8px}
+ .edtitle .btn.plain{margin:0;order:3}
+ .edtitle .btn.plain svg{display:none}
+ .reserve strong{font-size:12px}
+ .caseLine{font-size:14px;gap:5px;flex-wrap:wrap}
+ .caseLine small{font-size:12px}
+ .cTest .qGraph{padding:8px}
+ .cTest .qGraph>div{gap:4px;font-size:12px}
+ .curve .legend{flex-wrap:wrap}
+ .foot{flex-wrap:wrap}
+}
+@media(max-width:380px){
+ .reserve{gap:3px}
+ .reserve strong{font-size:11px}
+ .edtitle .btn.plain{font-size:12px;padding:4px 6px}
+ .cReading .terms .btn{font-size:13px}
+ .deep details{padding:0 13px}
+ .raise .edfilters button{padding-inline:10px}
+}
+
+@media(min-width:1000px){
+ .work.raise{padding-top:14px}
+ .raise .caseLine{margin:6px 0}
+ .raise h1{margin:6px 0 15px;font-size:clamp(38px,3.5vw,48px)}
+ .raise .panel{padding:22px}
+ .raise .panel p{margin:10px 0}
+ .raise .actions{margin-top:14px}
+ .raise .rHero{margin-top:18px}
+ .raise .rHero h1{font-size:clamp(48px,5vw,74px)}
+}
+@media(min-width:1000px) and (max-height:800px){
+ .raise .reserve div>div{max-height:84px}
+ .raise .panel{padding:16px 20px}
+ .raise .panel p{margin:7px 0}
+ .raise .edfilters{margin:8px 0}
+}
 </style>
 </head>
 <body>
@@ -3169,6 +3279,372 @@ function chart(series,labels,id){
 }
 
 return {money,pct,escapeHtml,icon,button,tag,row,tip,line,mark,logo,pixel,shell,tabs,chart};})();
+modules["case.js"]=(()=>{
+const {icon,pixel,button,money,pct} = modules["ui.js"];
+// All monetary values and price paths below are classroom scenarios.
+let step=0,decision=0,rate=8,answer=-1
+function project(x,option){
+ const income=1050000,cost=1000000+10000*x
+ const trim=Math.max(0,cost-income)*[0,1,.5][option]
+ const margin=income-cost+trim,remaining=120000+3*Math.min(margin,0)
+ return {cost,trim,margin,remaining,extra:3*Math.max(0,margin),power:(income/cost-1)*100}
+}
+const action=(name,id,primary)=>button(name,'story:'+id,primary?'primary':'outline')
+function bars(t){
+ return `<div class="raiseBars">${[['Sueldo líquido',1050000],['Misma canasta',t.cost]].map(([k,v])=>`<div><div class="grow"><b>${k}</b><strong>${money(v)}</strong></div><div class="rTrack"><i style="width:${v/11400}%"></i><i></i></div></div>`).join('')}<small>La línea marca el millón de pesos inicial. Ambas barras parten de cero.</small></div>`
+}
+function compare(){
+ const t=project(rate,decision)
+ const options=['Mantener la compra','Recortar el gasto','Combinar ambas']
+ return `<div class="duo"><section class="panel">
+ <h2>Una canasta, tres meses</h2><p>El ingreso se mantiene en $1.050.000. Cambia el alza de precios respecto del mes base. El nuevo precio se repite tres meses, sin nuevas alzas.</p>
+ <div class="edfilters">${[3,8,12].map(x=>`<button aria-pressed="${rate===x}" data-do="story:${x+10}">+${x} %</button>`).join('')}</div>${bars(t)}
+ <p>Si hay déficit, puedes gastar parte de tu fondo, ajustar la compra o repartir el esfuerzo en mitades.</p></section>
+ <section class="panel rSummary"><div class="tag">${icon('Wallet',16)} Reserva inicial · $120.000</div><h2>${options[decision]}</h2>
+ <div class="edfilters">${['Fondo','Recorte','Mitad y mitad'].map((s,k)=>`<button data-do="story:${k+30}" aria-pressed="${decision===k}">${s}</button>`).join('')}</div>
+ <small>Reserva después de tres meses</small>
+ <div class="rAmount">${money(Math.max(0,t.remaining))}</div>
+ <div class="reserve">${[0,1,2,3].map(k=>`<div><strong>${money(Math.max(0,120000+k*Math.min(0,t.margin)))}</strong><div><i style="height:${Math.max(0,100*(120000+k*Math.min(0,t.margin))/120000)}%"></i></div><small>${k?'Mes '+k:'Inicio'}</small></div>`).join('')}</div>
+ <p>${t.extra?'Sobran '+money(t.extra)+' en tres meses. Los dejamos fuera del fondo para comparar.':t.remaining<0?'La reserva se agota. Quedan '+money(-t.remaining)+' sin cubrir incluso tras recortar '+money(t.trim)+' al mes. Prueba otra estrategia.':t.trim?'El gasto baja '+money(t.trim)+' al mes. ¿Qué compra postergarías y a quién afecta?':'Conservas todas tus compras. ¿Qué pasa si además llega una urgencia?'}</p>
+ </section></div>`
+}
+function casePage(){
+ const t=project(8,decision)
+ const content=[
+ `<section class="rHero"><div class="edScene"></div><div class="edcopy"><div class="kicker">Caso de aula · Santiago</div><h1>El sueldo subió<br>en <span>$50.000.</span></h1><p>Antes, Antonia recibía $1.000.000 líquidos y gastaba justo eso. Hoy recibe $1.050.000.</p>${action('Ver qué puede comprar',1,true)}</div></section>`,
+ `<h1>Con un aumento, le faltan $30.000.</h1><div class="duo"><section class="panel"><div class="tag">${icon('ShoppingCart',16)} El mes siguiente</div><h2>Los precios cambiaron</h2><p>Su ingreso subió 5 %. Los mismos bienes y servicios que antes costaban un millón ahora cuestan 8 % más.</p>${bars(t)}<div class="rEquation">1,05 ÷ 1,08 − 1 ≈ −2,78 %</div><small>Eso es lo que perdió en poder de compra. El 8 % es un supuesto sobre su canasta personal.</small></section>
+ <section class="panel"><h2>¿Qué protegerías?</h2><p>Antonia tiene $120.000 de reserva. Decide cómo resolver el déficit durante tres meses.</p>
+ ${['Mantener las compras','Cuidar la reserva','Repartir el esfuerzo'].map((v,i)=>`<button class="dchoice" data-do="story:${i+2}"><strong>${v} ${icon('ArrowRight',18)}</strong><span>${['Usa $30.000 del fondo cada mes.','Recorta $30.000 al mes de gastos ajustables.','Recorta $15.000 y usa $15.000 del fondo.'][i]}</span></button>`).join('')}</section></div>`,
+ `<h1>¿Qué cambia en tres meses?</h1>${compare()}<div class="actions">${action('Probar otro caso',5,true)}<a class="btn outline" href="#clase-2-1">Estudiar poder adquisitivo</a></div>`,
+ `<h1>Cambia la pregunta</h1><section class="panel transfer">${pixel('basket',62)}<h2>Un presupuesto de colaciones</h2><p>Antes tenías $20.000 y cada colación costaba $2.000. Hoy recibes $22.000 y cada una cuesta $2.200. ¿Cuántas colaciones completas puedes comprar?</p><div class="edanswers">${[9,10,11].map((n,i)=>`<button class="choice" data-do="story:${i+40}" aria-pressed="${i===answer}">${n} colaciones</button>`).join('')}</div>
+ <p role="status">${answer<0?'':answer===1?'Exacto. El ingreso y el precio subieron el mismo 10 %. Siguen alcanzando diez.':'Compara $22.000 con el precio nuevo de $2.200 por unidad. Vuelve a intentarlo.'}</p>
+ <div class="actions"><a class="btn primary" href="#academia">Explorar la Academia ${icon('ArrowRight',18)}</a><a class="btn outline" href="#vida">Jugar mi año</a></div></section>`
+ ][step]
+ return `<div class="work raise"><div class="wrap"><div class="grow"><a class="textlink" href="#inicio">${icon('ArrowLeft',16)} Inicio</a>${button('Reiniciar caso','story:0','plain','RotateCcw')}</div><div class="grow caseLine"><b>El aumento · ${step+1}/4</b><small>Simulación · CLP ficticios</small></div>${content}
+ <div class="actions">${step?button('Volver','story:99','plain','ArrowLeft'):''}<a class="textlink" href="#demo">Demo del notebook ${icon('ArrowRight',15)}</a></div></div></div>`
+}
+function caseAct(k,render){
+ const prev=step
+ if(k===0){step=0;rate=8;answer=-1;decision=0}
+ else if(k===99)step=Math.max(0,step-1)
+ else if(k===1)step=1
+ else if(k>=2&&k<=4){decision=k-2;step=2;rate=8}
+ else if(k===5){step=3;answer=-1}
+ else if([13,18,22].includes(k))rate=k-10
+ else if([30,31,32].includes(k))decision=k-30
+ else if([40,41,42].includes(k))answer=k-40
+ render(prev!==step)
+ if(step===prev)document.querySelector('[data-do="story:'+k+'"]')?.focus({preventScroll:true})
+}
+
+return {project,casePage,caseAct};})();
+modules["studio.js"]=(()=>{
+const {icon,money,pct,chart,button} = modules["ui.js"];
+const words=`Acción|Parte de la propiedad de una empresa. Puede dar derecho a voto y a recibir dividendos según su clase.
+Ahorro|Parte del ingreso que conservas para usarla después. Puede tener una meta o servir para una emergencia.
+AFP|Administradora de Fondos de Pensiones. Gestiona fondos previsionales y cobra una comisión por sus servicios.
+Bono|Título de deuda. El emisor se compromete a pagar según un contrato y existe riesgo de incumplimiento.
+CAE|Carga Anual Equivalente. Expresa el costo de un crédito en porcentaje anual. Compara ofertas de igual monto, plazo y condiciones.
+Capital|Monto inicial que se invierte o presta. Se distingue del interés que genera.
+Capitalización bursátil|Valor de mercado de las acciones en circulación. Para una sola clase, multiplica su cantidad por el precio unitario.
+Cartera|Conjunto de inversiones y efectivo que mantienes. Sus pesos determinan cuánto influye cada posición.
+Comisión|Cargo por un servicio. Puede ser fijo o depender del monto de una operación.
+Correlación|Medida de cuánto tienden a moverse juntas dos variables. Puede cambiar y no prueba causalidad.
+Costo de oportunidad|Valor de la mejor alternativa a la que renuncias cuando eliges.
+Cotización previsional|Aporte destinado a seguridad social. Su base y quién lo paga dependen de las reglas del aporte.
+Crédito|Acceso a dinero o bienes hoy a cambio de pagos futuros, normalmente con intereses o cargos.
+CTC|Costo Total del Crédito. Total en dinero que pagarás por el financiamiento según la cotización.
+Cupón|Interés que paga un bono según sus condiciones. El rendimiento de quien lo compra también depende del precio.
+Déficit|Dinero que falta cuando los gastos superan a los ingresos de un período.
+Deflación|Caída sostenida y general del nivel de precios.
+Desinflación|Disminución de la tasa de inflación. Si sigue siendo positiva, los precios continúan subiendo más lentamente.
+Diversificación|Repartir la exposición entre riesgos distintos. Reduce algunos riesgos y deja otros presentes.
+Dividendo|Distribución a los accionistas de una empresa. Puede variar o no producirse.
+ETF|Fondo cuyas cuotas se negocian en bolsa. Revisa sus componentes, política y costos.
+Flujo de caja|Entradas y salidas de efectivo ordenadas por fecha. Permite detectar si el dinero llega a tiempo.
+Fondo de emergencia|Reserva de acceso rápido para gastos urgentes o caídas de ingreso.
+Horizonte|Tiempo hasta que necesitas disponer de los recursos.
+Índice|Medida calculada con reglas definidas. Un índice bursátil permite seguir una selección de valores.
+Inflación|Aumento general del nivel de precios. En Chile se suele medir por la variación del IPC.
+Interés compuesto|Interés calculado sobre el capital y los intereses que ya se capitalizaron.
+Interés simple|Interés calculado sobre el capital inicial durante los períodos de un ejemplo sin cambios de capital.
+IPC|Índice de Precios al Consumidor. En Chile lo calcula el INE con una canasta representativa.
+Liquidez|Facilidad para disponer de dinero a tiempo sin sacrificar mucho valor.
+Margen operacional|Resultado operacional dividido por ventas. Mide lo que queda después de los costos y gastos operacionales.
+Mercado secundario|Espacio de compraventa de valores emitidos con anterioridad entre inversionistas.
+Patrimonio|Valor de tus activos menos lo que debes, a una fecha determinada.
+Phishing|Suplantación para engañar a una persona y obtener datos, dinero o acceso. Verifica por una vía independiente.
+Poder adquisitivo|Cantidad de bienes y servicios que puedes comprar con un monto de dinero.
+Punto base|Una centésima de punto porcentual. Pasar del 3 % al 4 % son 100 puntos base.
+Renta fija|Instrumentos de deuda con reglas de pago establecidas. El valor de mercado puede cambiar.
+Rentabilidad nominal|Cambio porcentual del valor, considerando los cobros del período, antes de descontar inflación.
+Rentabilidad real|Variación de poder de compra. Divide uno más el retorno nominal por uno más la inflación y resta uno.
+Riesgo cambiario|Posibilidad de que una variación del tipo de cambio altere el resultado en tu moneda.
+Sesgo de confirmación|Tendencia a buscar o aceptar con mayor facilidad la evidencia favorable a lo que ya creemos.
+Sueldo bruto|Remuneración antes de efectuar los descuentos correspondientes.
+Sueldo líquido|Monto que queda por recibir después de los descuentos.
+Tasa de descuento|Rendimiento exigido que se usa para convertir un flujo futuro a un valor de hoy.
+Tipo de cambio|Precio de una moneda expresado en otra. USD/CLP indica pesos chilenos por dólar.
+TPM|Tasa de política monetaria. El Banco Central de Chile la utiliza para influir en las condiciones financieras y la inflación.
+UF|Unidad de Fomento. Unidad de cuenta cuyo valor en pesos se reajusta en función del IPC.
+Volatilidad|Medida de la dispersión de los rendimientos. Incluye variaciones al alza y a la baja.`.split(/\r?\n/).map(t=>t.split('|'))
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+function glossary(query=''){
+ const hits=words.filter(([term,def])=>fold(term+' '+def).includes(fold(query.trim())))
+ return hits.map(([term,def])=>`<div><b>${term}</b><p>${def}</p></div>`).join('')||'<p>Sin coincidencias. Prueba una palabra más corta.</p>'
+}
+function dictionary(id,show){
+ const word=words[id]
+ show('Glosario financiero',`${word?`<div class="wordMain"><strong>${word[0]}</strong><p>${word[1]}</p></div>`:''}<label>Buscar entre ${words.length} conceptos<input type="search" placeholder="Por ejemplo, liquidez" id="wordFind" autocomplete="off"></label><section id="wordList">${glossary()}</section>`)
+ if(!word)document.getElementById('wordFind').focus()
+}
+const terms=[[10,2,15,1],[26,4,12,32],[25,46,35,44],[22,18,30,29],[6,14,24,43]]
+function deeper(u,i,j){
+ const d=u.depth
+ return `<section class="deep"><div class="terms">${[terms[i][j],...[[5,42,21,22],[27,13,8,29],[28,34,45,39],[23,47,32,33],[31,36,20,40]][i].slice(j,j+1)].map(k=>button(words[k][0],'word:'+k,'plain','BookOpen')).join('')}${button('Glosario','words','plain','Search')}</div>
+ <details><summary><span>Comprende el concepto<small>${d.heading}</small></span></summary><div class="lessonText"><p>${d.one}</p><p>${d.two}</p><div class="eq">${d.formula}</div><h3>Del concepto al caso</h3><p>${d.worked}</p></div></details>
+ <details><summary>Profundiza</summary><div class="lessonText"><p>${d.deep}</p></div></details>
+ ${i===1&&j===0?compound():''}${i===2&&j===1?'<a class="mentor" href="#caso">Caso interactivo · El sueldo que subió '+icon('ArrowRight',17)+'</a>':''}</section>`
+}
+const range=(id,label,min,max,step,x,format)=>`<label for="${id}" class="grow">${label}<b id="${id}Val">${format(x)}</b></label><input id="${id}" type="range" min="${min}" max="${max}" step="${step}" value="${x}" data-sandbox="1">`
+function returns(a,r,t,p){
+ const compound=a*(1+r/100)**t
+ return [a*(1+r/100*t),compound,compound/(1+p/100)**t]
+}
+function results(a,r,t,p){
+ const years=Array.from(new Set(Array.from({length:5},(_,i)=>Math.round(t*i/4))))
+ const all=years.map(y=>returns(a,r,y,p))
+ const last=all.at(-1)
+ return chart(['Simple','Compuesto','Compuesto real'].map((name,i)=>({name,color:['#7451ca','#2454e4','#007663'][i],values:all.map(list=>Math.round(list[i]))})),years.map(y=>'Año '+y),'curvePoint')+`<div class="lessonText"><b>${money(last[2])} en pesos de hoy</b><p>La capitalización suma ${money(last[1]-last[0])} frente al interés simple. ${r<p?'El saldo crece menos que los precios y pierde poder de compra.':r===p?'La tasa iguala a la inflación. Conservas poder de compra.':'La tasa supera a la inflación bajo estos supuestos.'}</p></div>`
+}
+function compound(){
+ return `<details class="curve"><summary>Taller · Interés e inflación</summary><small>Supuestos anuales constantes, sin aportes, retiros, cargos ni impuestos. Los resultados son ilustrativos.</small>
+ ${range('cBase','Capital inicial',10000,1000000,10000,100000,money)}${range('cRate','Tasa anual',0,20,1,10,pct)}${range('cTerm','Años',1,30,1,10,String)}${range('cIPC','Inflación anual',0,15,1,4,pct)}
+ <div id="curvePlot">${results(100000,10,10,4)}</div></details>`
+}
+function tune(t){
+ const val=id=>+document.getElementById(id).value
+ document.getElementById(t.id+'Val').textContent=(t.id==='cBase'?money:t.id==='cTerm'?String:pct)(+t.value)
+ document.getElementById('curvePlot').innerHTML=results(...['cBase','cRate','cTerm','cIPC'].map(val))
+}
+
+
+return {words,glossary,dictionary,deeper,returns,tune};})();
+modules["exams.js"]=(()=>{
+const {money,pct,escapeHtml,button,icon,tip} = modules["ui.js"];
+function questions(i,s,c){
+ if(s.legacy)return c.units.map((u,j)=>({...u.exam,lesson:j}))
+ const b=s.variant%2===1
+ const n=(x,y)=>b?y:x
+ const m=x=>money(x*1000)
+ const items=[]
+ function add(j,ask,right,wrong,other,why,graph){
+  const key=(i+2*items.length+s.variant)%3
+  const options=[wrong,other]
+  options.splice(key,0,right)
+  items.push({ask,options,key,why,lesson:j,graph})
+ }
+ const v=n(10,15),w=n(40,60)
+ if(i===0){
+  add(0,b?'Tienes internet en casa. El plan premium agrega música sin anuncios. ¿Qué cambia al contratarlo?':'Ya puedes ir al colegio en micro. Pagar más por viajar en auto te permite dormir media hora extra. ¿Qué debes comparar?',b?'El beneficio adicional con el uso alternativo del dinero':'El tiempo ganado frente al mejor uso alternativo de la diferencia','Solo el monto del pago inicial','Solo si el costo se repite cada mes','El costo de oportunidad depende de lo que sacrificas. El pago inicial puede ocultar cargos futuros y la frecuencia no determina la utilidad.')
+  const gross=n(850,920),d=n(161,172)
+  add(1,`Tu liquidación indica ${m(gross)} brutos. Se descuentan ${m(d-6)} de previsión y ${m(6)} por otro concepto. ¿Qué recibes?`,m(gross-d),m(gross-d+6),m(gross+d),`Ambos cargos se restan. ${m(gross-d+6)} omite el segundo y ${m(gross+d)} suma los descuentos al ingreso.`)
+  const a=n(110,160),f=n(65,90)
+  add(2,'El gráfico muestra un mes. Si repites este presupuesto tres meses, ¿cuánto podrás acumular sin retiros?',m(3*(a-f-v)),m(a-f-v),m(3*(a-f)),`Quedan ${m(a-f-v)} en un mes. Multiplica por tres después de descontar también los gastos variables. Si los omites, sobreestimas el ahorro.`,[['Entrada',a],['Gastos fijos',f],['Variables',v]])
+  const target=n(240,300),saved=n(96,120)
+  add(3,`Un fondo necesita ${m(target)}. Ya guardaste ${m(saved)} y te quedan seis meses. ¿Cuál es el aporte mensual mínimo?`,m((target-saved)/6),m(target/6),m(saved/6),'Resta lo ahorrado antes de dividir por seis. Dividir la meta completa ignora el saldo inicial. Dividir lo guardado calcula una fracción de lo que ya tienes.')
+  add(2,`El sueldo llega el día ${n(6,9)} y una cuota vence el día 3. El mes termina con saldo positivo. ¿Qué riesgo queda?`,'Puede faltar efectivo al vencimiento','Necesariamente hay déficit mensual','La cuota se mueve automáticamente al día del pago','El calendario y el total son distintos. El mes sí cierra con superávit, pero la fecha pactada no cambia por recibir tarde el ingreso.')
+  const liquid=n(270,240),cost=n(180,120)
+  add(3,`Reserva disponible de ${m(liquid)} y gastos esenciales de ${m(cost)} al mes. ¿Qué cobertura representa?`,n('1,5 meses','2 meses'),n('0,67 meses','0,5 meses'),n('3 meses','4 meses'),'Divide la reserva por el gasto mensual. Invertir la fracción da el consumo mensual relativo al fondo. Duplicar el plazo supondría gastar la mitad.')
+ }
+ if(i===1){
+  const base=n(100,200)
+  add(0,`Sobre ${m(base)} se capitaliza 10 % anual durante dos años sin movimientos. ¿Cuánto interés se acumula?`,m(base*.21),m(base*.20),m(base*1.21),'El saldo se multiplica dos veces por 1,10. El interés es 21 % del capital. Un 20 % sería simple y el 121 % incluye el dinero inicial.')
+  const charge=n(9,3)
+  add(1,`Para el mismo préstamo de $180.000, A cobra tres cuotas de $64.000 y un cargo de ${m(charge)}. B cobra tres de $66.000 sin extras. ¿Cuál cuesta menos?`,b?'A por $3.000':'B por $3.000',b?'B por $3.000':'A por $3.000','A por $6.000',`A totaliza ${m(192+charge)} y B $198.000. Invertir el orden cambia el ganador. Los $6.000 ignoran el cargo inicial.`)
+  const amount=n(150,220)
+  add(2,`Debes ${m(amount)} y abonas ${m(w)}. Se agrega un 2 % sobre lo pendiente. ¿Cuál es el saldo nuevo?`,m((amount-w)*1.02),m(amount*1.02-w),m(amount-w),'Primero resta el abono y luego multiplica por 1,02. Aplicar la tasa al saldo original cobra sobre dinero ya pagado. Solo restar omite el interés.')
+  const free=n(50,55)
+  add(3,`El gráfico muestra pagos mensuales de dos planes para un mismo bien. Tienes ${m(free)} libres al mes. ¿Qué afirmación justifica mejor tu elección?`,'Solo B cabe, aunque pagas más en total','B cuesta menos porque su cuota es menor','A cabe porque termina antes','A cuesta $180.000 pero exige $60.000 cada mes. B suma $216.000 en seis meses. La duración no resuelve una falta de margen hoy.',[['A · 3 meses',60],['B · 6 meses',36],['Margen',free]])
+  add(1,b?'Al comparar dos cotizaciones, ¿qué mantienes constante para interpretar la CAE?':'Quieres comparar CAE de dos ofertas. ¿Qué pareja es la más comparable?','Mismo monto, plazo y condiciones','Misma cuota, distinto monto','Mismo banco, plazos diferentes','Elige condiciones equivalentes. Una cuota idéntica puede pagar montos distintos y el mismo banco puede ofrecer plazos que cambian el costo total.')
+  add(3,`Guardas ${m(n(240,300))}. Pagas ${m(n(120,150))} al contado o asumes tres cuotas de ${m(n(44,55))}. ¿Cuánto más cuesta conservar el fondo?`,m(n(12,15)),m(n(132,165)),m(n(44,55)),'El extra es la suma de tres cuotas menos el contado. La suma sin restar es el compromiso completo. Una sola cuota mide el efecto mensual.')
+ }
+ if(i===2){
+  add(0,`Un grupo de bienes pesa ${w} % y sube ${v} %. El resto mantiene su precio. ¿Cuánto sube la cesta?`,pct(w*v/100),pct(v),pct(w),'Multiplica el alza por la fracción expuesta. El alza del grupo no afecta a la cesta completa y el peso no es una variación.')
+  const inc=n(105,110),prices=n(108,125)
+  add(1,'Ambos índices partieron en 100. ¿Cuánto varió el poder de compra, redondeado a un decimal?',pct((inc/prices-1)*100),pct(inc-prices),pct(inc-100),`Divide ${inc} por ${prices}, resta uno y multiplica por 100. Restar los aumentos solo aproxima. Mirar el sueldo solo mide el cambio nominal.`,[['Ingreso',inc],['Precios',prices]],true)
+  add(2,`La tasa cambia de ${n('1,50','3,00')} % a ${n('2,75','3,75')} %. ¿Cuántos puntos base aumenta?`,n('125','75'),n('1,25','0,75'),n('275','375'),'La diferencia en puntos porcentuales se multiplica por 100. Usar la diferencia sin convertir confunde unidades. El nivel final en puntos base no mide el aumento.')
+  const us=n(110,90),fx=n(810,990)
+  add(3,`Una posición termina en US$${us} con dólar a ${money(fx)}. El dólar inicial era $900. ¿Cuál es su valor final?`,money(us*fx),money(us*900),money(100*fx),'Se necesitan cantidad de dólares y tipo de cambio finales. Usar $900 conserva el cambio antiguo. Tomar US$100 altera la posición indicada.')
+  add(1,`Pagas ${n(3,5)} UF y la UF pasa de $40.000 a $40.400 en el ejemplo. ¿Cuánto aumenta el pago en pesos?`,money(n(1200,2000)),'$400','$0','Cada UF aumenta $400. Considerar una sola subestima el cambio. Mantener la cantidad de UF no congela el valor en pesos.')
+  add(0,b?'El IPC anual pasa de 10 % a 4 %. ¿Cómo lo interpretas?':'Una inflación anual de 8 % pasa a 3 %. ¿Qué indica la nueva tasa?','Los precios siguen creciendo a menor ritmo','El nivel de precios baja','La canasta vuelve al precio inicial','Hay desinflación. Las dos tasas son positivas. Ni una caída del nivel ni una reversión al precio inicial se deducen de esa desaceleración.')
+  items[1].index=true
+ }
+ if(i===3){
+  add(0,`Necesitas ${m(n(200,300))} para pagar un curso en dos semanas. ¿Qué información es prioritaria al elegir dónde mantener ese monto?`,'Plazo y costo de retiro, y posibilidad de pérdida','Solo el retorno del año pasado','Solo el número de empresas del fondo','La fecha exige liquidez. El rendimiento anterior no garantiza recuperar el monto y una cesta diversa también puede caer en dos semanas.')
+  add(1,`Solo el sector destacado cae ${v} %. ¿Cuánto pierde esta cartera?`,m(w*v/10),m(10*v),m(w*10),`Aplica el ${v} % a ${m(w*10)}. Aplicarlo a un millón incluye posiciones sin cambios. Perder el sector entero supondría una caída del 100 %.`,[['Sector',w*10],['Resto',1000-w*10]])
+  const sales=n(500,800),cost=n(425,640)
+  add(2,`Una tienda vende ${m(sales)} con costos totales de ${m(cost)}. ¿Cuál es el margen?`,pct((sales-cost)*100/sales),pct(cost*100/sales),pct((sales-cost)*100/cost),'La utilidad se divide por las ventas. Costos sobre ventas mide la parte consumida por gastos. Utilidad sobre costos usa otra base.')
+  add(3,b?'Un supuesto asesor te manda un QR para recuperar tu cuenta. ¿Qué haces?':'Un correo sobre un fondo ofrece resolver una infracción en un enlace. ¿Qué harías primero?','Cierro y compruebo en la aplicación oficial','Verifico el logo y abro el enlace','Llamo al teléfono del mensaje','Busca un canal que el remitente no haya elegido. Puede copiar el logo y controlar el teléfono incluido.')
+  add(2,b?'Tu tesis anticipa un margen mayor. ¿Qué señal la contradice?':'¿Qué debilita la tesis de que el negocio gana más por cada peso vendido?','El margen baja del 14 % al 9 %','Las unidades vendidas suben','La empresa abre otra tienda','El margen compara ganancia por peso vendido. Ni más unidades ni más tiendas indican cuánto costó conseguir esas ventas.')
+  add(1,b?'Dos ETF tienen casi los mismos componentes. ¿Qué conviene revisar?':'Ya tienes acciones de tiendas y un ETF de comercio. ¿Qué indica el riesgo compartido?','El peso combinado en las mismas empresas y sectores','El número de productos contratados','La cantidad de órdenes enviadas','Las posiciones pueden repetirse. Contar productos u órdenes no indica qué parte de la cartera sufriría con una misma noticia.')
+ }
+ if(i===4){
+  const shares=n(2000,3000),price=n(500,800)
+  add(0,`Una empresa con ${shares} acciones a ${money(price)} las divide en dos por cada una. Sin más cambios, ¿cuál es su capitalización posterior?`,money(shares*price),money(2*shares*price),money(shares*price/2),'El precio teórico se reduce a la mitad y la cantidad se duplica. Si cambias solo una de esas variables, duplicas o reduces artificialmente el total.')
+  const principal=n(100,200)
+  add(1,`Un bono entregará un único pago de ${m(principal*1.1)} en un año. Exiges 10 % anual. ¿Qué pagarías hoy según el modelo?`,m(principal),m(principal*1.1),m(principal*1.21),'Divide por 1,10. El pago futuro sin ajustar implica tasa cero. Multiplicar de nuevo capitaliza hacia el futuro en vez de descontar.')
+  add(2,'El gráfico indica los pesos de dos empresas en un índice. A gana 10 % y B pierde 10 %. ¿Cuánto cambia el índice?',pct((2*w-100)/10),'0 %',pct(w/10),'Suma el aporte positivo de A y el negativo de B. El promedio simple supone pesos iguales. El aporte de A omite la caída de B.',[['Peso A',w],['Peso B',100-w]])
+  items[2].unit='%'
+  add(3,`Un proyecto paga $120.000 con probabilidad de ${w} % y $80.000 en el resto de escenarios. ¿Cuál es el cobro esperado antes de descontar?`,m(80+.4*w),m(100),m(120),'Pondera cada pago por su probabilidad. El promedio simple exigiría pesos iguales y tomar el máximo ignora el escenario bajo.')
+  add(0,b?'Entre dos inversionistas se intercambian acciones que ya circulaban. ¿Quién recibe el precio?':'Compras una acción que vende otro ahorrante en la bolsa. ¿A quién llega el dinero de la venta antes de gastos?','A quien vende su posición','A la empresa emisora','Al administrador del índice','Es mercado secundario. La empresa puede recibir fondos al emitir acciones nuevas. La función de elaborar un índice no da derecho al precio.')
+  add(1,`Compras por $100.000, terminas con una posición de ${m(n(94,96))} y recibes ${m(n(4,3))} de dividendos en efectivo. ¿Qué retorno total obtienes?`,pct(n(-2,-1)),pct(n(-6,-4)),pct(n(4,3)),'Suma el efectivo recibido al valor final y resta el capital inicial. Usar solo el precio omite el dividendo. Usar solo el dividendo ignora la pérdida de precio.')
+ }
+ return items
+}
+function graph(q){
+ if(!q.graph)return ''
+ const top=Math.max(...q.graph.map(t=>t[1]))
+ return `<div class="qGraph">${q.graph.map(([label,a])=>`<div><span>${label}</span><div><i style="width:${a/top*100}%"></i></div><strong>${q.index?a:q.unit?pct(a):money(a*1000)}</strong></div>`).join('')}</div>`
+}
+const threshold=s=>s.legacy?3:5
+function examUI(c,i,s){
+ const items=questions(i,s,c),total=items.length,n=items.filter((_,j)=>Number.isInteger(s.final[j])).length
+ const score=items.filter((q,j)=>s.final[j]===q.key).length
+ return `<div class="cTest"><div class="kicker">${c.title}</div><h1>Evaluación final</h1>
+ ${s.graded?`<div class="panel cVerdict"><h2>${score}/${total} · ${score>=threshold(s)?'¡Prueba aprobada!':'Sigue practicando'}</h2><p>${score===total?'Resolviste todos los casos. Busca una aplicación en el juego.':'Revisa la explicación de cada caso y prueba con otra versión.'} ${s.legacy?'Prueba de la versión anterior. Conservamos tu resultado.':'Mejor prueba nueva, '+s.top+'/6.'}</p><div class="actions"><a href="#pasaporte" class="btn primary">Ver pasaporte</a>${button('Probar otra versión','csRetry','outline','RotateCcw')}</div></div>`:`<p>${s.legacy?'Continúa tu evaluación anterior.':'Una pregunta por lección y dos de aplicación.'} Para aprobar necesitas ${threshold(s)} de ${total}. Las respuestas se guardan en este navegador.</p>`}
+ ${items.map((q,j)=>{
+ const a=s.final[j],ok=q.key===a
+ return `<section class="panel"><b>Caso ${j+1}</b><h2>${q.ask}</h2>${graph(q)}
+ ${q.options.map((label,k)=>`<label class="cAnswer"><input name="exam-${j}" type="radio" value="${k}" data-course-test="${j}" ${a===k?'checked':''} ${s.graded?'disabled':''}>${label}</label>`).join('')}
+ ${s.graded?tip((ok?'<b>Correcto.</b> ':'<b>Respuesta esperada · '+q.options[q.key]+'.</b> ')+q.why+(!ok?`<a class="textlink" href="#clase-${i}-${q.lesson}">Repasar la lección ${icon('ArrowRight',16)}</a>`:''),!ok):''}</section>`
+ }).join('')}
+ ${s.graded?'<a class="btn outline" href="#curso-'+i+'">Volver al curso</a>':`<div class="grow"><b id="csDone">${n}/${total} respuestas</b>${button('Entregar prueba','csGrade','primary','Check',n!==total)}</div>`}</div>`
+}
+
+return {questions,graph,threshold,examUI};})();
+modules["depth.js"]=(()=>{
+// Original Spanish reading notes. One row per stable course/lesson id.
+const notes=`
+El trabajo que hace el dinero|El dinero permite comparar el valor de cosas distintas en una misma unidad, intercambiarlas y guardar capacidad de compra para más adelante. Si cobras por cuidar una mascota, puedes usar esos pesos para pagar el Metro sin que la persona que te pagó tenga que ofrecerte viajes. Guardarlos tampoco congela los precios. Lo importante es qué podrás obtener con ellos cuando los necesites.|Cuando recibes una transferencia, cambia el saldo registrado en tu cuenta. Un depósito a la vista está disponible según las condiciones de la cuenta. La tarjeta de débito te permite usar ese saldo. Pagar con una tarjeta de crédito crea una obligación futura. Ambos plásticos se parecen en la caja y producen efectos distintos en tu presupuesto.|Costo de oportunidad = valor de la mejor alternativa que dejas pasar|Con $20.000, el plan básico deja $12.000. El plan con series deja $2.000. El gasto adicional es $10.000. Si la mejor alternativa era financiar los viajes de la próxima semana, esos viajes representan lo que sacrificas. Si tienes conexión gratuita y estable en casa, la clasificación del plan puede cambiar.|El banco recibe depósitos y otorga créditos. Al conceder un préstamo puede crear un depósito y, a la vez, una deuda. No aparece riqueza gratis. Para comparar dos medios de pago, identifica de quién es el dinero y qué quedará pendiente mañana.|money bank
+Sigue un peso desde el contrato hasta tu cuenta|En una liquidación chilena, los haberes reúnen pagos del período. La parte imponible sirve de base para las cotizaciones, sujeta a topes. Puede haber asignaciones que tengan otro tratamiento, como colación o movilización bajo ciertas condiciones. Antes de aplicar porcentajes, identifica qué monto corresponde a cada concepto.|La cotización para la cuenta individual financia pensiones. La comisión paga la administración y puede diferir entre AFP. Salud y cesantía cubren otros riesgos. Hay además aportes de cargo del empleador. En particular, los aportes patronales de la reforma previsional no se restan como si fueran un nuevo descuento personal del trabajador.|Líquido del caso = bruto − cotizaciones personales − impuesto|Con $1.250.000 brutos, separa $125.000 para pensión, $87.500 para salud, $12.500 de comisión supuesta y $7.500 para cesantía. Quedan $1.017.500 de base. El impuesto resulta de multiplicar por 0,04 y restar $39.313,08. Redondeado, son $1.387. Recibes $1.016.113.|Al cruzar el límite exento, el tramo superior grava el excedente según la tabla. En este tramo, ganar un peso más de base no hace que todo el sueldo anterior pague 4 %. Los montos en pesos de los tramos cambian. Usa el mes y el tipo de contrato correctos antes de extrapolar.|sv
+El calendario también es parte del presupuesto|Una foto del saldo dice cuánto hay hoy. El flujo de caja registra cuándo entra y sale dinero. Aunque el mes termine con un resultado positivo, si el arriendo vence el día 1 y recibes el sueldo el 5, necesitas dejar disponible parte del ingreso del mes anterior o acordar otra fecha de pago.|Separa el mínimo para funcionar, los compromisos ya firmados y los gastos ajustables. Fijo y necesario son criterios diferentes. Una plataforma de música puede ser fija y opcional. La comida suele variar y sigue siendo necesaria. Revisar solo gastos pequeños puede dejar intacto un contrato que explica gran parte del problema.|Margen = ingreso líquido − gastos − cuotas − ahorro planificado|Una matrícula anual de $120.000 equivale a reservar $10.000 mensuales si faltan doce meses. Si solo quedan cuatro, necesitas $30.000. En el caso de Antonia, con $260.000 de gastos variables, el margen previo es $24.000. El primer calendario cabe. En el segundo faltan $6.000 cada mes.|Si un amigo te presta $50.000, aumenta tu efectivo y también tu deuda. Tu patrimonio inicial no aumenta por el préstamo. Si los ingresos varían, prueba el plan con un mes bajo y reserva los extras para metas antes de comprometerlos en otra mensualidad.|bank
+Qué protege una reserva|La reserva permite resolver una urgencia mientras conservas tus otros planes. El monto útil depende de los gastos esenciales, la estabilidad del ingreso, las personas a tu cargo y el apoyo disponible. Alguien con trabajo temporal puede necesitar más cobertura que otra persona con gastos similares y una red de apoyo estable.|Una reparación inesperada y una matrícula de marzo pueden costar lo mismo. La segunda tiene una fecha conocida. Si usas el fondo para ambas, quizá ya esté comprometido cuando aparezca la emergencia. Llevar dos registros evita prometer el mismo peso dos veces, incluso si ambos saldos comparten cuenta.|Meses de cobertura = reserva utilizable ÷ gastos esenciales mensuales|Con $270.000 y gastos imprescindibles de $180.000 al mes, la reserva cubre 1,5 meses. Después de un arreglo de $180.000 quedan $90.000, o medio mes. Para volver al punto de partida con aportes de $30.000 hacen falta seis meses sin nuevos retiros.|Para una emergencia importan la rapidez de retiro, la seguridad y los costos de acceso. Una inversión puede valer mucho en pantalla y ser difícil de vender justo a tiempo. Si la meta tiene un precio que cambia, vuelve a cotizar antes de darla por financiada.|bank
+Por qué el tiempo cambia la cuenta|Prestar implica renunciar por un tiempo al uso del dinero y asumir que quizá no vuelva. La inflación, el plazo y el riesgo de incumplimiento influyen en la tasa. Capital es la suma inicial. Interés es el monto adicional. Una tasa sin su período está incompleta. Un 2 % mensual y un 2 % anual producen saldos diferentes.|Con interés simple, cada período suma la misma cantidad. Con capitalización, la base incluye lo acumulado. En las fórmulas, C es el capital, r la tasa por período en decimal, n el número de períodos y M el monto final. El interés acumulado es M menos C.|Simple M = C × (1 + r × n)   ·   Compuesto M = C × (1 + r)ⁿ|Para $100.000 al 10 % anual, el año tres comienza con $121.000 si se capitaliza. Se suman $12.100 y terminas con $133.100. Sin capitalizar serían $130.000. Reinvertir repite una multiplicación, por eso la trayectoria es exponencial cuando la tasa positiva se mantiene.|Una rentabilidad nominal de 10 % con inflación de 8 % equivale a 1,10 ÷ 1,08 − 1, cerca de 1,85 % real. También una deuda puede acumular intereses bajo ciertas condiciones. Pagos parciales, impuestos, pérdidas y tasas variables cambian la trayectoria. Ninguna curva constante garantiza resultados de mercado.|com
+El mismo monto, dos contratos|El capital prestado es lo que debes devolver antes de considerar el costo de financiarte. Una cuota puede incluir devolución de capital, intereses y otros cargos. Compara primero cuánto recibes efectivamente y luego cuánto y cuándo tendrás que pagar. Un descuento al inicio puede reducir lo que llega a tu cuenta aunque el contrato anuncie el mismo monto.|El costo total del crédito ayuda a visualizar el compromiso completo en pesos. La CAE expresa un costo anual equivalente considerando la secuencia de pagos y los cargos correspondientes. Dividir el sobrecosto por lo recibido da una proporción simple para ese plazo. No permite reconstruir por sí sola la CAE del contrato.|Total del ejemplo = número de cuotas × valor de cuota + cargos separados|La oferta A suma $192.000 antes del cargo. B suma $198.000. La diferencia es $6.000. Si A cobra justo eso, empatan en pesos. Si cobra $9.000, A cuesta $201.000 en total y B queda $3.000 por debajo. Contar un seguro ya incluido en las cuotas duplicaría su costo.|Incluso con totales iguales, pagar una parte hoy deja menos liquidez hasta la próxima fecha de ingreso. Usa una hoja resumen para revisar vencimientos, seguros y condiciones de atraso. Si cambias el plazo, vuelve a calcular el compromiso completo, aunque la mensualidad baje.|cta
+De la compra al estado de cuenta|En una tarjeta, el cupo indica cuánto crédito queda disponible. La fecha de cierre agrupa movimientos en una facturación y la fecha de vencimiento señala cuándo debes pagarla. Una compra posterior al cierre puede ir al estado siguiente. Conviene registrarla el día en que decides hacerla para no comprometer dos veces el sueldo siguiente.|Pagar el mínimo indicado a tiempo deja parte del saldo para más adelante. El costo depende de las condiciones y operaciones. Un avance en efectivo puede tener intereses y comisiones distintos a una compra. Pagar después del vencimiento también puede originar cargos de mora. Revisa cómo se imputan tus abonos entre capital e intereses.|Saldo siguiente del modelo = (saldo inicial − abono) × (1 + tasa mensual)|Si pagas $20.000 de $120.000, quedan $100.000. El 2 % suma $2.000. Si al mes siguiente abonas otros $20.000 al saldo de $102.000, quedan $82.000 antes del interés. Tras agregar $1.640, el saldo es $83.640. Las dos cuotas sumaron $40.000 y la deuda se redujo en $36.360.|El mínimo contractual puede cambiar. El control de esta actividad representa un abono elegido, sin intentar reproducir el mínimo legal ni las reglas de una tarjeta específica. Antes de refinanciar, compara cuánto tiempo y cuánto dinero agrega el nuevo contrato.|costa
+La cuota se paga con ingresos futuros|Una reparación que permite terminar un proyecto puede evitar perder una oportunidad. Para decidir, compara el costo de resolver ahora, el de esperar y el efecto de cada alternativa sobre el trabajo o los estudios. Una solución temporal, como un equipo prestado, puede liberar dinero y ocupar horas que necesitabas para otra actividad.|Usar la reserva disminuye los recursos para el próximo problema. Financiar conserva el fondo, pero deja una obligación incluso si cae tu ingreso. Evalúa cada mes hasta el último vencimiento. Sumar lo ahorrado y olvidarse de la deuda muestra una imagen demasiado optimista de tu situación.|Patrimonio financiero del caso = efectivo + reserva − deuda pendiente|Al contado la reserva pasa de $270.000 a $90.000. A tres cuotas conservas $270.000 y debes $198.000. Restando el compromiso completo, quedan $72.000 netos en esa comparación simplificada. La diferencia de $18.000 es el precio de mantener liquidez. El saldo libre del mes baja de $191.113 a $125.113.|Haz una prueba de tensión. Si tu margen antes de cuotas cayera a $50.000 por tres meses, faltan $16.000 cada mes con el plan de tres pagos. Para sostenerlo necesitas $48.000 adicionales en total. La alternativa de seis meses protege más margen mensual, aunque extiende el riesgo de pagar durante otro trimestre.|fd2
+El promedio tiene una historia|Para construir un índice se eligen productos, cantidades y un período de referencia. En el modelo más sencillo compras cada mes la misma canasta y comparas su costo con el inicial. Si el costo base se fija en 100 y hoy vale 108, la variación desde la base es de 8 %. Comparar dos meses distintos requiere dividir sus niveles.|Los pesos reflejan cuánto representa cada categoría en el gasto. Si el pan ocupa el 5 % de tu presupuesto y sube 20 %, el efecto directo es un punto porcentual del gasto inicial. Una baja en otra categoría puede compensarlo. El IPC chileno usa una metodología más detallada y se actualiza para representar el consumo de los hogares.|Variación en % = (índice final ÷ índice inicial − 1) × 100|En diciembre de 2022 el INE informó una variación mensual del IPC de 0,3 % y un alza acumulada de 12,8 % en 2022. Ambas cifras corresponden al mismo cierre. Una compara con noviembre y la otra con diciembre de 2021.|Que la inflación baje de 8 % a 3 % implica que los precios siguen subiendo a un ritmo menor. Eso es desinflación. Una caída general sostenida del nivel de precios se llama deflación. Puede complicar a familias endeudadas si sus ingresos caen y sus pagos en pesos permanecen fijos.|ipc22 def
+Cuánto rinde un aumento|El poder adquisitivo se expresa en cantidades. Si el dinero aumenta, pero cada unidad se encarece más, la cantidad que puedes comprar cae. Restar la inflación al aumento nominal da una aproximación que puede servir para cambios pequeños. La comparación exacta usa una división, porque el nuevo precio es ahora la unidad de referencia.|La misma lógica permite evaluar una inversión. Recibir más pesos al final del año puede significar que preservaste solo parte del poder de compra. Para juzgarlo, compara el mismo período y considera gastos e impuestos cuando correspondan. Mezclar la rentabilidad de un mes con la inflación de un año produce una conclusión engañosa.|Cambio real = (1 + cambio nominal) ÷ (1 + inflación) − 1|Si un ingreso pasa de $1.000.000 a $1.050.000 y la canasta de $1.000.000 a $1.080.000, faltan $30.000 para mantener la compra. El poder adquisitivo cae 2,78 % aproximadamente. Esos $30.000 equivalen a 2,78 % del costo nuevo y a 3 % del anterior.|En Chile la UF es una unidad de cuenta reajustable. Su valor en pesos incorpora la variación del IPC del mes previo mediante ajustes diarios entre el día 10 y el 9 siguiente. Una obligación de 5 UF sigue siendo de 5 UF aunque cambie el monto que debes reunir en pesos.|uf
+Cómo llega una decisión del Banco Central a tu barrio|La tasa de política monetaria, o TPM, orienta el costo de los préstamos muy cortos entre bancos. Cuando sube puede encarecer el financiamiento y hacer más atractivo postergar consumo. Si baja la demanda, las empresas pueden ajustar sus planes de inversión, producción y precios. La cadena opera con rezagos y depende también de las expectativas.|Una tienda con deuda a tasa variable puede sentir antes un alza que otra con deuda fija a largo plazo. Incluso una empresa sin préstamos puede vender menos si sus clientes financian las compras. Un banco también enfrenta efectos distintos, desde mayores ingresos por algunos préstamos hasta mayor costo de captar fondos y posibles atrasos de clientes.|100 puntos base = 1 punto porcentual|El 13 de octubre de 2021 el Banco Central de Chile elevó la TPM de 1,50 % a 2,75 %. El cambio fue de 1,25 puntos porcentuales, equivalentes a 125 puntos base. Es el anuncio histórico que aparece en una de las ligas. Las reacciones de empresas del juego son escenarios pedagógicos.|Una política monetaria más restrictiva no produce alimentos ni repara un puerto cerrado. Puede moderar la presión de demanda y evitar que una subida puntual se propague. Para entender el efecto en tu cuota, distingue tasa fija o variable, moneda, plazo y fecha de renovación.|ic
+Dos precios para la misma inversión|En una cotización de pesos por dólar, un número mayor indica que hacen falta más pesos para comprar la misma cantidad de dólares. Se dice que el peso se deprecia frente al dólar. Un número menor implica apreciación del peso. Siempre conviene leer las unidades antes de decidir si corresponde multiplicar o dividir.|En el mercado cambiario participan importadores, exportadores, inversionistas y otros agentes. Una tienda que importa repuestos puede necesitar dólares para pagar a su proveedor. Un exportador que recibe dólares y paga sueldos en pesos puede vender parte de ellos. Contratos, inventarios y coberturas pueden retrasar o amortiguar el cambio del precio al consumidor.|Retorno en CLP = (1 + retorno en USD) × (1 + variación del dólar) − 1|Un activo de US$100 sube a US$110 y el dólar baja de $900 a $810. El activo pasa de $90.000 a $89.100. Ganar 10 % y perder 10 % en factores distintos da una pérdida de 1 %. El segundo porcentaje se aplica a una base distinta.|La moneda en que cotiza un fondo tampoco describe por sí sola todos sus riesgos. Una empresa que vende en varios países tiene ingresos y costos en varias monedas. Si comparas con un índice, convierte ambas alternativas al mismo período y moneda e identifica si incluyen dividendos.|et
+`
+const markets=`
+Tiempo para esperar|Una inversión intercambia recursos disponibles hoy por posibles cobros futuros. La naturaleza de ese derecho importa. Como accionista participas en el resultado que queda después de pagar obligaciones. Como tenedor de un bono tienes un derecho de cobro según un contrato. Si el emisor entra en dificultades, ni siquiera esa promesa asegura recuperar todo el capital.|El horizonte es la fecha en que necesitarás los recursos. El riesgo de tener que vender en mal momento depende de ese plazo y de tu capacidad de cubrir gastos por otra vía. Puedes tolerar emocionalmente una caída y aun así necesitar el efectivo para pagar una matrícula. La capacidad financiera y la tolerancia personal son preguntas distintas.|Rentabilidad total = (valor final + cobros − valor inicial) ÷ valor inicial|Una posición de $100.000 cae a $93.000 y reparte $2.000. El resultado es una pérdida de $5.000, equivalente a 5 % antes de gastos. Si el valor final de un gráfico ya incluye la reinversión de esos pagos, sumarlos de nuevo exageraría el resultado.|El efectivo también tiene un costo de oportunidad y puede perder poder de compra. A cambio, permite cubrir gastos sin depender de una venta. Un plazo mayor da más tiempo para adaptarse, aunque no garantiza recuperar una pérdida ni vuelve segura a una empresa.|stock bb
+Qué significa diversificar de verdad|Una cartera es el conjunto de posiciones, incluido el efectivo. Su resultado depende tanto de cuánto varía cada parte como del peso que tenía al comienzo. Un acierto pequeño rara vez compensa una pérdida grande si casi todo el dinero estaba en el activo que cayó.|La volatilidad describe cuánto fluctúan los rendimientos. La correlación indica hasta qué punto suelen moverse juntos. Una empresa que vende pasajes y una que vende combustible podrían responder de modo distinto al petróleo. También comparten riesgos económicos generales. Al diversificar puedes reducir el efecto de un problema particular, pero hay crisis en las que caen muchos sectores al mismo tiempo.|Retorno de cartera = suma de cada peso inicial multiplicado por su retorno|Con 60 % en una posición que baja 10 % y 40 % en otra que sube 5 %, las contribuciones son −6 y +2 puntos porcentuales. La cartera cae 4 %. Promediar las dos variaciones sin considerar los montos daría −2,5 %, un resultado equivocado.|En la recesión estadounidense de 2007 a 2009, las tensiones en vivienda y financiamiento alcanzaron la economía general. Es un ejemplo histórico de riesgos conectados. Para ensayar esa idea en Bolsa, compara una caída aislada con otro escenario en que también se deteriora tu segunda posición.|dc beh
+Sigue el dinero dentro de la empresa|Un estado de resultados resume un período. Empieza por las ventas y observa qué queda al descontar distintos costos. El margen bruto descuenta el costo directo de vender. El operacional incorpora gastos de operar el negocio. El neto refleja además partidas como intereses e impuestos. Elige el mismo margen y el mismo período para comparar dos empresas.|El balance muestra activos, pasivos y patrimonio en una fecha. El estado de flujos explica cobros y pagos. Una tienda puede vender a crédito, reconocer ingresos y seguir esperando el dinero. Si financia inventario con deuda de corto plazo, puede quedarse sin efectivo aun mostrando una ganancia contable.|Margen operacional = resultado operacional ÷ ingresos por ventas|Una tienda vende $1.000.000, gasta $600.000 en mercadería y $250.000 en operar. Quedan $150.000 operacionales, o 15 %. Si además paga $40.000 de intereses, quedan $110.000 antes de otros efectos e impuestos. No corresponde llamar 15 % al margen neto.|Compara con un competidor similar y pregunta si el cambio se debe a precios, unidades, costos o una venta extraordinaria. En el Laboratorio, anota el año del documento. Antes de avanzar, escribe qué dato del próximo informe haría menos convincente tu idea. Un buen resultado del negocio puede estar anticipado en la cotización.|sg va
+La segunda pregunta que te protege|Hay dos verificaciones distintas. Primero averigua si la persona realmente representa a la institución que dice representar. Después comprueba qué producto ofrece, cómo generaría un retorno, qué podrías perder y con qué condiciones saldrías. Una empresa real puede ser suplantada y también puede ofrecer productos que tienen riesgo.|Los estafadores combinan autoridad aparente, presión y prueba social. Un grupo lleno de capturas de ganancias parece convincente porque cuesta observar a quienes perdieron o nunca pudieron retirar. Una foto de una credencial y una página con candado tampoco bastan para demostrar que conoces a la contraparte.|Secuencia útil → pausar, verificar por otra vía y proteger el acceso|La CMF advirtió en diciembre de 2026 sobre correos que suplantaban su identidad. El mensaje de esta actividad es inventado. Si te anuncian una supuesta infracción, entra por una dirección institucional conocida. Evita archivos, códigos QR y números incluidos en el aviso sospechoso.|Si entregaste un código o una clave, contacta cuanto antes al proveedor por su canal oficial, pide bloquear el acceso comprometido y sigue sus instrucciones de recuperación. Guarda evidencia sin reenviar enlaces a tus compañeros. En una actividad escolar, pide apoyo a una persona adulta de confianza. Nadie necesita conocer tu contraseña para ayudarte a practicar.|beh
+Qué compras en una bolsa|Una empresa puede financiar un proyecto emitiendo acciones nuevas. Al suscribirlas, el comprador entrega fondos al emisor y recibe una parte de la propiedad. Después, si vende esas acciones a otra persona en el mercado secundario, recibe el pago del comprador. La compañía no recibe automáticamente ese segundo pago. La posibilidad de salir facilita que otros estén dispuestos a entrar.|Una bolsa reúne órdenes siguiendo reglas comunes. Una orden limitada de compra fija el máximo que aceptas pagar. Una de venta fija el mínimo. Cuando las condiciones coinciden puede haber transacción. La última operación es un dato observado, mientras que el próximo precio dependerá de la cantidad disponible a cada nivel.|Capitalización bursátil = precio por acción × acciones en circulación|Si un vendedor ofrece 10 acciones a $500 y otro 20 a $510, una orden inmediata por 15 podría comprar 10 al primer precio y 5 al segundo. El costo sería $7.550 y el promedio $503,33 antes de gastos. Una orden limitada a $500 podría quedar incompleta.|En agosto de 2020 Apple dividió cada acción en cuatro. Si nada más cambiara, cuatro acciones a un cuarto del precio representarían la misma participación. Por eso conviene ajustar las series al comparar fechas. El simulador simplifica las órdenes a un precio disponible por ronda.|ap spx em
+Un contrato y una participación|Un bono describe pagos previstos. El valor nominal es la suma base que el emisor se compromete a reembolsar de acuerdo con el contrato. El cupón es el interés pactado sobre ese nominal. El rendimiento que obtiene quien compra en el mercado depende además del precio pagado, la fecha y el cumplimiento efectivo del emisor.|Un dividendo es una distribución a accionistas. Depende de los resultados y de las políticas de reparto aplicables. Una empresa puede reinvertir recursos para crecer. Repartir efectivo reduce los recursos que quedan dentro de ella. Contar únicamente el dividendo sin revisar el cambio de precio da una imagen parcial.|Precio de un pago único = cobro futuro ÷ (1 + tasa exigida)ⁿ|Un título paga $110.000 en un año sin otros flujos. Si alternativas comparables rinden 10 %, el precio que iguala ese rendimiento es $100.000. Si ahora se exige 20 %, cae a unos $91.667. El pago prometido sigue igual. Cambió lo que alguien está dispuesto a entregar hoy.|La renta fija puede fluctuar antes del vencimiento. En general, los pagos lejanos son más sensibles a cambios de tasa. Vender antes expone al precio de mercado. Esperar al vencimiento todavía deja riesgo de impago y de inflación. En instrumentos reajustables también importa la unidad del contrato.|bo stock
+Cada índice cuenta una historia distinta|El S&P 500 reúne grandes compañías estadounidenses y pondera por capitalización ajustada por acciones disponibles para negociación. En el Dow Jones Industrial Average, de 30 componentes, importa el precio por acción. El Nasdaq-100 selecciona grandes compañías no financieras listadas en Nasdaq y aplica una ponderación modificada. En Santiago, el MSCI IPSA sigue una selección de acciones grandes y líquidas.|Un índice es un cálculo sujeto a reglas de selección y reemplazo. Un fondo reúne dinero de muchos aportantes y lo administra según su estrategia. Un ETF se negocia en bolsa durante la sesión. Puede replicar un índice o tener otra estrategia. Revisa qué posee, qué costos descuenta y cuán fácil sería negociar sus cuotas.|Peso por capitalización = capitalización de la empresa ÷ capitalización total|Dos firmas representan $80 y $20 de cada $100. Si la primera sube 10 % y la otra cae 10 %, el rendimiento ponderado es 8 menos 2, igual a 6 %. Si cada una pesara la mitad, el retorno sería cero. Los mismos títulos pueden dar comparaciones muy diferentes.|Al comparar un fondo y su referencia usa las mismas fechas y moneda. Un índice de precio omite dividendos. Una versión de retorno total contempla su reinversión. Las comisiones y diferencias de réplica pueden separar al fondo del índice. Tener varios ETF con las mismas acciones principales no garantiza más diversidad.|asp nd ipsa et
+Cuánto pagar por una buena idea|Precio es la cifra a la que se intercambia un activo. Valor es una estimación de los beneficios futuros para quien lo posee, ajustados por tiempo y riesgo. Dos personas pueden leer el mismo informe y discrepar sobre ventas, costos o duración de una ventaja. Cambiar un supuesto y observar el efecto es más informativo que presentar un único valor como exacto.|Invertir con una tesis implica relacionar precio, horizonte, riesgos y evidencia. Una apuesta basada solo en revender más caro depende de la próxima opinión del mercado. El sesgo de confirmación nos lleva a buscar datos favorables. El comportamiento de manada aparece cuando imitamos compras sin comprobar si compartimos motivos o plazos.|Valor actual de un cobro = flujo esperado ÷ (1 + tasa de descuento)ⁿ|Imagina un derecho que termina en un año. Con 60 % de probabilidad paga $120.000 y en el otro escenario $80.000. El promedio ponderado es $104.000. Al exigir un 10 % por el tiempo y el riesgo, el valor estimado ronda $94.545. Ningún escenario paga exactamente ese promedio.|En el mundo real una empresa puede generar muchos flujos futuros. El ejercicio a un año aísla un supuesto. Antes de mirar el resultado deja escrita la señal para revisar tu tesis. Después comprueba si apareció. Ganar por una noticia imprevisible no valida el método, y una pérdida aislada tampoco lo invalida.|beh va
+`
+const chapters=(notes+markets).trim().split(/\r?\n/).filter(Boolean).map(row=>{
+ const [heading,one,two,formula,worked,deep,ids]=row.split('|')
+ return {heading,one,two,formula,worked,deep,ids:ids.split(' ')}
+})
+const further={
+ "money": [
+  "Banco de Inglaterra · Creación de dinero",
+  "https://www.bankofengland.co.uk/explainers/how-is-money-created"
+ ],
+ "bank": [
+  "CMF · Depósitos a la vista",
+  "https://www.cmfchile.cl/educa/621/w3-article-27478.html"
+ ],
+ "sv": [
+  "Superintendencia de Pensiones · Sistema de AFP",
+  "https://www.spensiones.cl/portal/institucional/594/w3-propertyvalue-9897.html"
+ ],
+ "com": [
+  "Investor.gov · Calculadora de capitalización",
+  "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator"
+ ],
+ "ipc22": [
+  "INE · IPC de diciembre de 2022",
+  "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2023/01/06/ipc-de-diciembre-present%C3%B3-un-aumento-mensual-de-0-3-acumulando-una-variaci%C3%B3n-de-12-8-en-2022"
+ ],
+ "def": [
+  "BCE · Estabilidad de precios",
+  "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/stableprices.en.html"
+ ],
+ "uf": [
+  "Banco Central · Reajuste de la UF",
+  "https://www.bcentral.cl/es/areas/estadisticas/preguntas-frecuentes-estadisticas"
+ ],
+ "ic": [
+  "Banco Central · Comunicado de octubre de 2021",
+  "https://www.bcentral.cl/documents/33528/3225953/13octubre2021_Comunicado_RPM.pdf/af6dd5e2-ac96-2143-8ada-399496498a21?t=1634158514302"
+ ],
+ "stock": [
+  "SEC · Acciones",
+  "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks"
+ ],
+ "bb": [
+  "SEC · Bonos",
+  "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds"
+ ],
+ "em": [
+  "SEC · Tipos de órdenes",
+  "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders"
+ ],
+ "cap": [
+  "SEC · Capitalización",
+  "https://www.investor.gov/introduction-investing/investing-basics/glossary/market-capitalization"
+ ],
+ "asp": [
+  "S&P Dow Jones Indices · Dos índices, dos métodos",
+  "https://www.spglobal.com/spdji/en/documents/education/spdji-by-the-numbers-comparison-the-dow-and-sp-500.pdf"
+ ],
+ "nd": [
+  "Nasdaq · Nasdaq-100",
+  "https://www.nasdaq.com/newsroom/what-is-the-nasdaq-100-guide-to-one-of-worlds-most-watched-indexes"
+ ],
+ "ipsa": [
+  "MSCI · IPSA",
+  "https://www.msci.com/indexes/index/767564/msci-ipsa-index"
+ ],
+ "beh": [
+  "SEC · Conductas de inversionistas",
+  "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-72"
+ ],
+ "va": [
+  "NYU Stern · Valoración",
+  "https://pages.stern.nyu.edu/~adamodar/pdfiles/acf2E/Chap12.pdf"
+ ],
+ "dc": [
+  "Reserva Federal · Gran Recesión",
+  "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath/"
+ ],
+ "spx": [
+  "SEC · Desdoblamiento de acciones",
+  "https://www.investor.gov/introduction-investing/investing-basics/glossary/stock-split"
+ ],
+ "ap": [
+  "Apple · Historial de divisiones",
+  "https://investor.apple.com/faq/"
+ ],
+ "sg": [
+  "SEC · Estados financieros",
+  "https://www.sec.gov/investor/pubs/begfinstmtguide.htm"
+ ],
+ "bo": [
+  "SEC · Tasas y precio de los bonos",
+  "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-86"
+ ]
+}
+
+return {chapters,further};})();
 modules["data.js"]=(()=>{
 // Sueldos, precios de juego y retornos hipotéticos en CLP.
 const profiles=[
@@ -3340,6 +3816,7 @@ function bSnapshot({pay,expenses,installment,saving}){return {pay,expenses,insta
 
 return {salary,newLife,budget,afterEvent,settle};})();
 modules["course-data.js"]=(()=>{
+const {chapters,further} = modules["depth.js"];
 const {money,pct} = modules["ui.js"];
 const {salary} = modules["finance.js"];
 const refs={
@@ -3552,6 +4029,44 @@ q('Alguien pide el código que acaba de llegar para desbloquear una inversión. 
 'Adaptación didáctica de la actividad del CFPB sobre fraude y robo de identidad. Mensaje chileno inventado, exploración de indicios y devolución propias. Información de dominio público creada por el CFPB.')
 ]}]
 
+// Keep previous indices stable so v6 profiles can continue.
+Object.assign(refs,further)
+courses.push({title:'Cómo se mueve la Bolsa',theme:'Mercados',icon:'Landmark',level:'Avanzado',time:32,art:'lab',groups:['Propiedad y deuda','Interpretar el mercado'],
+ intro:'Sigue una orden, calcula cuánto vale una compañía en bolsa y revisa las decisiones que se esconden detrás de un índice. Termina defendiendo una estimación propia.',
+ goals:['Separar precio unitario, tamaño de la empresa y valor estimado.','Relacionar tasas, bonos y dividendos con el retorno.','Construir una referencia y detectar sesgos en una tesis.'],units:[
+ L('¿Quién recibe el dinero?',
+ 'Una acción es una fracción de propiedad. Algunas clases otorgan derechos de voto diferentes. El precio de mercado cambia cuando compradores y vendedores aceptan intercambiar títulos a otro precio. Una empresa puede tener acciones más baratas que otra y aun así valer más en bolsa.',
+ 'Imagina una sola clase de acciones. Hay 20.000 en circulación. Si la última operación fue a $500, la capitalización es $10 millones. Cambia el precio y observa el valor de la empresa y el de una posición de 200 acciones.','stock cap',
+ slider('Precio unitario',100,1000,50,500,clp,x=>result('Capitalización',money(x*20000),[['Al inicio',10000000],['Ahora',x*20000]],'Tus 200 acciones valen '+money(x*200)+'. Sigues teniendo 1 % de las acciones.')),
+ q('Si la empresa duplica la cantidad de acciones mediante un desdoblamiento 2 por 1, sin otros cambios, ¿qué pasa con el valor total?','Se duplica|Se mantiene|Cae a la mitad',1,'A cada acción original le corresponden dos a la mitad del precio teórico. La participación es la misma.'),
+ q('Una firma tiene 1.000 acciones a $850. ¿Su capitalización?','$850.000|$850|$8.500',0,'Se multiplican el número en circulación y el precio.'),5),
+ L('¿Puede caer la renta fija?',
+ 'Piensa en dos formas de financiar un proyecto. Quien presta espera pagos según un contrato. Quien compra acciones participa de las ganancias o pérdidas del negocio. Un dividendo es un pago a los accionistas y un cupón es un interés de un bono. Son derechos diferentes.',
+ 'Para aislar el efecto de la tasa, estudia un bono que entrega un solo pago de $110.000 en exactamente un año y nada antes. Cambia la tasa que pedirías para prestar en las mismas condiciones de riesgo.','bb bo',
+ slider('Rendimiento anual exigido',0,25,1,10,per,x=>result('Precio de hoy',money(110000/(1+x/100)),[['Precio actual',110000/(1+x/100)],['Pago prometido',110000]],'Si sube el rendimiento exigido y el pago no cambia, el precio que lo justifica debe bajar. Se supone pago íntegro.')),
+ q('Si la tasa exigida es 0 % y el cobro único es seguro, ¿cuál es el precio del ejemplo?','$100.000|$121.000|$110.000',2,'Dividir por uno conserva el cobro. Los otros montos implicarían rendimientos distintos de cero.'),
+ q('Si aumenta la tasa exigida a un bono fijo, ¿qué cae en igualdad de condiciones?','El precio|El pago pactado|El plazo contractual',0,'El contrato se mantiene y se ajusta el precio de mercado.'),4),
+ L('¿Ganaste al índice?',
+ 'Un índice combina valores siguiendo una regla. Cambiar esa regla puede transformar el resultado aun usando los mismos activos. Un ETF es un vehículo de inversión y el índice es una medida. También hay ETF concentrados en una sola industria.',
+ 'Dos empresas ficticias parten en la misma fecha. A sube 10 % y B cae 10 %. Modifica cuánto pesa A en la cesta y compárala con otra que reparte el dinero por igual. Las cifras representan el valor de $100.000, sin comisiones ni dividendos.','asp ipsa et',
+ slider('Peso de A',0,100,5,80,per,x=>result('Retorno de tu índice',pct((x-50)/5),[['Pesos iguales',100000],['Tu regla',90000+200*x]],'A aporta '+pct(x/10)+' y B aporta '+pct(-(100-x)/10)+' sobre el monto inicial.')),
+ q('Con A en 70 % y B en 30 %, si suben y bajan 10 % respectivamente, ¿cuál es el retorno?','4 %|0 %|7 %',0,'A suma siete puntos y B resta tres. Cero correspondería a pesos iguales.'),
+ q('¿Qué instrumento se negocia como una acción y puede replicar un índice?','La referencia misma|Un ETF|El divisor del índice',1,'El ETF es un fondo cuyas cuotas se negocian en el mercado.'),4),
+ L('Precio, valor y sesgos',
+ 'Una buena empresa puede estar demasiado cara para lo que esperas que genere. Valorar implica estimar flujos futuros y descontarlos por el tiempo y el riesgo. Escribe tu hipótesis antes de conocer el resultado para que la memoria no la reemplace por una explicación conveniente.',
+ 'Una inversión ficticia termina en un año y hoy cuesta $95.000. Pagará $120.000 o $80.000. Mantén una tasa exigida de 10 % y cambia la probabilidad que asignas al escenario alto. Es una creencia que debe justificarse con datos.','va beh',
+ slider('Probabilidad de cobro alto',0,100,5,60,per,x=>{const m=(80000+x*400)/1.1;return result('Valor estimado hoy',money(m),[['Precio ofrecido',95000],['Estimación',m]],'Cobro medio ponderado '+money(80000+x*400)+'. Tu estimación queda '+money(Math.abs(m-95000))+(m>=95000?' por encima.':' por debajo.'))}),
+ q('¿Qué conducta ayuda más a combatir el sesgo de confirmación?','Aumentar la probabilidad si mis amigos compran|Registrar una evidencia que me haría abandonar la idea|Esperar solo informes favorables',1,'Una señal comprobable permite revisar el supuesto. La popularidad y los datos seleccionados no refutan una idea.'),
+ q('Un único cobro de $110.000 en un año, descontado al 10 %, vale hoy…','$121.000|$110.000|$100.000',2,'Se divide por 1,10.'),5)
+]})
+courses.forEach((c,i)=>{
+ c.time=[25,28,25,27,32][i]
+ c.units.forEach((u,j)=>{
+  u.depth=chapters[4*i+j]
+  u.sources=[...new Set([...u.sources,...u.depth.ids])]
+ })
+})
+
 return {refs,courses};})();
 modules["lessons.js"]=(()=>{
 const {money,pct} = modules["ui.js"];
@@ -3623,29 +4138,34 @@ const lessons=[
 
 return {lessons};})();
 modules["courses.js"]=(()=>{
+const {deeper} = modules["studio.js"];
+const {questions,examUI} = modules["exams.js"];
 const {courses,refs} = modules["course-data.js"];
 const {icon,button,pixel,money,tip} = modules["ui.js"];
 const {lessons} = modules["lessons.js"];
 const key='capital-0:cursos:v1'
-const blank=()=>({recent:null,back:null,items:courses.map(()=>({seen:[],passed:[],answers:[],values:[],pins:[],attempts:0,best:null,final:[],graded:false,last:0}))})
+const blank=()=>({recent:null,back:null,items:courses.map(()=>({seen:[],passed:[],answers:[],values:[],pins:[],attempts:0,best:null,top:null,legacy:false,variant:0,final:[],graded:false,last:0}))})
 const valid=(v,n=4)=>Number.isInteger(v)&&v>=0&&v<n
 const safeInput=(m,n)=>m.labels?(valid(n,3)?n:m.start):(Number.isFinite(n)&&n>=m.min&&n<=m.max&&(n-m.min)%m.step===0?n:m.start)
 let db=blank(),temp=false,trial=blank().items[1]
 try{
  const data=JSON.parse(localStorage.getItem(key))
- if(data?.items?.length===4) {
-  for(let i=0;i<4;i++){
+ if([4,5].includes(data?.items?.length)) {
+  for(let i=0;i<data.items.length;i++){
    const p=data.items[i],s=db.items[i]
    for(const k of ['seen','passed','answers','values','pins','final']){
-    if(Array.isArray(p?.[k]))s[k]=p[k].slice(0,4)
+    if(Array.isArray(p?.[k]))s[k]=p[k].slice(0,k==='final'?6:4)
    }
    if(valid(p?.last,5))s.last=p.last
    if(valid(p?.attempts,100000))s.attempts=p.attempts
    if(valid(p?.best,5))s.best=p.best
-   s.graded=!!p?.graded&&[0,1,2,3].every(j=>valid(s.final[j],3))
+   s.legacy=p?.legacy===true||(p?.legacy==null&&s.final.some(x=>valid(x,3)))
+   if(valid(p?.top,7))s.top=p.top
+   if(valid(p?.variant,6))s.variant=p.variant
+   s.graded=!!p?.graded&&questions(i,s,courses[i]).every((_,j)=>valid(s.final[j],3))
   }
-  if(valid(data.recent))db.recent=data.recent
-  if(/^clase-[0-3]-[0-3]$/.test(data.back))db.back=data.back
+  if(valid(data.recent,5))db.recent=data.recent
+  if(/^clase-[0-4]-[0-3]$/.test(data.back))db.back=data.back
  }
 }catch{temp=true}
 function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{temp=true}}
@@ -3656,7 +4176,7 @@ function clearCourses(){
 }
 const number=i=>'0'+(i+1)
 const count=s=>s.passed.filter(Boolean).length
-const approved=s=>count(s)===4&&s.best>=3
+const approved=s=>count(s)===4&&(s.best>=3||s.top>=5)
 const warn=()=>temp?tip('El navegador bloqueó el guardado. Esta sesión es temporal.',true):''
 const go=(url,label,kind='btn primary',arrow='ArrowRight')=>`<a href="#${url}" class="${kind}">${label}${arrow?icon(arrow,17):''}</a>`
 const path=(i,j)=>j===4?'examen-'+i:'clase-'+i+'-'+j
@@ -3676,25 +4196,25 @@ function catalog(train){
  const recent=db.recent
  const active=recent!=null&&!approved(db.items[recent])?recent:db.items.findIndex(s=>!approved(s)&&s.seen.some(Boolean))
  return `${warn()}<section class="edHero campus"><div class="edScene">${train}</div><div class="edcopy"><div class="kicker">Academia Capital 0</div>
- <h1>Del sueldo a la Bolsa</h1><p>Cuatro cursos con dinero ficticio. Estudia a tu ritmo y prueba cada decisión en el juego.</p>
- ${active>=0?go(resume(active),'Continuar · '+courses[active].theme):completed===4?go('pasaporte','Ver mi pasaporte'):go('curso-'+db.items.findIndex(s=>!approved(s)),completed?'Siguiente curso':'Empezar desde cero')}
+ <h1>Del sueldo a la Bolsa</h1><p>Cinco cursos con dinero ficticio. Estudia a tu ritmo y prueba cada decisión en el juego.</p>
+ ${active>=0?go(resume(active),'Continuar · '+courses[active].theme):completed===5?go('pasaporte','Ver mi pasaporte'):go('curso-'+db.items.findIndex(s=>!approved(s)),completed?'Siguiente curso':'Empezar desde cero')}
  </div></section>
- <div class="grow edtitle"><h2>Elige un curso</h2><a href="#pasaporte">${completed} de 4 aprobados ${icon('ChevronRight',16)}</a></div>
+ <div class="grow edtitle"><h2>Elige un curso</h2>${button('Glosario','words','plain','BookOpen')}<a href="#pasaporte">${completed} de 5 aprobados ${icon('ChevronRight',16)}</a></div>
  <div class="cGrid">${courses.map((c,i)=>{
  const s=db.items[i]
  return `<a class="cCard c${i}" href="#curso-${i}">${cover(i,c)}<div class="cDesc"><div>${c.level} · ${icon('Clock',14)} ${c.time} min</div><h3>${c.title}</h3>
- <p>${['Interpreta tu liquidación y prepara un fondo de emergencia.','Compara el precio de hoy con lo que pagarás en total.','Descubre cómo el IPC y el dólar cambian lo que puedes comprar.','Evalúa una cartera, investiga un negocio y detecta fraudes.'][i]}</p>
+ <p>${['Interpreta tu liquidación y prepara un fondo de emergencia.','Compara el precio de hoy con lo que pagarás en total.','Descubre cómo el IPC y el dólar cambian lo que puedes comprar.','Evalúa una cartera, investiga un negocio y detecta fraudes.','Sigue una orden, compara índices y calcula el valor de un negocio.'][i]}</p>
  ${progress(s)}<div class="grow"><b>${approved(s)?'Aprobado':s.seen.some(Boolean)?'Continuar · '+percent(s)+' %':'4 lecciones + prueba'}</b>${icon(approved(s)?'BadgeCheck':'ArrowRight',18)}</div></div></a>`
  }).join('')}</div>
- <small>Duraciones estimadas · Contenidos de Capital 0 · Cursos completos sin conexión ni cuenta.</small>`
+ <a class="mentor" href="#caso">${icon('ChartLine')}<span><b>Caso de aula</b> · El sueldo subió. ¿Qué cambió en la casa de Antonia?</span>${icon('ArrowRight')}</a><small>Duraciones estimadas · Contenidos de Capital 0 · Cursos completos sin conexión ni cuenta.</small>`
 }
 function courseRecord(){
  const started=db.items.filter(s=>s.seen.some(Boolean)).length,passed=db.items.filter(approved).length
  const total=db.items.reduce((n,s)=>n+count(s),0)
  return `${warn()}<section class="cRecord"><div class="grow"><h2>Mis cursos</h2>${go('academia','Ver cursos','textlink')}</div>
- <div class="cSummary"><span><b>${started}/4</b> iniciados</span><span><b>${total}/16</b> lecciones superadas</span><span><b>${passed}/4</b> pruebas aprobadas</span></div>
+ <div class="cSummary"><span><b>${started}/5</b> iniciados</span><span><b>${total}/20</b> lecciones superadas</span><span><b>${passed}/5</b> pruebas aprobadas</span></div>
  ${courses.map((c,i)=>{const s=db.items[i],n=nextIndex(s)
- return `<a href="#curso-${i}" class="cItem c${i}">${icon(approved(s)?'BadgeCheck':c.icon,24)}<div><b>${c.title}</b><small>${s.seen.filter(Boolean).length} vistas · ${count(s)} superadas · ${s.best==null?'Evaluación pendiente':'Mejor prueba '+s.best+'/4 · '+s.attempts+(s.attempts===1?' intento':' intentos')}<br>${approved(s)?'Curso aprobado · Reconocimiento interno':n===4?'Siguiente paso · Evaluación final':'Por practicar · '+c.units[n].title}</small></div><strong>${percent(s)} %</strong>${icon('ChevronRight',17)}</a>`}).join('')}
+ return `<a href="#curso-${i}" class="cItem c${i}">${icon(approved(s)?'BadgeCheck':c.icon,24)}<div><b>${c.title}</b><small>${s.seen.filter(Boolean).length} vistas · ${count(s)} superadas · ${[s.best!=null?'Prueba anterior '+s.best+'/4':'',s.top!=null?'Mejor prueba '+s.top+'/6':'',s.attempts?s.attempts+' intento(s)':'Evaluación pendiente'].filter(Boolean).join(' · ')}<br>${approved(s)?'Curso aprobado · Reconocimiento interno':n===4?'Siguiente paso · Evaluación final':'Por practicar · '+c.units[n].title}</small></div><strong>${percent(s)} %</strong>${icon('ChevronRight',17)}</a>`}).join('')}
  <small>Vista significa que abriste la lección. Superada significa que acertaste su ejercicio. Cada lección y la prueba final valen un paso de cinco. La práctica en el simulador se registra aparte.</small></section><h2>Retos y aplicación</h2>`
 }
 const listing=(c,i,s,active=-1)=>`<div class="cIndex">${c.groups.map((g,k)=>`<small>Módulo ${k+1} · ${g}</small>${[k*2,k*2+1].map(j=>`<a href="#${path(i,j)}" ${active===j?'aria-current="step"':''}><i>${s.passed[j]?icon('Check',16):number(j)}</i><span>${c.units[j].title}${s.passed[j]?'<em>Superada</em>':s.seen[j]?'<em>Vista</em>':''}</span>${icon('ChevronRight',16)}</a>`).join('')}`).join('')}
@@ -3705,7 +4225,7 @@ function overview(c,i,s){
  return `<div class="cOverview"><div class="panel cIntro">${cover(i,c)}<div class="cBody"><small>${c.level} · ${c.time} min · 2 módulos</small><h1>${c.title}</h1><p>${c.intro}</p>
  <h2>Al terminar podrás</h2>${c.goals.map(g=>`<div class="cGoal">${icon('CircleCheck',17)}${g}</div>`).join('')}
  <div class="actions">${action}</div></div></div>
- <div><section class="panel"><div class="grow"><h2>Contenido</h2><b>${percent(s)} %</b></div>${progress(s)}${listing(c,i,s)}<small>Apruebas con 3 de 4 casos finales. Puedes repasar e intentar de nuevo.</small></section>
+ <div><section class="panel"><div class="grow"><h2>Contenido</h2><b>${percent(s)} %</b></div>${progress(s)}${listing(c,i,s)}<small>${s.legacy?'Puedes terminar tu prueba anterior de cuatro casos.':'Apruebas con 5 de 6 casos finales.'} Puedes repasar e intentar de nuevo.</small></section>
  <details class="cNote"><summary>Fuentes y autoría</summary><p>Curso propio de Capital 0 para Chile. Cada lección tiene créditos específicos. Las instituciones citadas no acreditan el curso.</p>${sourceLinks([...new Set(c.units.flatMap(u=>u.sources))])}</details></div></div>`
 }
 function modelResult(m,x,pin){
@@ -3724,7 +4244,7 @@ function exercise(m,s,j){
  ${button(pin==null?'Fijar escenario para comparar':'Soltar escenario','csPin','plain',pin==null?'MapPin':'X')}</div>`
 }
 const context=page=>{
- const m=/^(curso|clase|examen)-([0-3])(?:-([0-3]))?$/.exec(page)
+ const m=/^(curso|clase|examen)-([0-4])(?:-([0-3]))?$/.exec(page)
  if(!m&&page!=='aula-demo')return null
  const preview=!m,i=preview?1:+m[2],j=preview?3:m[1]==='examen'?4:m[1]==='clase'?Number(m[3]||0):-1
  const c=courses[i],s=preview?trial:db.items[i]
@@ -3741,25 +4261,12 @@ function study({c,i,s,j,u,preview}){
  <div class="cLearn"><div class="cText"><p>${u.body}</p><div class="cCase"><b>${icon('Lightbulb',17)} El caso</b><p>${u.example}</p></div>
  ${preview?`<div class="actions">${play}</div><small>Vista de demostración · Sin guardar</small>`:''}</div>
  ${exercise(u.model,s,j)}${preview?`<div class="cPhone">${play}</div>`:''}</div>
- <section class="panel cQuiz"><h2>Comprueba lo aprendido</h2><p>${q.ask}</p><div class="edanswers">${q.options.map((a,k)=>option(a,selected,k)).join('')}</div>
+ ${preview?'':deeper(u,i,j)}<section class="panel cQuiz"><h2>Comprueba lo aprendido</h2><p>${q.ask}</p><div class="edanswers">${q.options.map((a,k)=>option(a,selected,k)).join('')}</div>
  <div id="csHint" tabindex="-1" role="status">${valid(selected,3)?tip((ok?'<b>¡Correcto!</b> ':'<b>Revisa tu respuesta.</b> ')+q.why+(ok?'':' Prueba otra vez.'),!ok):''}</div>
  ${pass?`<div class="actions">${preview?play:j===3&&count(s)<4?go(resume(i),'Completar lecciones pendientes'):go(path(i,j+1),j===3?'Ir a la evaluación':'Siguiente lección')}${preview?'':`<a href="#reto-${challenge}" data-field="${i}-${j}" class="btn outline">${icon('Gamepad2',18)} Practicar · ${lessons[challenge].skill}</a>`}</div>`:''}
  </section>
  <details class="cNote"><summary>Fuentes y adaptaciones</summary><p>${u.credit}</p>${sourceLinks(u.sources)}</details>
  </div></div>`
-}
-function assessment(c,i,s){
- const complete=c.units.every((_,j)=>valid(s.final[j],3))
- const correct=c.units.filter((u,j)=>u.exam.key===s.final[j]).length
- return `<div class="cTest"><div class="kicker">${c.title}</div><h1>Evaluación final</h1>
- ${s.graded?`<div class="panel cVerdict"><h2>${correct}/4 · ${correct>=3?'¡Prueba aprobada!':'Sigue practicando'}</h2><p>${correct===4?'Resolviste los cuatro casos. Elige un reto práctico para aplicar el curso.':'Revisa la explicación de los casos marcados y vuelve a intentarlo.'} Mejor resultado, ${s.best}/4.</p><div class="actions">${go('pasaporte','Ver pasaporte')}${button('Reintentar','csRetry','outline','RotateCcw')}</div></div>`:'<p>Un caso nuevo por lección. Acierta tres para aprobar. Tus respuestas quedan guardadas mientras avanzas.</p>'}
- ${c.units.map((u,j)=>{
- const q=u.exam,a=s.final[j],ok=q.key===a
- return `<section class="panel"><b>Caso ${number(j)}</b><h2>${q.ask}</h2>
- ${q.options.map((label,k)=>`<label class="cAnswer"><input name="exam-${j}" type="radio" value="${k}" data-course-test="${j}" ${a===k?'checked':''} ${s.graded?'disabled':''}>${label}</label>`).join('')}
- ${s.graded?tip((ok?'<b>Correcto.</b> ':'<b>Revisa este caso.</b> ')+q.why+(!ok?go(path(i,j),'Repasar la lección','textlink'):''),!ok):''}</section>`
- }).join('')}
- ${s.graded?go('curso-'+i,'Volver al curso','btn outline'):`<div class="grow"><b id="csDone">${s.final.filter(a=>valid(a,3)).length}/4 respuestas</b>${button('Entregar prueba','csGrade','primary','Check',!complete)}</div>`}</div>`
 }
 function coursePage(page){
  const ctx=context(page)
@@ -3772,10 +4279,10 @@ function coursePage(page){
   save()
  }
  const title=preview?'Demo rápida':index?'Academia':c.title
- return `<div class="work ed courses c${i}"><div class="wrap"><div class="crumb"><a href="#${preview?'demo':index?'academia':'curso-'+i}">${icon('ArrowLeft',17)} ${title}</a>${preview?'':go('pasaporte','Pasaporte','textlink','BadgeCheck')}</div>${warn()}${index?overview(c,i,s):j===4?assessment(c,i,s):study(ctx)}</div></div>`
+ return `<div class="work ed courses c${i}"><div class="wrap"><div class="crumb"><a href="#${preview?'demo':index?'academia':'curso-'+i}">${icon('ArrowLeft',17)} ${title}</a>${preview?'':go('pasaporte','Pasaporte','textlink','BadgeCheck')}</div>${warn()}${index?overview(c,i,s):j===4?examUI(c,i,s):study(ctx)}</div></div>`
 }
 function fieldStart(code){
- if(!/^[0-3]-[0-3]$/.test(code))return
+ if(!/^[0-4]-[0-3]$/.test(code))return
  db.back='clase-'+code;save()
 }
 function fieldBar(page){
@@ -3794,11 +4301,11 @@ function courseInput(page,t){
   document.getElementById('csResult').innerHTML=modelResult(m,x,s.pins[j]==null?null:safeInput(m,s.pins[j]))
  }else if(t.dataset.courseTest!=null&&j===4&&!s.graded){
   const k=+t.dataset.courseTest
-  if(!valid(k)||!valid(+t.value,3))return
+  if(!valid(k,s.legacy?4:6)||!valid(+t.value,3))return
   s.final[k]=+t.value
   const n=s.final.filter(a=>valid(a,3)).length
-  document.getElementById('csDone').textContent=n+'/4 respuestas'
-  document.querySelector('[data-do="csGrade"]').disabled=n!==4
+  document.getElementById('csDone').textContent=n+'/'+(s.legacy?4:6)+' respuestas'
+  document.querySelector('[data-do="csGrade"]').disabled=n!==(s.legacy?4:6)
  }else return
  if(!preview)save()
 }
@@ -3806,11 +4313,11 @@ function courseAction(action,k,page,render){
  if(action==='csLeave'){db.back=null;save();render(false);return}
  const ctx=context(page)
  if(!ctx)return
- const {s,j,c,u,preview}=ctx
- if(action==='csGrade'&&j===4&&count(s)===4&&!s.graded&&c.units.every((_,n)=>valid(s.final[n],3))){
-  const score=c.units.filter((l,n)=>l.exam.key===s.final[n]).length
-  s.best=Math.max(score,s.best||0);s.graded=true;s.attempts++
- }else if(action==='csRetry'&&j===4&&s.graded){s.final=[];s.graded=false}
+ const {s,j,c,u,preview,i}=ctx
+ if(action==='csGrade'&&j===4&&count(s)===4&&!s.graded&&questions(i,s,c).every((_,n)=>valid(s.final[n],3))){
+  const score=questions(i,s,c).filter((q,n)=>q.key===s.final[n]).length
+  const record=s.legacy?"best":"top";s[record]=Math.max(score,s[record]||0);s.graded=true;s.attempts++
+ }else if(action==='csRetry'&&j===4&&s.graded){s.final=[];s.graded=false;s.legacy=false;s.variant=(s.variant+1)%6}
  else if(action==='csCheck'&&u&&valid(k,3)){s.answers[j]=k;if(u.check.key===k)s.passed[j]=true}
  else if(action==='csPin'&&u)s.pins[j]=s.pins[j]==null?safeInput(u.model,s.values[j]):null
  else if(action==='csPick'&&u?.model.labels&&valid(k,3))s.values[j]=k
@@ -4187,7 +4694,7 @@ function learn(i,from,label){
  return `<a class="mentor" href="#reto-${i}-${from}">${icon('GraduationCap',21)}<span><b>Academia</b> · ${label||lessons[i].name}</span>${icon('ChevronRight',17)}</a>`
 }
 function banner(){
- return `<a href="#academia" class="eduBanner">${icon('GraduationCap',31)}<span><b>Academia Capital 0</b><small>Cuatro cursos, siete retos y un pasaporte financiero. Aprende sin salir del juego.</small></span><strong>${count()} / 7 retos</strong>${icon('ArrowRight')}</a>`
+ return `<a href="#academia" class="eduBanner">${icon('GraduationCap',31)}<span><b>Academia Capital 0</b><small>Cinco cursos, siete retos y un pasaporte financiero. Aprende sin salir del juego.</small></span><strong>${count()} / 7 retos</strong>${icon('ArrowRight')}</a>`
 }
 function train(){
  const car=i=>`<g transform="translate(${i*58} 0)"><path fill="#14214a" d="M2 4h51v2h2v3h2v16H0V6h2zM8 25h6v3H8zm33 0h6v3h-6zM9 2h33v2H9z"/><path fill="#eaf9ff" d="M2 7h51v3h2v12H2z"/><path fill="#ff5d50" d="M2 6h51v3H2zM2 18h53v4H2z"/><path fill="#24345d" d="M4 10h9v7H4zm11 0h8v7h-8zm10-1h10v13H25zm12 1h7v7h-7zm9 0h9v7h-9z"/><path fill="#83caff" d="M5 11h6v4H5zm11 0h6v4h-6zm10 0h3v6h-3zm5 0h3v6h-3zm7 0h5v4h-5zm9 0h6v4h-6z"/><path fill="#fff693" d="M51 19h4v2h-4z"/></g>`
@@ -4742,10 +5249,10 @@ const activities=[
 ]
 function header(page,started,finished){
  return `<div class="wrap bar">${logo}<nav id="nav"><a href="#inicio" class="${page==='inicio'?'active':''}">Inicio</a>
- <a href="#academia" class="${ /^(academia|reto-|pasaporte|cursos?|ruta|clase-|examen-|referencias)/.test(page)?'active':'' }">Academia</a><div class="drop"><button data-do="dropdown" aria-expanded="false" aria-controls="dropdown">Simuladores ${icon('ChevronDown',15)}</button><div hidden id="dropdown">${activities.map(([hash,,title])=>`<a href="#${hash}">${title}</a>`).join('')}<a href="#diario">Mercado diario</a><a href="#hoy">Mercado hoy</a><a href="#liga">Liga trimestral</a><a href="#metodo">Cómo funciona</a><a href="#simuladores">Ver todos</a></div></div><a href="#docentes">Para docentes</a></nav>
+ <a href="#academia" class="${ /^(academia|reto-|pasaporte|cursos?|ruta|clase-|examen-|referencias)/.test(page)?'active':'' }">Academia</a><div class="drop"><button data-do="dropdown" aria-expanded="false" aria-controls="dropdown">Simuladores ${icon('ChevronDown',15)}</button><div hidden id="dropdown">${activities.map(([hash,,title])=>`<a href="#${hash}">${title}</a>`).join('')}<a href="#diario">Mercado diario</a><a href="#hoy">Mercado hoy</a><a href="#liga">Liga trimestral</a><a href="#caso">Caso · El aumento</a><a href="#metodo">Cómo funciona</a><a href="#simuladores">Ver todos</a></div></div><a href="#docentes">Para docentes</a></nav>
  <a class="btn navy" href="#demo">Demo rápida ${icon('ArrowRight',18)}</a><button class="mobile" data-do="menu" aria-expanded="false" aria-controls="nav" aria-label="Menú">${icon('Menu',26)}</button></div>`
 }
-const footer=`<div class="wrap foot">${logo}<span>Simulación educativa · Dinero ficticio · Empresas reales · Chile</span>${button('Borrar mis datos','erase','plain','RotateCcw')}${button('Datos y fuentes','sources','plain','Info')}</div>`
+const footer=`<div class="wrap foot">${logo}<span>Simulación educativa · Dinero ficticio · Empresas reales · Chile</span>${button('Glosario','words','plain','BookOpen')}${button('Borrar mis datos','erase','plain','RotateCcw')}${button('Datos y fuentes','sources','plain','Info')}</div>`
 function home(l,m,notes){
  const started=l.stage!=='intro'
  return `<section class="hero"><div class="sky"></div><div class="wrap hero-inner">
@@ -4767,7 +5274,7 @@ function home(l,m,notes){
 }
 function popup(name){
  const dialogs={
- sources:['Datos y fuentes',`<p>Los cuatro cursos de Capital 0 incluyen ejercicios propios y adaptaciones identificadas en cada lección. En Fuentes hay referencias externas opcionales. El pasaporte se guarda en este navegador. Abrir un sitio externo no registra un logro.</p><p>Todo el dinero es ficticio. Los emisores son reales y sus fichas incluyen documentos de archivo. Mercado diario separa su demo ficticia de los cierres reales de Alpha Vantage cuando se importan o autorizan. En las otras partidas, las series de precios, tipos de cambio, empleos, gastos, aumentos y rendimientos se crearon para este ejercicio. En las ligas, la TPM y el IPC corresponden a publicaciones del Banco Central de Chile y del INE. La fuente fechada se revela con cada noticia. No hay operaciones reales ni recomendaciones de inversión.</p><p>Suponemos un contrato indefinido, sueldo íntegramente imponible bajo los topes y comisión AFP ilustrativa del 1 %. Se omiten aportes del empleador. Usamos la tabla de diciembre de 2026 durante todo el año ficticio.</p><ul>
+ sources:['Datos y fuentes',`<p>Los cinco cursos de Capital 0 incluyen ejercicios propios y adaptaciones identificadas en cada lección. En Fuentes hay referencias externas opcionales. El pasaporte se guarda en este navegador. Abrir un sitio externo no registra un logro.</p><p>Todo el dinero es ficticio. Los emisores son reales y sus fichas incluyen documentos de archivo. Mercado diario separa su demo ficticia de los cierres reales de Alpha Vantage cuando se importan o autorizan. En las otras partidas, las series de precios, tipos de cambio, empleos, gastos, aumentos y rendimientos se crearon para este ejercicio. En las ligas, la TPM y el IPC corresponden a publicaciones del Banco Central de Chile y del INE. La fuente fechada se revela con cada noticia. No hay operaciones reales ni recomendaciones de inversión.</p><p>Suponemos un contrato indefinido, sueldo íntegramente imponible bajo los topes y comisión AFP ilustrativa del 1 %. Se omiten aportes del empleador. Usamos la tabla de diciembre de 2026 durante todo el año ficticio.</p><ul>
  <li><a href="https://www.spensiones.cl/portal/institucional/594/w3-propertyvalue-9897.html" target="_blank" rel="noopener">Superintendencia de Pensiones · 10 % y comisión</a></li>
  <li><a href="https://www.chileatiende.gob.cl/fichas/5390" target="_blank" rel="noopener">ChileAtiende · Fonasa 7 %</a></li>
  <li><a href="https://www.afc.cl/empleadores/pagos-y-dudas-sobre-cotizaciones/necesito-cambiar-el-tipo-de-contrato/" target="_blank" rel="noopener">AFC Chile · 0,6 % del trabajador</a></li>
@@ -5311,11 +5818,13 @@ ${button('Pagar en 3 cuotas','repair:2','outline')}</div>
  ${tip('En el juego, el mercado teme menos ventas en cuotas. El −8 % es una hipótesis educativa. ¿El resultado basta para juzgar tu decisión?')}</section></div>
  <div class="actions"><a class="btn primary" href="#diario">Mercado diario ${icon('ArrowRight')}</a><a class="btn outline" href="#bolsa">Explorar Bolsa ${icon('ArrowRight')}</a><a class="btn outline" href="#hoy">Mercado hoy</a></div>`
  }
- return shell(['¿Cómo pagas el arreglo?','El mismo saldo, dos futuros','Del hogar a la Bolsa','¿Fue una buena decisión?'][stage],'Demo con datos iniciales preparados · No cambia tus partidas.',`<div class="demo"><div class="grow">${tag('Play','Demo rápida · '+(stage+1)+' de 4')}${reset}</div><div class="stepsbar"><i style="width:${25*(stage+1)}%"></i></div>${content}</div>`)
+ return shell(['¿Cómo pagas el arreglo?','El mismo saldo, dos futuros','Del hogar a la Bolsa','¿Fue una buena decisión?'][stage],'Demo con datos iniciales preparados · No cambia tus partidas.',`<div class="demo">${!stage?'<a href="#caso" class="rLink">Nuevo caso · El aumento →</a>':''}<div class="grow">${tag('Play','Demo rápida · '+(stage+1)+' de 4')}${reset}</div><div class="stepsbar"><i style="width:${25*(stage+1)}%"></i></div>${content}</div>`)
 }
 
 return {repair,demoTrade,demoView};})();
 modules["app.js"]=(()=>{
+const {casePage,caseAct} = modules["case.js"];
+const {dictionary,glossary,tune} = modules["studio.js"];
 const {clearCourses,resetTrial,fieldStart,fieldBar,coursePage,courseAction,courseInput} = modules["courses.js"];
 const {academyView,newScreen,eduAction,stamp,closed,eraseEd,resetEd} = modules["academy.js"];
 const {dailyView,dayAction,dailyChange,dailyEnter,clearDaily,leaveDaily} = modules["daily.js"];
@@ -5367,7 +5876,7 @@ function render(top=true){
  const m=currentMarket()
  $('header').innerHTML=header(current,l.stage!=='intro',l.stage==='finish')
  $('footer').innerHTML=footer
- $('main').innerHTML=fieldBar(current)+(coursePage(current)||academyView(current,l,markets)||(current==='diario'?dailyView():current==='demo'?demoView(demo,repair,invest):current==='hoy'?todayView(symbol):current==='vida'?lifeView(l):playing?marketView(m,tab,region):['bolsa','liga'].includes(current)?lobby(markets,current==='liga'):current==='laboratorio'?labView(id,other,notes,fromLife,m,drafts[id]):home(l,m,notes)))
+ $('main').innerHTML=fieldBar(current)+(current==='caso'?casePage():coursePage(current)||academyView(current,l,markets)||(current==='diario'?dailyView():current==='demo'?demoView(demo,repair,invest):current==='hoy'?todayView(symbol):current==='vida'?lifeView(l):playing?marketView(m,tab,region):['bolsa','liga'].includes(current)?lobby(markets,current==='liga'):current==='laboratorio'?labView(id,other,notes,fromLife,m,drafts[id]):home(l,m,notes)))
  document.title=($('main').querySelector('h1')?.innerText.replaceAll('\n',' ')||'Simuladores')+' · Capital 0'
  if(!local)$('footer').insertAdjacentHTML('afterbegin','<p>Almacenamiento local bloqueado. Avance temporal.</p>')
  if(top){
@@ -5399,6 +5908,8 @@ document.addEventListener('click',e=>{
  if(!el){if(!e.target.closest('nav'))hideNav();return}
  const [action,param]=el.dataset.do.split(':'),i=Number(param)
  let top=false,message=''
+ if(action==='word'||action==='words')return dictionary(i,show)
+ if(action==='story')return caseAct(i,render)
  if(action.startsWith('cs'))return courseAction(action,i,page(),render)
  if(action.startsWith('edu'))return eduAction(action,i,page(),render,notify)
  if(action.startsWith('day')){dayAction(action,param,{render,show,notify});return}
@@ -5500,6 +6011,8 @@ document.addEventListener('click',e=>{
  if(message&&local)notify(message)
 })
 document.addEventListener('input',({target:t})=>{
+ if(t.id==='wordFind'){$('wordList').innerHTML=glossary(t.value);return}
+ if(t.dataset.sandbox)return tune(t)
  if(t.id==='csRange'||t.dataset.courseTest!=null)return courseInput(page(),t)
  if(t.dataset.plan!=null){
   const i=Number(t.dataset.plan)
