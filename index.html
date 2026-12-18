@@ -1082,6 +1082,73 @@ label.cAnswer:not(.radio),.cTool label.grow:not(.radio){display:flex;margin-top:
  .raise .panel p{margin:7px 0}
  .raise .edfilters{margin:8px 0}
 }
+
+/* v8 · decisiones y defensa */
+:focus-visible{outline:3px solid #1244d3;outline-offset:4px}
+.v8Note,.v8Evidence{background:#f0f5ff;border:1px solid #d7e4ff;border-radius:16px;padding:16px;margin-block:16px;overflow-wrap:anywhere}
+.v8Note summary,.v8Note b{color:#183483}
+.v8Trail article{padding:18px 0;border-bottom:1px solid #dde5f2}
+.v8Trail b,.v8Trail progress{display:block;width:100%;margin:8px 0}
+.v8Other{margin-top:24px}
+.v8Other a strong{font-size:21px;color:var(--blue)}
+.v8Card{margin:20px 0;overflow-wrap:anywhere}
+.v8Card h2{margin-top:12px}
+.v8Stats,.p8pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:10px;margin:18px 0}
+.v8Stats div,.p8pair div{background:#edf4ff;padding:14px;border-radius:15px;color:#365178;font-size:14px}
+.v8Stats b,.p8pair b{display:block;font-size:clamp(18px,1.9vw,25px);color:#0f254f;letter-spacing:-.04em;margin-top:6px}
+.v8Paper{display:none}
+.orderbar{flex-wrap:wrap;gap:7px}
+.orderbar button,.orderbar .textlink{min-height:44px}
+.p8 .p8source{font-size:15px;color:#465e80;margin:12px 0 18px}
+.p8hero{isolation:isolate;background:#e2f0ff;border-radius:26px;overflow:hidden;position:relative}
+.p8 .edcopy{padding:clamp(28px,4vw,58px);max-width:64%}
+.p8 .edScene:after{background:linear-gradient(90deg,#e4f1ff 37%,#e4f1fff2 48%,#e4f1ff00 70%)}
+@media(max-width:780px){.p8 .edScene:after{background:linear-gradient(#e4f1ff calc(100% - 160px),transparent calc(100% - 70px))}}
+.p8 .grow{flex-wrap:wrap;gap:6px}
+.p8 .btn{white-space:normal}
+.p8 .p8pair{grid-template-columns:1fr 1fr}
+.v8Card input[type=checkbox]{flex-shrink:0}
+.v8Card .grow,.v8Note .row,.p8bar .row{flex-wrap:wrap}
+@media(min-width:781px) and (max-width:1050px){.p8 .edcopy h1{font-size:37px}.p8 .p8pair b{font-size:16px}.p8 .p8pair div{padding:10px 8px}}
+.p8 .edcopy h1{font-size:clamp(36px,4.5vw,65px);line-height:1.04;letter-spacing:-.055em;margin:19px 0}
+.p8 em{color:var(--blue);font-style:normal}
+.p8 .edcopy p,.p8total p{font-size:clamp(17px,1.6vw,22px);line-height:1.44;max-width:450px}
+.p8 .edcopy small,.p8total small{display:block;font-size:15px;margin-block:14px;color:#30496b}
+.p8 .actions{gap:12px}
+.p8 .p8total{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:clamp(20px,3vw,38px)}
+.p8total>b{font-size:clamp(48px,6vw,80px);letter-spacing:-.06em;line-height:1.1}
+.p8bar .row{font-size:17px;border:none;padding:14px 0 6px}
+.p8bar>div:last-child{height:12px;background:linear-gradient(to right,#eef2fa 49.7%,#9cabc2 49.7% 50.3%,#eef2fa 50.3%);border-radius:6px;position:relative}
+.p8bar i{position:absolute;height:100%;border-radius:4px}
+.p8> .wrap>details{margin-top:14px}
+.p8 .p8pair{margin-top:12px}
+@media(max-width:780px){
+ .p8 .edcopy{max-width:100%;padding:24px 18px 0}
+ .p8hero{padding-bottom:143px}
+ .p8 .edcopy h1{font-size:clamp(30px,8vw,43px)}
+ .p8 .edcopy .btn{padding-inline:12px;font-size:14px}
+ .p8 .edcopy .actions{gap:6px}
+ .p8 .p8pair{grid-template-columns:1fr 1fr}
+ .p8 .p8pair div{padding:10px 6px}
+ .p8 .p8pair b{font-size:clamp(14px,4.3vw,19px)}
+ .p8 .duo{gap:12px}
+ .p8 .duo>.panel{padding:15px}
+ .p8 .p8source{font-size:13px;margin-block:4px 10px}
+ .p8 .p8total small{margin:5px 0}
+ .p8 .p8total p{margin:8px 0}
+ .p8bar .row{padding:6px 0;font-size:15px}
+ .p8 .p8total>b{font-size:42px}
+ .p8 h1{font-size:28px;margin-bottom:10px}
+}
+@media print{
+ body:has(.v8Card) :is(header,footer,.skip,.btn,.cReturn,.v8Card label:has(textarea),.v8Card label:has(select),.wrap>*:not(.v8Card),#toast,dialog){display:none!important}
+ body:has(.v8Card) :is(.work,.wrap,.v8Card){margin:0;width:100%;max-width:none;padding:0;box-shadow:none;border:none}
+ .v8Card,.v8Card *{font-size:11pt!important;line-height:1.3}
+ .v8Card .v8Paper{display:block;white-space:pre-wrap}
+ .v8Evidence,.v8Card .radio{break-inside:avoid}
+ .v8Card .radio{padding:4px;min-height:0}
+ .v8Card .radio input{appearance:auto!important}
+}
 </style>
 </head>
 <body>
@@ -1093,6 +1160,185 @@ label.cAnswer:not(.radio),.cTool label.grow:not(.radio){display:flex;margin-top:
 <div id="toast" role="status"></div>
 <noscript>Para iniciar la simulación, activa JavaScript en tu navegador.</noscript>
 <script>"use strict";const modules={};
+modules["data.js"]=(()=>{
+// Sueldos, precios de juego y retornos hipotéticos en CLP.
+const profiles=[
+ {name:'Vida independiente',grade:'3.º y 4.º medio',job:'Diseño digital',gross:1250000,goal:1800000,target:'Estudios técnicos',base:[415000,185000,55000,80000,90000],min:[330000,145000,35000,0,0],text:'Compartes un departamento y quieres financiar tus próximos estudios.'},
+ {name:'Fundamentos',grade:'1.º y 2.º medio',job:'Asistente de tienda',gross:730000,goal:750000,target:'Tu primer computador',base:[210000,120000,40000,45000,60000],min:[180000,90000,25000,0,0],text:'Vives con tu familia, aportas a la casa y ahorras para estudiar.'}
+]
+const categories=[['House','Vivienda y cuentas'],['Utensils','Alimentación'],['Bus','Transporte'],['Gamepad2','Tiempo libre'],['PiggyBank','Fondo de emergencia']]
+const periods=['Enero – marzo','Abril – junio','Julio – septiembre','Octubre – diciembre']
+const instruments=[
+ {name:'Mantener el saldo',text:'Dinero disponible para tu meta. No genera intereses y puede perder poder de compra.',rates:[0,0,0,0]},
+ {name:'Depósito a plazo',text:'Retiro al cierre del trimestre. Paga 1 % en este ejercicio.',rates:[1,1,1,1]},
+ {name:'Fondo de acciones',text:'Cesta ficticia independiente de Bolsa. Su precio cambia y puedes perder parte del aporte.',rates:[-7,5,-4,9]}]
+const reasons=['Necesito dinero disponible','Quiero un resultado previsible','Puedo asumir pérdidas']
+const quiz=[
+ ['¿Qué monto puedes distribuir después de los descuentos obligatorios?',['El sueldo bruto','El sueldo líquido','Solo la cotización de salud'],1,'Tu sueldo líquido es lo que efectivamente recibes.'],
+ ['Un arreglo cuesta $120.000 o tres cuotas de $45.000. ¿Cuánto más pagas en cuotas?',['$15.000','$45.000','$135.000'],0,'Las cuotas suman $135.000. Restar el precio al contado da $15.000 de interés.'],
+ ['Si mantienes tu sueldo y suben los precios, ¿qué pasa con tu poder de compra?',['Aumenta','Se mantiene','Disminuye'],2,'Con la misma cantidad de pesos puedes comprar menos.']
+]
+
+// Archivo común a ambos episodios. Las preguntas y señales son hipótesis.
+const reports=[
+ "https://investors.grupofalabella.com/app/uploads/2020/12/Falabella-Earnings-Release-4Q-2020-SPA.pdf",
+ "https://www.cencosud.com/cencosud/site/docs/20220208/20220208163012/earnings_release_4t20__esp_.pdf",
+ "https://www.empresascopec.cl/wp-content/uploads/2021/04/Memoria-Empresas-Copec-2020.pdf",
+ "https://www.sec.gov/Archives/edgar/data/1161125/000121390021023927/f20f2020_bancodechile.htm",
+ "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
+ "https://www.sec.gov/Archives/edgar/data/1045810/000104581020000010/nvda-2020x10k.htm",
+ "https://www.sec.gov/Archives/edgar/data/789019/000156459020034944/msft-10k_20200630.htm",
+ "https://www.sec.gov/Archives/edgar/data/21344/000002134421000008/ko-20201231.htm",
+ "https://www.sec.gov/Archives/edgar/data/884394/000119312521009991/d33381d497.htm"
+]
+const catalog=[
+ ['Falabella','FALABELLA','Comercio','ShoppingBag','#138260','Tiendas, mejoramiento del hogar y servicios financieros. Cobra por productos y por financiar compras.','En el cuarto trimestre de 2020, Banco Falabella Chile registró un resultado operacional de $82.546 millones CLP. Es solo la operación bancaria chilena.','La venta a crédito podría impulsar compras grandes.','El crédito caro podría enfriar las ventas y aumentar atrasos.','¿Cuánto depende del pago en cuotas frente a Cencosud?','Aumenta la mora','Crece la venta al contado'],
+ ['Cencosud','CENCOSUD','Comercio','ShoppingCart','#235ace','Opera supermercados, tiendas y centros comerciales en varios países. Gana margen al revender productos.','En el cuarto trimestre de 2020 las ventas online del canal propio de supermercados crecieron 282,8 % interanual. Se refiere a ese canal, no a todas las ventas.','La compra frecuente de alimentos puede sostener el volumen.','Costos de distribución y monedas regionales pueden reducir el margen.','¿Qué parte del negocio resistiría una baja del consumo discrecional?','Suben los fletes','Aumenta el margen de supermercados'],
+ ['Empresas Copec','COPEC','Recursos','TreePine','#00787a','Grupo con negocios forestales y de distribución de combustibles. Importan tanto los volúmenes como los costos.','Su memoria 2020 distingue los negocios forestales de Arauco y de combustibles de Copec.','Una mejor demanda externa de celulosa podría favorecer al grupo.','Una desaceleración mundial puede golpear a varios negocios a la vez.','Compara el riesgo de exportar con el de vender en el mercado local.','Cae el precio de la celulosa','Sube el volumen distribuido'],
+ ['Banco de Chile','CHILE','Banca','Landmark','#293776','Recibe depósitos y presta a hogares y empresas. Obtiene intereses y comisiones.','Su informe de 2020 registra 334 sucursales de banca minorista al cierre del año.','Si el rendimiento de los créditos sube antes que el costo de los depósitos, mejora el margen.','Los atrasos pueden consumir esa mejora.','¿Cómo distinguirías alzas de margen y deterioro de cartera?','Sube la morosidad','Baja el costo de los depósitos'],
+ ['Apple','AAPL','Tecnología','Smartphone','#7050d7','Vende dispositivos, accesorios y servicios digitales. Importan el ciclo de renovación y la fidelidad.','Ventas netas del ejercicio fiscal 2020 de US$274.515 millones, frente a US$260.174 millones en 2019.','Los servicios podrían suavizar los ciclos del hardware.','Un consumidor con menos presupuesto puede postergar el recambio.','¿Qué mirarías en servicios además de las ventas de equipos?','Caen las ventas de teléfonos','Aumentan los ingresos por servicios'],
+ ['NVIDIA','NVDA','Tecnología','Monitor','#548221','Diseña procesadores gráficos y plataformas de cómputo para juegos y centros de datos.','Ingresos de US$10.918 millones en su ejercicio fiscal cerrado el 26 de enero de 2020.','Más cómputo podría aumentar los pedidos de chips.','Pagar por mucho crecimiento deja poco margen para decepciones.','¿Qué crecimiento ya estará reflejado en el precio?','Se aplazan compras de servidores','Aumentan los pedidos de chips'],
+ ['Microsoft','MSFT','Tecnología','LayoutGrid','#0079a7','Vende licencias, suscripciones y servicios de nube para empresas y hogares.','Ingresos de US$143.015 millones en el año fiscal a junio de 2020, frente a US$125.843 millones en 2019.','Renovar suscripciones puede hacer más predecibles los ingresos.','Los centros de datos exigen inversión aun si la demanda se frena.','¿Qué costo de crecer buscarías en el informe anual?','Bajan las renovaciones','Mejora el margen de la nube'],
+ ['Coca-Cola','KO','Bebidas','Package','#bf414c','Vende concentrados y bebidas. Trabaja con una red de embotelladores y distribuidores.','Ingresos operativos netos 2020 de US$33.014 millones, frente a US$37.266 millones en 2019.','Una marca conocida podría conservar clientes pese a un cambio de precio.','Envases e insumos más caros pueden reducir el margen.','¿Qué pasa con el volumen si sube el precio por botella?','Caen los volúmenes','Se abaratan los insumos'],
+ ['SPDR S&P 500','SPY','ETF','ChartPie','#c2760e','Una cuota da exposición a una cesta de acciones grandes de EE. UU. Busca seguir al S&P 500.','El prospecto de enero de 2021 describe la réplica del índice antes de gastos. No garantiza el mismo retorno.','Repartir entre emisores reduce la dependencia de una firma.','La cesta también puede caer y comparte empresas con tu cartera.','¿Si ya tienes Apple, cuánta tecnología podrías estar repitiendo?','Aumenta la concentración del índice','Cambia mi necesidad de pesos']
+]
+const companies=catalog.map(([name,code,sector,icon,color,model,fact,strength,risk,question,...signals],i)=>({
+ name,code,sector,icon,color,model,fact,strength,risk,question,signals,report:reports[i],
+ venue:i<4?'Bolsa de Santiago':i<7?'Nasdaq':i===7?'NYSE':'NYSE Arca',
+ kind:i===8?'Cuota de ETF':'Acción ordinaria',country:i<4?'Chile':'EE. UU.',usd:i>=4,
+ tv:(i<4?'BCS':i<7?'NASDAQ':i===7?'NYSE':'AMEX')+':'+code
+}))
+
+return {profiles,categories,periods,instruments,reasons,quiz,companies};})();
+modules["episodes.js"]=(()=>{
+// Public release dates and facts are separate from fictional prices and explanations.
+const bank='https://www.bcentral.cl/contenido/-/details/'
+const ine='https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/'
+const editions=[
+ {name:'Partida libre',code:'Libre',span:'6 meses',dates:['Inicio','Mes 2','Mes 3','Mes 4','Mes 5','Mes 6','Cierre'],about:'Prueba seis meses ficticios con ocho empresas reales y un ETF.',fx:[800,810,840,800,790,820,850],prices:[
+ [2500,2700,2600,2400,2550,2800,3000],[1500,1550,1540,1450,1550,1600,1570],[6000,6020,6300,6600,6450,6370,6300],[100,103,102,98,99,107,110],
+ [150,151,144,145,150,156,160],[200,222,180,175,198,215,192],[300,315,295,301,320,328,315],[60,61,62,59,60,62,65],[400,411,380,375,393,420,405]],events:[
+ ['Más compras digitales','Hogares y tiendas aceleran la compra de equipos.','El comercio y los proveedores de tecnología captan el entusiasmo del mercado.'],
+ ['Expectativas demasiado altas','Los pedidos crecen menos de lo que se esperaba.','El mercado penaliza las promesas de crecimiento. Un dólar más caro amortigua la caída en pesos.'],
+ ['Suben los fletes','La energía encarece el transporte.','El mercado teme por los márgenes de las tiendas y favorece al sector de recursos.'],
+ ['Se reactivan los pedidos','Una nueva ola de inversión impulsa centros de datos.','Los fabricantes de chips y las plataformas de nube comparten un impulso.'],
+ ['El crédito se abarata','La oferta de financiamiento se amplía.','Las tiendas y los bancos podrían ganar por volumen, con riesgo de mora.'],
+ ['Nueva competencia en chips','Un proveedor ofrece alternativas de bajo costo.','La tecnología retrocede en dólares. Comprueba cómo el cambio de moneda altera el efecto.']
+ ]},
+ {name:'Liga Cordillera',code:'C21',span:'Oct – dic 2021',dates:['1 oct 2021','1 nov 2021','1 dic 2021','31 dic 2021'],about:'Tres decisiones en Chile. Mismo millón inicial, precios, noticias y comisiones para el curso.',prices:[[2500,2300,2260,2100],[1500,1470,1410,1430],[6000,6100,6330,6200],[100,104,103,105],
+ [150,147,154,150],[200,188,213,191],[300,295,307,290],[60,61,59,60],[400,394,410,398]],fx:[800,820,790,830],
+ events:[
+  ['Sube la tasa de política monetaria','El Banco Central subió la TPM desde 1,50 % hasta 2,75 %.','Financiar compras nuevas podría costar más. Falabella cae más que Cencosud, donde pesan las compras básicas. Al banco le favorece un mayor margen supuesto. Las cuotas ya pactadas a tasa fija se mantienen.','13 oct 2021','Banco Central de Chile','https://www.bcentral.cl/documents/33528/3225953/13octubre2021_Comunicado_RPM.pdf/af6dd5e2-ac96-2143-8ada-399496498a21?t=1691758228363'],
+  ['Aumenta el costo del transporte','El IPC de octubre subió 1,3 % mensual. Transporte aumentó 3,9 %.','Las tiendas absorben parte de los costos de reparto. El dólar retrocede y resta valor en pesos a las posiciones de EE. UU.','8 nov 2021','INE',ine+'2021/11/08/ipc-de-octubre-aument%C3%B3-1-3-respecto-al-mes-anterior'],
+  ['Nueva decisión de tasas','El Banco Central elevó la TPM en 125 puntos base hasta 4,00 %.','El comercio a crédito vuelve a resentirse. Las compras habituales amortiguan el efecto en supermercados. Un dólar más alto protege parte de la cartera exterior.','14 dic 2021','Banco Central de Chile',bank+'monetary-policy-meeting-december-2021']
+ ]},
+ {name:'Liga Pacífico',code:'P23',span:'Jul – sep 2023',dates:['1 jul 2023','1 ago 2023','1 sep 2023','30 sep 2023'],about:'Un segundo trimestre para probar otra estrategia frente a noticias de Chile.',prices:[[2500,2675,2600,2890],[1500,1560,1580,1600],[6000,5970,5800,6020],[100,97,95,98],
+ [150,157,150,155],[200,220,194,226],[300,318,304,323],[60,60,62,61],[400,415,398,426]],fx:[800,770,810,750],
+ events:[
+  ['El Banco Central recorta la tasa','La TPM bajó 100 puntos base y quedó en 10,25 %.','El mercado del juego anticipa una recuperación de las ventas en cuotas y menos margen para la banca. Un dólar más barato reduce las ganancias en pesos.','28 jul 2023','Banco Central de Chile',bank+'monetary-policy-meeting-july-2023'],
+  ['Sube el precio de los alimentos','El IPC de julio varió 0,4 % mensual. Alimentos y bebidas no alcohólicas subieron 1,2 %.','Se reduce el presupuesto para compras postergables. El supermercado logra trasladar costos al precio. La tecnología corrige por expectativas altas.','8 ago 2023','INE',ine+'2023/08/08/ipc-de-julio-present%C3%B3-una-variaci%C3%B3n-mensual-de-0-4'],
+  ['Nuevo recorte de la TPM','La tasa de política monetaria bajó 75 puntos base hasta 9,50 %.','La demanda de crédito podría mejorar. Las tecnológicas suben en dólares, pero la apreciación del peso diluye la subida. Son hipótesis, no reglas.','5 sep 2023','Banco Central de Chile',bank+'comunicado-rpm-septiembre-2023']
+ ]}
+]
+const lessons=[
+ ['¿En qué te estás arriesgando?','Si inviertes $800.000 en una sola empresa y cae 10 %, pierdes $80.000 antes de comisiones. Con $200.000 en esa empresa perderías $20.000.'],
+ ['¿Qué es la TPM?','Es la tasa de política monetaria del Banco Central. Influye en el costo del crédito. Una empresa con deudas que vencen pronto podría sentir más un cambio de tasa. Un punto porcentual equivale a 100 puntos base.'],
+ ['Empresa y precio','Si la utilidad anual por acción es $500, pagar $10.000 equivale a 20 veces esa utilidad. Un precio alto puede reflejar expectativas que luego no se cumplen.'],
+ ['El costo de moverse','Comprar y luego vender $100.000 al mismo precio cuesta $600 entre las dos comisiones. Antes de cambiar, identifica qué dato nuevo afecta tu tesis.'],
+ ['Riesgos compartidos','Aunque tengas tres acciones, dos pueden depender del mismo factor. Un combustible caro afecta a una empresa de transporte y a un supermercado que paga por distribuir.'],
+ ['Plazo y liquidez','El dinero que necesitarás mañana puede perder valor hoy en acciones. Por eso tu reserva familiar queda fuera de esta partida.']
+]
+
+return {editions,lessons};})();
+modules["exchange.js"]=(()=>{
+const {companies} = modules["data.js"];
+const {editions} = modules["episodes.js"];
+const capital=1000000
+function newMarket(mode=0){
+ return {mode,round:0,cash:capital,units:companies.map(()=>0),trades:[],history:[],values:[capital]}
+}
+const done=m=>m.round>=editions[m.mode].events.length
+const fx=(m,r=m.round)=>editions[m.mode].fx[r]
+const localPrice=(m,id,r=m.round)=>editions[m.mode].prices[id][r]
+// Cada unidad de EE. UU. representa 1/10 de acción o cuota. Tipos múltiplos de 10.
+const price=(m,id,r=m.round)=>localPrice(m,id,r)*(companies[id].usd?fx(m,r)/10:1)
+const value=m=>m.cash+m.units.reduce((s,n,i)=>s+n*price(m,i),0)
+const fee=gross=>gross?Math.max(1,Math.round(gross*3/1000)):0
+const maxBuy=(cash,p)=>{
+ if(!Number.isFinite(cash)||cash<0||!Number.isSafeInteger(p)||p<1)return 0
+ let qty=Math.floor(cash/p)
+ while(qty>0&&qty*p+fee(qty*p)>cash)qty--
+ return qty
+}
+function quote(m,id,qty,side){
+ if(done(m)||!Number.isInteger(id)||!companies[id]||!Number.isSafeInteger(qty)||qty<=0||![1,-1].includes(side))return null
+ const p=price(m,id),gross=qty*p
+ if(!Number.isSafeInteger(gross))return null
+ const cost=fee(gross),delta=-gross*side-cost
+ return {price:p,gross,cost,delta,valid:side===1?m.cash+delta>=0:m.units[id]>=qty}
+}
+function trade(m,id,qty,side,thesis){
+ const q=quote(m,id,qty,side)
+ if(!q?.valid||!thesis||!['expect','fact','risk'].every(k=>typeof thesis[k]==='string'&&thesis[k].trim()))return null
+ const units=[...m.units]
+ units[id]+=qty*side
+ const t={id,qty,side,...q,round:m.round,thesis:{...thesis}}
+ return {...m,cash:m.cash+q.delta,units,trades:[...m.trades,t]}
+}
+function advance(m,response=''){
+ if(done(m))return m
+ const n={...m,round:m.round+1}
+ const changes=m.units.map((u,i)=>u*(price(n,i)-price(m,i)))
+ const fees=m.trades.filter(t=>t.round===m.round).reduce((s,t)=>s+t.cost,0)
+ const currency=m.units.reduce((v,u,i)=>v+(companies[i].usd?u*localPrice(n,i)*((fx(n)-fx(m))/10):0),0)
+ const record={currency,cash:m.cash,units:[...m.units],changes,fees,response}
+ return {...n,history:[...m.history,record],values:[...m.values,value(n)]}
+}
+// All investable benchmarks pay the same commission as a player, hold whole game units
+// and keep unused cash. The index alone is a frictionless theoretical series.
+function indexValue(m,r=m.round){
+ return Math.round(capital*companies.reduce((s,c,i)=>s+price(m,i,r)/price(m,i,0),0)/companies.length)
+}
+function reference(m,weights){
+ const units=weights.map((w,i)=>maxBuy(Math.floor(capital*w),price(m,i,0)))
+ const cash=capital-units.reduce((s,n,i)=>{const v=n*price(m,i,0);return s+v+fee(v)},0)
+ return m.values.map((_,r)=>r===0?capital:cash+units.reduce((s,n,i)=>s+n*price(m,i,r),0))
+}
+function drawdown(values){
+ let peak=values[0],worst=0
+ for(const v of values){peak=Math.max(peak,v);worst=Math.max(worst,(peak-v)/peak)}
+ return worst*100
+}
+const balanced=companies.map(()=>1/companies.length)
+const cautious=balanced.map(w=>w*.6)
+function ranking(m){
+ const portfolios=[['Equilibrada',balanced],['Cauta',cautious],['Tecnología',companies.map(c=>c.sector==='Tecnología'?1/3:0)],['Solo SPY',companies.map(c=>+(c.code==='SPY'))],['Todo en efectivo',companies.map(()=>0)]]
+ return [['Tu cartera',m.values],...portfolios.map(([name,w])=>[name,reference(m,w)])]
+  .map(([name,series])=>({name,final:series.at(-1),drawdown:drawdown(series)})).sort((a,b)=>b.final-a.final)
+}
+function attribution(m){
+ const impact=companies.map((_,i)=>m.history.reduce((s,h)=>s+h.changes[i],0))
+ const costs=m.trades.reduce((s,t)=>s+t.cost,0)
+ const avgCash=m.history.length?m.history.reduce((s,h,r)=>s+h.cash/(m.values[r]-h.fees),0)/m.history.length:0
+ // Counterfactual: put the uninvested cash in the same companies each period
+ // in equal parts. This is a one-period attribution, without compounding.
+ const missed=m.history.reduce((sum,h,r)=>sum+h.cash*companies.reduce((s,c,i)=>s+(price(m,i,r+1)/price(m,i,r)-1)/companies.length,0),0)
+ const currency=m.history.reduce((v,h)=>v+h.currency,0)
+ return {impact,currency,costs,avgCash,missed:Math.round(missed)}
+}
+
+// Shocks are independent thought experiments and never mutate positions.
+function stress(m,scenario){
+ const changes=m.units.map((n,i)=>{
+  const c=companies[i]
+  const rate=scenario===0?(c.usd?-.05:0):scenario===1?(c.sector==='Tecnología'?-.12:i===8?-.03:0):c.sector==='Comercio'?-.08:c.sector==='Banca' ? .02 : 0
+  return Math.round(n*price(m,i)*rate)
+ })
+ const delta=changes.reduce((a,b)=>a+b,0)
+ return {delta,changes,after:value(m)+delta}
+}
+
+return {capital,newMarket,done,fx,localPrice,price,value,fee,maxBuy,quote,trade,advance,indexValue,reference,drawdown,balanced,cautious,ranking,attribution,stress};})();
 modules["icons.js"]=(()=>{
 // Lucide. See assets/LICENSE-lucide.txt
 const icons = {
@@ -3279,6 +3525,124 @@ function chart(series,labels,id){
 }
 
 return {money,pct,escapeHtml,icon,button,tag,row,tip,line,mark,logo,pixel,shell,tabs,chart};})();
+modules["decision.js"]=(()=>{
+const {companies} = modules["data.js"];
+const {editions} = modules["episodes.js"];
+const {trade,price,localPrice,fx,value,done,drawdown,capital,attribution} = modules["exchange.js"];
+const {button,tag,icon,row,money,pct,escapeHtml,tip} = modules["ui.js"];
+const signed8=x=>(x>0?'+':'')+money(x)
+const choices8=(m,r)=>[...m.trades,...m.waits||[]].filter(t=>t.round===r)
+function recordWait(m,id,qty,thesis){
+ const trial=trade(m,id,qty,1,thesis)
+ if(!trial||choices8(m,m.round).some(t=>t.id===id))return null
+ const record={...trial.trades.at(-1),wait:true}
+ return {...m,waits:[...m.waits||[],record]}
+}
+function breakdown(m,t){
+ const {id,round:r,qty}=t
+ if(r>=m.round)return null
+ const change=qty*(price(m,id,r+1)-price(m,id,r))
+ const dollar=companies[id].usd?qty*localPrice(m,id,r+1)*((fx(m,r+1)-fx(m,r))/10):0
+ return {stock:change-dollar,dollar,cost:t.cost,delta:t.side*change-t.cost}
+}
+function decisionLabel(t){return (t.wait?'Esperar':t.side===1?'Comprar':'Vender')+' · '+companies[t.id].code+' × '+t.qty}
+function waitLine(m,t){
+ const b=breakdown(m,t)
+ const revised=m.trades.some(x=>x.id===t.id&&x.round===t.round)
+ return `<article class="reason"><b>${decisionLabel(t)}</b><p>${escapeHtml(t.thesis.expect)} · ${escapeHtml(t.thesis.fact)}</p><small>Cambiaría si… ${escapeHtml(t.thesis.risk)}</small>
+ ${t.thesis.argument?`<p>${escapeHtml(t.thesis.argument)}</p>`:''}
+ ${revised?tip('Más tarde operaste este activo el mismo mes. Tu primera idea se conserva sin atribuirle un resultado.'):b?`<div class="verdict">Por esperar, este monto tuvo efecto $0. Comprar en ese instante y mantener al cierre habría dado <b>${signed8(b.delta)}</b> frente a dejar ese monto en efectivo. Precio ${signed8(b.stock)} · dólar ${signed8(b.dollar)} · comisión ${money(-b.cost)}. Comparación aislada de un mes. No reconstruye compras posteriores.</div>`:'<small>Sin orden ni reserva de dinero. Se comparará al cierre.</small>'}</article>`
+}
+function overlap(m){
+ const direct=[4,5,6].reduce((s,i)=>s+m.units[i]*price(m,i),0)
+ const etf=m.units[8]*price(m,8)
+ return `<div class="v8Note"><b>¿Dos compras, un mismo riesgo?</b>
+ <p>Supuesto del taller · De cada $100 en SPY, imaginamos $25 expuestos al mismo choque que Apple, NVIDIA y Microsoft. El peso es ilustrativo.</p>
+ ${row('Tecnología directa',money(direct))}${row('Dentro de la cesta · 25 %',money(Math.round(etf*.25)))}
+ ${row('Exposición conjunta',pct((direct+etf*.25)*100/value(m)))}
+ <small>Si ese grupo cae 12 %, el resto queda estable y el dólar se mantiene, la cesta cae 3 %. Pruébalo abajo.</small>
+ <details><summary>Otro caso · $100.000 en chips y $200.000 en el ETF. ¿Cuánto arriesgas en el grupo?</summary><p>$150.000 expuestos. Una caída del 12 % restaría $18.000 contando la parte que se repite.</p></details></div>`
+}
+function card8(m){
+ const e=editions[m.mode],d=attribution(m),net=value(m)-capital
+ const concentration=Math.max(0,...m.history.map((h,r)=>Math.max(...h.units.map((n,i)=>n*price(m,i,r)))/(m.values[r]-h.fees)))
+ const pick=m.defense||0
+ const opts=m.history.map((h,r)=>`<option value="${r}" ${pick===r?'selected':''}>Mes ${r+1} · ${e.dates[r]}</option>`).join('')
+ const list=choices8(m,pick),h=m.history[pick]
+ return `<section class="panel v8Card">
+ <div class="grow">${tag('Trophy',e.code+' · Ficha de aula')}${button('Imprimir o guardar PDF','defendPrint','outline','FileText')}</div>
+ <h2>Defiende una decisión</h2>
+ <small>${e.name} · ${e.span} · CLP ficticios · Desde $1.000.000 · Precios y dólar simulados</small>
+ <div class="v8Stats"><div>Retorno<b>${pct(net/10000)}</b></div><div>Caída máxima<b>${pct(drawdown(m.values))}</b></div><div>Máx. en un activo<b>${pct(concentration*100)}</b></div></div>
+ <small>Concentración al iniciar cada mes tras operar. Caída entre cierres. Precio ${signed8(net+d.costs-d.currency)} · dólar ${signed8(d.currency)} · comisiones ${money(-d.costs)} · neto ${signed8(net)}.</small>
+ <label>Mes para defender<select id="pickDefense">${opts}</select></label>
+ <h3>${e.dates[pick]} · Lo que sabía</h3>
+ <p>${pick?e.events[pick-1][1]:'Disponía de las fichas de archivo y el precio inicial.'} ${escapeHtml(h.response)}</p>
+ ${list.map(t=>`<div class="v8Evidence"><b>${decisionLabel(t)} · ${money(t.price)} por unidad</b><p>${escapeHtml(t.thesis.expect)} · ${escapeHtml(t.thesis.fact)} ${escapeHtml(t.thesis.argument||'')}</p><small>Revisaría si… ${escapeHtml(t.thesis.risk)}</small></div>`).join('')||'<p>Conservé mi cartera sin registrar una tesis de activo.</p>'}
+ <h3>Después · ${e.events[pick][0]}</h3><p>${e.events[pick][1]} Cambio neto del mes · ${signed8(m.values[pick+1]-m.values[pick])}.</p>
+ ${m.history[pick+1]?`<small>En la decisión siguiente · ${escapeHtml(m.history[pick+1].response)}</small>`:''}
+ <label>¿Qué mantendrías o cambiarías y por qué?<textarea id="defenseText" maxlength="480" rows="3" placeholder="Contrasta la noticia con tu señal inicial. Omite nombres.">${escapeHtml(m.feedback?.[pick]||'')}</textarea></label>
+ <p class="v8Paper">${escapeHtml(m.feedback?.[pick]||'Reflexión pendiente')}</p>
+ <p><b>Mención al argumento</b> · En parejas, marca lo que puedas demostrar. Defiendan la decisión incluso si hubiera ocurrido el resultado contrario.</p>
+ ${['Dato anterior y pertinente','Riesgo y señal de revisión concretos','Respuesta a la noticia con una razón'].map((t,i)=>`<label class="radio"><input type="checkbox" data-vote="${i}" ${m.vote?.[pick]?.[i]?'checked':''}>${t}</label>`).join('')}
+ <small>Revisión humana · La rentabilidad se compara por separado. Esta ficha vive en este navegador.</small></section>`
+}
+
+return {signed8,choices8,recordWait,breakdown,decisionLabel,waitLine,overlap,card8};})();
+modules["pitch.js"]=(()=>{
+const {companies} = modules["data.js"];
+const {newMarket,trade,advance,value,quote} = modules["exchange.js"];
+const {recordWait,breakdown,signed8} = modules["decision.js"];
+const {icon,tag,money,button,row} = modules["ui.js"];
+const idea={expect:'Subirá en USD',fact:companies[4].fact,risk:'Se postergan los recambios y caen las ventas de equipos.'}
+let result=null,fixed=false
+function pitchAction(n,render){
+ fixed=n===3
+ if(!n)result=null
+ else if(n===1||n===2){
+  const m=newMarket(1)
+  result=advance(n===1?trade(m,4,50,1,idea):recordWait(m,4,50,idea),'Probar una hipótesis sobre ventas y precio')
+ }
+ render(n<3)
+ if(n>=3)document.querySelector('[data-do="demo8:'+(fixed?4:3)+'"]')?.focus({preventScroll:true})
+}
+function pitchView(){
+ const m=newMarket(1),q=quote(m,4,50,1)
+ let screen
+ if(!result)screen=`<div class="p8hero"><div class="edScene"></div><div class="edcopy">
+ <div class="kicker">Santiago · 1 oct 2021</div>
+ <h1>¿Qué compraste<br>además de <em>Apple?</em></h1>
+ <p>La tesis de Antonia · «Apple venderá más equipos. Creo que la acción subirá en dólares».</p>
+ <small>50 unidades de juego = 5 acciones · US$150 cada una · dólar a $800</small>
+ <div class="actions">${button('Invertir '+money(q.gross),'demo8:1','primary') }${button('Esperar','demo8:2','outline','Clock')}</div>
+ <small>Capital ficticio $1.000.000 · Comisión ${money(q.cost)} al comprar</small></div></div>
+ <details><summary>¿En qué se basó?</summary><p>${idea.fact} Las ventas totales incluyen servicios. Por sí solas no demuestran que vaya a vender más equipos ni que suba la acción. Revisaría su tesis si las familias aplazan el recambio.</p></details>`
+ else{
+ const t=result.trades[0]||result.waits[0],x=breakdown(result,t)
+ const effect=fixed?0:x.dollar,gain=x.stock+effect-x.cost
+ const amounts=[['Acción en USD',x.stock],['Dólar en CLP',effect],['Comisión',-x.cost]]
+ screen=`<h1>${t.wait?'Esperaste. Tu millón sigue intacto.':fixed?'Misma acción, dólar sin cambios.':'Apple cayó. Ganaste en pesos.'}</h1>
+ <div class="duo"><section class="panel"><div class="kicker">${fixed?'Otra hipótesis':'1 oct → 1 nov 2021'} · Simulación</div>
+ <div class="p8pair"><div>Apple<b>US$150 → 147</b></div><div>Dólar<b>$800 → ${fixed?'800':'820'}</b></div></div>
+ <small>${t.wait?'Si hubieras comprado':'Cambio de tu cartera'} · CLP</small>
+ ${amounts.map(([name,v])=>`<div class="p8bar">${row(name,signed8(v))}<div><i style="width:${Math.abs(v)/300}%;left:${v<0?50+v/300:50}%;background:${v<0?'#c54529':'#008273'}"></i></div></div>`).join('')}
+ </section><section class="panel p8total">
+ <small>${t.wait?'Compra frente a esperar':'Resultado del mes'} · Sin vender</small>
+ <b class="${gain<0?'bad':'good'}">${signed8(gain)}</b>
+ <p>${t.wait?'El monto corresponde a la compra alternativa. ':''}${fixed?'Con el dólar a $800, la caída del precio y la comisión pesan completas.':'El dólar compensó la caída. La predicción sobre la acción falló.'}</p>
+ ${button(fixed?'Volver al dólar de $820':'¿Y si el dólar no cambia?',fixed?'demo8:4':'demo8:3','primary','RefreshCcw')}
+ <small>Patrimonio de tu decisión en el juego · ${money(t.wait?value(result):1000000+gain)}</small>
+ </section></div>
+ <details><summary>Otro caso · El precio en dólares queda igual y el dólar baja 5 %. ¿Qué pasa en pesos?</summary><p>Por cada $100.000 invertidos en el activo, pierdes $5.000 antes de costos. El precio de la acción no explica la pérdida.</p></details>
+ <details><summary>De dónde salen los pesos</summary><p>5 × (147 − 150) × 800 = −$12.000. Luego 5 × 147 × ${fixed?0:20} = ${money(effect)} por cambio de moneda. Comprar costó 0,3 % sobre $600.000. No hay venta, dividendos ni impuestos. Esperar conserva el millón. Solo se altera el dólar final en la comparación.</p></details>
+ <div class="actions"><a class="btn outline" href="#bolsa-1">Abrir Liga Cordillera ${icon('ArrowRight',18)}</a><a class="textlink" href="#clase-2-3">El dólar en una compra cotidiana</a></div>`
+ }
+ return `<div class="work raise p8"><div class="wrap"><div class="grow">${tag('Play','Demo · Cordillera')}${button('Reiniciar demo','demo8:0','plain','RotateCcw')}</div>
+ <p class="p8source">Empresa real · Precios y dólar ficticios · Ejercicio independiente de tus partidas</p>
+ ${screen}<div class="actions"><a class="textlink" href="#caso">Caso · El aumento</a><a class="textlink" href="#demo">Demo del notebook</a></div></div></div>`
+}
+
+return {pitchAction,pitchView};})();
 modules["case.js"]=(()=>{
 const {icon,pixel,button,money,pct} = modules["ui.js"];
 // All monetary values and price paths below are classroom scenarios.
@@ -3645,60 +4009,125 @@ const further={
 }
 
 return {chapters,further};})();
-modules["data.js"]=(()=>{
-// Sueldos, precios de juego y retornos hipotéticos en CLP.
-const profiles=[
- {name:'Vida independiente',grade:'3.º y 4.º medio',job:'Diseño digital',gross:1250000,goal:1800000,target:'Estudios técnicos',base:[415000,185000,55000,80000,90000],min:[330000,145000,35000,0,0],text:'Compartes un departamento y quieres financiar tus próximos estudios.'},
- {name:'Fundamentos',grade:'1.º y 2.º medio',job:'Asistente de tienda',gross:730000,goal:750000,target:'Tu primer computador',base:[210000,120000,40000,45000,60000],min:[180000,90000,25000,0,0],text:'Vives con tu familia, aportas a la casa y ahorras para estudiar.'}
+modules["paths.js"]=(()=>{
+const {money} = modules["ui.js"];
+const routes8=[
+ ['Turnos y entregas','¿Reparar hoy o compartir un equipo? Tu agenda puede valer más que la reparación.'],
+ ['La pieza que se libera','Tu compañera se va. El arriendo y la distancia al trabajo cambian juntos.'],
+ ['Menos horas en la tienda','La tienda reduce turnos. ¿Qué estás dispuesto a comprometer para sostener tus ingresos?'],
+ ['Una red de apoyo','Un cambio de horario en tu familia pone en juego tus tardes y tu fondo.']
 ]
-const categories=[['House','Vivienda y cuentas'],['Utensils','Alimentación'],['Bus','Transporte'],['Gamepad2','Tiempo libre'],['PiggyBank','Fondo de emergencia']]
-const periods=['Enero – marzo','Abril – junio','Julio – septiembre','Octubre – diciembre']
-const instruments=[
- {name:'Mantener el saldo',text:'Dinero disponible para tu meta. No genera intereses y puede perder poder de compra.',rates:[0,0,0,0]},
- {name:'Depósito a plazo',text:'Retiro al cierre del trimestre. Paga 1 % en este ejercicio.',rates:[1,1,1,1]},
- {name:'Fondo de acciones',text:'Cesta ficticia independiente de Bolsa. Su precio cambia y puedes perder parte del aporte.',rates:[-7,5,-4,9]}]
-const reasons=['Necesito dinero disponible','Quiero un resultado previsible','Puedo asumir pérdidas']
-const quiz=[
- ['¿Qué monto puedes distribuir después de los descuentos obligatorios?',['El sueldo bruto','El sueldo líquido','Solo la cotización de salud'],1,'Tu sueldo líquido es lo que efectivamente recibes.'],
- ['Un arreglo cuesta $120.000 o tres cuotas de $45.000. ¿Cuánto más pagas en cuotas?',['$15.000','$45.000','$135.000'],0,'Las cuotas suman $135.000. Restar el precio al contado da $15.000 de interés.'],
- ['Si mantienes tu sueldo y suben los precios, ¿qué pasa con tu poder de compra?',['Aumenta','Se mantiene','Disminuye'],2,'Con la misma cantidad de pesos puedes comprar menos.']
-]
+const opt=(name,info,props={})=>({name,info,...props})
+const event=(icon,title,intro,lesson,...choices)=>({icon,title,intro,lesson,choices})
+const credit=(debt,interest)=>({debt,interest,impact:'Tres cuotas de '+money(debt/3)+' a partir del próximo mes.'})
+function chapter(l,original){
+ const [a,b,c]=l.log,ed=l.edition,q=l.q
+ const owes=l.debt>0
+ if(q===0){
+  if(ed===0){
+   const e=original(l)
+   e.choices[3].impact='De abril a junio pierdes el horario de estudio entre semana.'
+   e.choices.push(opt('Compartir el costo','Usa $90.000 del fondo y $90.000 del saldo. Recuperas el equipo hoy.',{reserve:90000,cost:90000}))
+   return e
+  }
+  if(ed===1)return event('House','Se desocupa una pieza','Tu compañera deja el departamento. Puedes cubrir una parte extra, mudarte cerca de tu familia o buscar un reemplazo por tu cuenta.','Un costo único de mudanza y una diferencia de arriendo mensual se comparan sobre el mismo plazo.',
+   opt('Pagar la mudanza','$135.000 hoy. Ahorras $35.000 mensuales de abril a diciembre, pero viajas más.',{cost:135000,fixed:-35000,flag:'far',impact:'La distancia limita el trabajo presencial de junio.'}),
+   opt('Reservar una pieza cercana','$90.000 del fondo para una agencia. Conservas el gasto mensual y la cercanía.',{reserve:90000,flag:'near',impact:'Puedes atender pedidos de última hora en junio.'}),
+   opt('Compartir con otra persona','Sin pago inicial. Asumes $25.000 extra al mes por nueve meses, con tardes libres.',{fixed:25000,flag:'near'}),
+   opt('Buscar reemplazo','Sin desembolso. Te encargas de las visitas en las tardes hasta junio.',{flag:'visits',impact:'No podrás tomar turnos durante las visitas.'}))
+  if(ed===2)return event('Clock','La tienda acorta la jornada','Por obras, entre abril y junio faltarán $100.000 brutos al mes. Puedes buscar un traslado o aceptar un contrato distinto.','Un recorte del bruto cambia también las cotizaciones. Comprueba el efecto líquido en abril.',
+   opt('Aceptar el recorte','Pierdes $100.000 brutos por mes solo en el segundo trimestre. Mantienes tus horarios.',{raise:-100000,flag:'cut'}),
+   opt('Trasladarme con un pase','$60.000 de saldo y $60.000 del fondo para traslados. Conservas el sueldo, pierdes tus tardes.',{cost:60000,reserve:60000,flag:'commute'}),
+   opt('Financiar el traslado','Tres cuotas de $44.000 desde abril por el mismo pase de $120.000. Mantienes el sueldo y viajas por las tardes.',{...credit(132000,12000),flag:'commute'}),
+   opt('Cambiar al fin de semana','El sueldo se mantiene. Reservas tus sábados hasta septiembre para el local de reemplazo.',{flag:'shift',impact:'Los sábados de junio y septiembre ya tienen dueño.'}))
+  return event('House','¿Quién retira a tu hermana?','Los turnos de tu mamá cambiaron. En abril se necesita apoyo al salir del colegio. La familia acuerda tres meses de cuidado.','Valora las tardes que te quedan para trabajar y estudiar, además de los pesos.',
+   opt('Turnarnos con una vecina','Pones $45.000 del fondo para traslados y cubres dos tardes por semana.',{reserve:45000,flag:'half'}),
+   opt('Cubrir las cinco tardes','Sin gasto. Te quedan los fines de semana.',{flag:'care',impact:'No podrás ir a la práctica de junio.'}),
+   opt('Pagar apoyo completo','$135.000 del saldo por el trimestre. Conservas todas las tardes.',{cost:135000,flag:'open'}),
+   opt('Acordar pagos mensuales','El mismo apoyo por tres pagos de $48.000. Interés total de $9.000.',{...credit(144000,9000),flag:'open'}))
+ }
+ if(q===1){
+  const restore=a.flag==='cut'?100000:0
+  if(ed===0){
+   const e=original(l)
+   e.lesson='La certificación exige cinco tardes y no protege los turnos. El encargo paga hoy, pero el próximo cliente puede necesitar sábados que ya tengas ocupados.'
+   Object.assign(e.choices[0],{raise:l.id?30000:40000,info:'Pagas $145.000. Desde julio sumas '+money(l.id?30000:40000)+' brutos al mes. El recorte de invierno sigue vigente.',impact:'En julio se combina el aumento con un recorte temporal de $60.000 brutos al mes.'})
+   Object.assign(e.choices[1],{impact:'Tu cliente podría volver para la feria de octubre.'})
+   Object.assign(e.choices[2],{name:'Preparar turnos de invierno',info:'Sin ingreso hoy. Te inscribes para reemplazos y conservas tu sueldo habitual de julio a septiembre.',flag:'stable',impact:'Evitas el recorte de invierno a cambio de disponibilidad.'})
+   e.intro+=' En invierno bajarán los turnos en $60.000 brutos al mes salvo si reservas reemplazos.'
+   if(!l.id&&l.reserve>=180000&&!l.debt){
+    e.choices[0].cost=35000
+    e.choices[0].info='Beca para estudios técnicos · Pagas $35.000. Cumples el requisito de $180.000 de reserva en marzo sin cuotas. Desde julio, $40.000 brutos más al mes. Sigue el recorte.'
+   }else if(!l.id)e.lesson+=' La beca del ejercicio exige cerrar marzo con $180.000 en reserva y sin cuotas.'
+   e.choices.forEach(x=>{x.raise=(x.raise||0)-(x.flag==='stable'?0:60000)})
+   return e
+  }
+  if(ed===1)return event('Bike','Pedidos de última hora','Una pyme busca apoyo en entregas. Puedes usar tu cercanía, tu casa o tu tiempo libre.','La ubicación también modifica las oportunidades que puedes aceptar.',
+   opt('Repartir por la tarde','Ganas $120.000 líquidos y conoces a un cliente.',{bonus:120000,flag:'local',blocked:a.flag!=='near'?'Necesitas vivir cerca y tener las tardes disponibles.':''}),
+   opt('Organizar pedidos en casa','Recibes $55.000 líquidos y aprendes a tomar pedidos a distancia.',{bonus:55000,flag:'online',impact:'Podrás mantener un cliente si vuelves a mudarte.'}),
+   opt('Organizar la mudanza del barrio','Cuatro sábados de voluntariado. Recibes ayuda para la próxima mudanza.',{flag:'team',impact:'Tienes transporte gratuito para una mudanza en septiembre.'}))
+  if(ed===2)return event('Wallet','Un pedido para las vacaciones','En julio termina la obra y rige el sueldo original. Una feria de invierno acepta reservas. Decide si puedes comprometer capital.','La cuota de abril a junio ya salió del presupuesto. El cupo de nuevos anticipos depende del contrato de traslado.',
+   opt('Reservar un puesto','Adelantas $85.000 de saldo para insumos. La venta dependerá del lugar que consigas.',{flag:'stall',cost:85000,raise:restore}),
+   opt('Pagar los insumos a plazo','Tres cuotas de $31.000 desde julio. La feria cuesta $93.000 en total.',{...credit(93000,8000),flag:'stall',raise:restore,blocked:owes?'La cooperativa exige un trimestre sin otro crédito.':''}),
+   opt('Tomar pedidos sin adelanto','Trabajas dos sábados por $50.000 líquidos, sin puesto propio.',{bonus:50000,raise:restore,blocked:a.flag==='shift'?'Los sábados trabajas en la tienda.':''}),
+   opt('Descansar','Conservas saldo y tiempo para el segundo semestre.',{raise:restore,flag:'rest'}))
+  return event('GraduationCap','Práctica o trabajo puntual','El centro comunitario ofrece dos formatos. Las tardes que comprometiste siguen ocupadas hasta fin de junio.','Un ingreso inmediato y una referencia laboral tienen efectos en fechas diferentes.',
+   opt('Práctica presencial','Cinco tardes por semana. Recibes $65.000 y una referencia.',{bonus:65000,flag:'intern',blocked:a.flag!=='open'?'Necesitas cinco tardes libres.':''}),
+   opt('Taller de tres tardes','Sin costo. Recibes una referencia, sin pago inmediato.',{flag:'intern',blocked:a.flag==='care'?'Necesitas tres tardes libres.':''}),
+   opt('Hacer inventario','Tres domingos. Recibes $95.000 líquidos y quedas en la lista de reemplazos.',{bonus:95000,flag:'stock'}),
+   opt('Armar una red de cuidados','Dos domingos de coordinación. No hay ingreso, pero otras familias podrán ayudarte.',{flag:'network'}))
+ }
+ if(q===2){
+  if(ed===0){
+   const e=original(l)
+   e.choices.forEach(o=>{o.raise=b.flag==='stable'?0:60000;o.impact=o.partial?'Dos sábados disponibles en octubre.':o.flag==='busy'?'Octubre sin sábados libres.':'Conservas los cuatro sábados de octubre.'})
+   return e
+  }
+  if(ed===1)return event('House','Una pieza junto al Metro','Puedes cambiarte en octubre. El nuevo arriendo con transporte cuesta $20.000 menos al mes que tu presupuesto actual durante el último trimestre.','Si el traslado cuesta más que tres meses de ahorro, ¿vale la pena por las horas que libera?',
+   opt('Mudarse en grupo',b.flag==='team'?'Los vecinos cubren el traslado.':'El flete cuesta $105.000 hoy.',{cost:b.flag==='team'?0:105000,fixed:-20000,flag:'close',impact:'Recuperas las tardes y ahorras $60.000 de octubre a diciembre.'}),
+   opt('Acordar un flete compartido','Usa $35.000 del fondo. Los primeros dos sábados de octubre instalas muebles.',{reserve:35000,flag:'partial',fixed:-20000}),
+   opt('Quedarse','Sin gastos ni cambios de trayecto.',{flag:'stay'}))
+  if(ed===2)return event('ShoppingBag',b.flag==='stall'?'Lluvia en la feria':'Cambio de temporada',b.flag==='stall'?'El patio se inundó. Puedes recuperar parte de los insumos o cambiar de canal.':'La feria necesita ayuda bajo techo. Los turnos de tienda todavía tienen prioridad.','Los insumos que ya pagaste son un costo pasado. Compara los ingresos y gastos adicionales de hoy.',
+   opt('Atender bajo techo','El puesto cuesta $50.000 del fondo. Tus ventas dejan $200.000 antes de ese pago.',{bonus:200000,reserve:50000,flag:'seller',blocked:b.flag!=='stall'?'Se requería reservar insumos en junio.':a.flag==='shift'?'Trabajas los sábados en la tienda.':''}),
+   opt('Apoyar la feria','Dos sábados de trabajo por $68.000 más $40.000 si liquidas insumos.',{bonus:68000+(b.flag==='stall'?40000:0),blocked:a.flag==='shift'?'Tienes turno en la tienda.':''}),
+   opt('Coordinar ventas en línea',b.flag==='stall'?'Recuperas $78.000 de los insumos y consigues una recomendación.':'Unas tardes sin pago a cambio de una recomendación.',{bonus:b.flag==='stall'?78000:0,flag:'web'}))
+  return event('Clock','Una cita en el consultorio','Un familiar necesita traslados y compañía. La familia reparte las mañanas de octubre.','Elige qué parte puedes cubrir sin reducir tu margen para una urgencia.',
+   opt('Activar la red','Tu grupo organiza los turnos y conservas tus horarios.',{blocked:b.flag==='network'?'':'Requiere la red organizada en junio.'}),
+   opt('Pagar traslados','Usas $75.000 del fondo y quedas libre.',{reserve:75000}),
+   opt('Acompañar cuatro mañanas','Cubres los cuatro sábados. No pagas.',{flag:'busy',impact:'No podrás hacer reemplazos los sábados.'}),
+   opt('Dividir el cuidado','Usas $30.000 de saldo y dos sábados.',{cost:30000,flag:'half'}))
+ }
+ if(ed===0){
+  const e=original(l)
+  e.intro=e.intro.replace('Tu certificado te da acceso a una tarifa más alta.','El certificado te permite postular a un proyecto remoto.')
+  if(b.flag==='cert'){
+   e.choices[0].bonus=125000;e.choices[0].info='32 horas de trabajo por $125.000 líquidos.'
+   e.choices[2]=opt('Proyecto remoto certificado','Cuatro tardes de domingo por $95.000 líquidos.',{bonus:95000})
+  }
+  return e
+ }
+ const remote=b.flag==='online'||c.flag==='web',far=ed===1&&a.flag==='far'&&c.flag==='stay'
+ const big=ed===1?(b.flag==='local'?185000:110000):ed===2?(c.flag==='seller'?195000:120000):b.flag==='stock'?165000:95000
+ const busy=c.flag==='busy'||c.flag==='half'||c.flag==='partial'
+ const study=ed===3&&b.flag==='intern'
+ return event('Target',['','El último reparto','La vitrina de diciembre','Una oferta del centro'][ed],(far?'El viaje sigue quitándote las tardes. ':busy?'Aún tienes mañanas comprometidas. ':'Tu agenda permite un turno completo. ')+(remote?'Tu experiencia digital mejora la tarifa a distancia.':study?'La referencia de junio permite postular a una beca.':'Compara el ingreso adicional con el tiempo que te queda.'),'El saldo financia tu meta. La reserva queda aparte. Evalúa si te compensa trabajar más.',
+ opt('Contrato de temporada','Cuatro sábados y tardes de preparación. Recibes '+money(big)+' líquidos.',{bonus:big,blocked:far?'Vives lejos del punto de salida.':busy?'Necesitas cuatro sábados libres.':''}),
+ opt(study?'Beca de materiales':'Encargo remoto',study?'La referencia activa un aporte de $145.000 para estudiar.':'Dos domingos por '+money(remote?135000:45000)+' líquidos.',{bonus:study?145000:remote?135000:45000}),
+ opt('Cerrar el año sin turnos','Conservas el tiempo y tu saldo actual.'))
+}
+function carry(l){
+ const last=l.log.at(-1)
+ if(!last||l.q>=4)return ''
+ return [last.impact,last.fixed?'Cambio mensual de vivienda y traslado ya aplicado · '+money(last.fixed)+'.':'',last.raise?'Cambio mensual de sueldo bruto aplicado · '+money(last.raise)+'.':'',last.debt?'Cuota mensual vigente · '+money(last.debt/3)+'.':''].filter(Boolean).join(' ')||'Tu decisión anterior fue «'+last.name+'».'
+}
 
-// Archivo común a ambos episodios. Las preguntas y señales son hipótesis.
-const reports=[
- "https://investors.grupofalabella.com/app/uploads/2020/12/Falabella-Memoria-Anual-2020.pdf",
- "https://www.cencosud.com/cencosud/site/docs/20220112/20220112173800/memoria_cencosud_2020.pdf",
- "https://www.empresascopec.cl/wp-content/uploads/2021/04/Memoria-Empresas-Copec-2020.pdf",
- "https://www.sec.gov/Archives/edgar/data/1161125/000121390021023927/f20f2020_bancodechile.htm",
- "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
- "https://www.sec.gov/Archives/edgar/data/1045810/000104581020000010/nvda-2020x10k.htm",
- "https://www.sec.gov/Archives/edgar/data/789019/000156459020034944/msft-10k_20200630.htm",
- "https://www.sec.gov/Archives/edgar/data/21344/000002134421000008/ko-20201231.htm",
- "https://www.sec.gov/Archives/edgar/data/884394/000119312521009991/d33381d497.htm"
-]
-const catalog=[
- ['Falabella','FALABELLA','Comercio','ShoppingBag','#138260','Tiendas, mejoramiento del hogar y servicios financieros. Cobra por productos y por financiar compras.','En 2020 combinaba comercio y banca. Sus ingresos consolidados alcanzaron $9.468.800 millones CLP.','La venta a crédito podría impulsar compras grandes.','El crédito caro podría enfriar las ventas y aumentar atrasos.','¿Cuánto depende del pago en cuotas frente a Cencosud?','Aumenta la mora','Crece la venta al contado'],
- ['Cencosud','CENCOSUD','Comercio','ShoppingCart','#235ace','Opera supermercados, tiendas y centros comerciales en varios países. Gana margen al revender productos.','Brasil aportó 12,9 % de los ingresos consolidados en 2020. La operación en varios países expone a la firma a distintas monedas.','La compra frecuente de alimentos puede sostener el volumen.','Costos de distribución y monedas regionales pueden reducir el margen.','¿Qué parte del negocio resistiría una baja del consumo discrecional?','Suben los fletes','Aumenta el margen de supermercados'],
- ['Empresas Copec','COPEC','Recursos','TreePine','#00787a','Grupo con negocios forestales y de distribución de combustibles. Importan tanto los volúmenes como los costos.','Su memoria 2020 distingue los negocios forestales de Arauco y de combustibles de Copec.','Una mejor demanda externa de celulosa podría favorecer al grupo.','Una desaceleración mundial puede golpear a varios negocios a la vez.','Compara el riesgo de exportar con el de vender en el mercado local.','Cae el precio de la celulosa','Sube el volumen distribuido'],
- ['Banco de Chile','CHILE','Banca','Landmark','#293776','Recibe depósitos y presta a hogares y empresas. Obtiene intereses y comisiones.','Su informe de 2020 registra 334 sucursales de banca minorista al cierre del año.','Si el rendimiento de los créditos sube antes que el costo de los depósitos, mejora el margen.','Los atrasos pueden consumir esa mejora.','¿Cómo distinguirías alzas de margen y deterioro de cartera?','Sube la morosidad','Baja el costo de los depósitos'],
- ['Apple','AAPL','Tecnología','Smartphone','#7050d7','Vende dispositivos, accesorios y servicios digitales. Importan el ciclo de renovación y la fidelidad.','Ventas netas del ejercicio fiscal 2020 de US$274.515 millones, frente a US$260.174 millones en 2019.','Los servicios podrían suavizar los ciclos del hardware.','Un consumidor con menos presupuesto puede postergar el recambio.','¿Qué mirarías en servicios además de las ventas de equipos?','Caen las ventas de teléfonos','Aumentan los ingresos por servicios'],
- ['NVIDIA','NVDA','Tecnología','Monitor','#548221','Diseña procesadores gráficos y plataformas de cómputo para juegos y centros de datos.','Ingresos de US$10.918 millones en su ejercicio fiscal cerrado el 26 de enero de 2020.','Más cómputo podría aumentar los pedidos de chips.','Pagar por mucho crecimiento deja poco margen para decepciones.','¿Qué crecimiento ya estará reflejado en el precio?','Se aplazan compras de servidores','Aumentan los pedidos de chips'],
- ['Microsoft','MSFT','Tecnología','LayoutGrid','#0079a7','Vende licencias, suscripciones y servicios de nube para empresas y hogares.','Ingresos de US$143.015 millones en el año fiscal a junio de 2020, frente a US$125.843 millones en 2019.','Renovar suscripciones puede hacer más predecibles los ingresos.','Los centros de datos exigen inversión aun si la demanda se frena.','¿Qué costo de crecer buscarías en el informe anual?','Bajan las renovaciones','Mejora el margen de la nube'],
- ['Coca-Cola','KO','Bebidas','Package','#bf414c','Vende concentrados y bebidas. Trabaja con una red de embotelladores y distribuidores.','Ingresos operativos netos 2020 de US$33.014 millones, frente a US$37.266 millones en 2019.','Una marca conocida podría conservar clientes pese a un cambio de precio.','Envases e insumos más caros pueden reducir el margen.','¿Qué pasa con el volumen si sube el precio por botella?','Caen los volúmenes','Se abaratan los insumos'],
- ['SPDR S&P 500','SPY','ETF','ChartPie','#c2760e','Una cuota da exposición a una cesta de acciones grandes de EE. UU. Busca seguir al S&P 500.','El prospecto de enero de 2021 describe la réplica del índice antes de gastos. No garantiza el mismo retorno.','Repartir entre emisores reduce la dependencia de una firma.','La cesta también puede caer y comparte empresas con tu cartera.','¿Si ya tienes Apple, cuánta tecnología podrías estar repitiendo?','Aumenta la concentración del índice','Cambia mi necesidad de pesos']
-]
-const companies=catalog.map(([name,code,sector,icon,color,model,fact,strength,risk,question,...signals],i)=>({
- name,code,sector,icon,color,model,fact,strength,risk,question,signals,report:reports[i],
- venue:i<4?'Bolsa de Santiago':i<7?'Nasdaq':i===7?'NYSE':'NYSE Arca',
- kind:i===8?'Cuota de ETF':'Acción ordinaria',country:i<4?'Chile':'EE. UU.',usd:i>=4,
- tv:(i<4?'BCS':i<7?'NASDAQ':i===7?'NYSE':'AMEX')+':'+code
-}))
-
-return {profiles,categories,periods,instruments,reasons,quiz,companies};})();
+return {routes8,chapter,carry};})();
 modules["stories.js"]=(()=>{
 // Stories depend on the saved edition and previous choices. Rendering never rolls dice.
 const storyNames=['Turnos y entregas','Santiago en bici','Trabajo desde casa','Cambio de recorrido']
-function story(l){
+const {chapter,carry} = modules["paths.js"];
+function story(l){return l.rules===8?chapter(l,original):original(l)}
+function original(l){
  const bike=l.edition%2===1, winter=l.edition>=2
  const first=l.log[0],second=l.log[1],third=l.log[2]
  const delay=first?.flag==='delay'
@@ -3756,6 +4185,7 @@ function story(l){
   ]}
 }
 function consequence(l){
+ if(l.rules===8)return carry(l)
  if(l.q===1)return l.debt?'La decisión de marzo se refleja en tres cuotas de este trimestre.':''
  if(l.q===2)return l.log[1]?.flag==='cert'?'Tu certificado protege tus turnos. El bruto ya incluye el aumento mensual de $40.000.':'Se reducen tus turnos de invierno. Tu sueldo bruto baja $60.000 al mes solo de julio a septiembre. Revisa tu presupuesto.'
  if(l.q===3)return l.log[1]?.flag==='cert'?'Sigue vigente el aumento por certificación.':'Terminó la reducción temporal y recuperaste tu sueldo habitual.'
@@ -3778,6 +4208,17 @@ function newLife(id=0,edition=0){
   const p=profiles[id]
   return {id,edition,stage:'intro',q:0,gross:p.gross,cash:0,reserve:0,debt:0,plan:[...p.base],log:[],pre:[],post:[],choice:null,asset:0,amount:0,reason:null}
 }
+function year(id=0,edition=0){return {...newLife(id,edition),rules:8,fixed:0}}
+function floorPlan(l){return profiles[l.id].min.map((v,i)=>v+(i===0?(l.fixed||0):i===1&&l.q>=2?15000:0))}
+function adjust(l){
+ const plan=[...l.plan],min=floorPlan(l)
+ let gap=Math.ceil(-budget(l).free/5000)*5000
+ for(const i of [3,4,2,1,0]){
+  const cut=Math.min(Math.max(0,gap),plan[i]-min[i])
+  plan[i]-=cut;gap-=cut
+ }
+ return {...l,plan}
+}
 function budget(l){
   const pay=salary(l.gross).net
   const expenses=l.plan.slice(0,4).reduce((a,b)=>a+b,0)
@@ -3791,7 +4232,7 @@ function afterEvent(l,i){
   if(!c||c.blocked||b.free<0)return null
   const cash=b.cash-(c.cost||0)+(c.bonus||0),reserve=b.reserve-(c.reserve||0)+(c.fund||0)
   if(cash<0||reserve<0)return null
-  const seasonal=l.q===1&&c.flag!=='cert'?-60000:l.q===2&&l.log[1]?.flag!=='cert'?60000:0
+  const seasonal=l.rules===8?0:l.q===1&&c.flag!=='cert'?-60000:l.q===2&&l.log[1]?.flag!=='cert'?60000:0
   return {cash,reserve,debt:c.debt||0,gross:l.gross+(c.raise||0)+seasonal}
 }
 function settle(l){
@@ -3804,17 +4245,20 @@ function settle(l){
   const alternatives=scene.choices.map((option,i)=>{
     const alternative=afterEvent(l,i)
     if(i===l.choice||!alternative)return null
-    return {i,name:option.name,info:option.info,cash:alternative.cash-s.cash,reserve:alternative.reserve-s.reserve,debt:alternative.debt-s.debt,gross:alternative.gross-s.gross}
+    return {i,name:option.name,info:option.info,fixed:(option.fixed||0)-(selected.fixed||0),cash:alternative.cash-s.cash,reserve:alternative.reserve-s.reserve,debt:alternative.debt-s.debt,gross:alternative.gross-s.gross}
   }).filter(Boolean)
-  const entry={...result,...selected,title:scene.title,alternatives,...bSnapshot(b),gain,asset:l.asset,amount:n,choice:l.choice,reason:l.reason,wealth:result.cash+s.reserve-s.debt}
+  const entry={...selected,...result,used:selected.reserve||0,adjustment:l.adjustment||null,title:scene.title,alternatives,...bSnapshot(b),gain,asset:l.asset,amount:n,choice:l.choice,reason:l.reason,wealth:result.cash+s.reserve-s.debt}
   const plan=[...l.plan]
   if(l.q===1)plan[1]+=15000
-  return {...l,...result,plan,log:[...l.log,entry],stage:'recap',q:l.q+1,asset:0,amount:0,choice:null,reason:null}
+  plan[0]+=selected.fixed||0
+  const next={...l,...result,adjustment:null,fixed:(l.fixed||0)+(selected.fixed||0),plan,log:[...l.log,entry],stage:'recap',q:l.q+1,asset:0,amount:0,choice:null,reason:null}
+  if(l.rules&&next.q<4)entry.lost=story(next).choices.filter(x=>x.blocked).map(x=>({name:x.name,why:x.blocked}))
+  return next
 }
 function bSnapshot({pay,expenses,installment,saving}){return {pay,expenses,installment,saving}}
 
 
-return {salary,newLife,budget,afterEvent,settle};})();
+return {salary,newLife,year,floorPlan,adjust,budget,afterEvent,settle};})();
 modules["course-data.js"]=(()=>{
 const {chapters,further} = modules["depth.js"];
 const {money,pct} = modules["ui.js"];
@@ -4520,135 +4964,6 @@ const library=[
 ]
 
 return {library};})();
-modules["episodes.js"]=(()=>{
-// Public release dates and facts are separate from fictional prices and explanations.
-const bank='https://www.bcentral.cl/contenido/-/details/'
-const ine='https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/'
-const editions=[
- {name:'Partida libre',code:'Libre',span:'6 meses',dates:['Inicio','Mes 2','Mes 3','Mes 4','Mes 5','Mes 6','Cierre'],about:'Prueba seis meses ficticios con ocho empresas reales y un ETF.',fx:[800,810,840,800,790,820,850],prices:[
- [2500,2700,2600,2400,2550,2800,3000],[1500,1550,1540,1450,1550,1600,1570],[6000,6020,6300,6600,6450,6370,6300],[100,103,102,98,99,107,110],
- [150,151,144,145,150,156,160],[200,222,180,175,198,215,192],[300,315,295,301,320,328,315],[60,61,62,59,60,62,65],[400,411,380,375,393,420,405]],events:[
- ['Más compras digitales','Hogares y tiendas aceleran la compra de equipos.','El comercio y los proveedores de tecnología captan el entusiasmo del mercado.'],
- ['Expectativas demasiado altas','Los pedidos crecen menos de lo que se esperaba.','El mercado penaliza las promesas de crecimiento. Un dólar más caro amortigua la caída en pesos.'],
- ['Suben los fletes','La energía encarece el transporte.','El mercado teme por los márgenes de las tiendas y favorece al sector de recursos.'],
- ['Se reactivan los pedidos','Una nueva ola de inversión impulsa centros de datos.','Los fabricantes de chips y las plataformas de nube comparten un impulso.'],
- ['El crédito se abarata','La oferta de financiamiento se amplía.','Las tiendas y los bancos podrían ganar por volumen, con riesgo de mora.'],
- ['Nueva competencia en chips','Un proveedor ofrece alternativas de bajo costo.','La tecnología retrocede en dólares. Comprueba cómo el cambio de moneda altera el efecto.']
- ]},
- {name:'Liga Cordillera',code:'C21',span:'Oct – dic 2021',dates:['1 oct 2021','1 nov 2021','1 dic 2021','31 dic 2021'],about:'Tres decisiones en Chile. Mismo millón inicial, precios, noticias y comisiones para el curso.',prices:[[2500,2300,2260,2100],[1500,1470,1410,1430],[6000,6100,6330,6200],[100,104,103,105],
- [150,147,154,150],[200,188,213,191],[300,295,307,290],[60,61,59,60],[400,394,410,398]],fx:[800,820,790,830],
- events:[
-  ['Sube la tasa de política monetaria','El Banco Central subió la TPM desde 1,50 % hasta 2,75 %.','Financiar compras nuevas podría costar más. Falabella cae más que Cencosud, donde pesan las compras básicas. Al banco le favorece un mayor margen supuesto. Las cuotas ya pactadas a tasa fija se mantienen.','13 oct 2021','Banco Central de Chile','https://www.bcentral.cl/documents/33528/3225953/13octubre2021_Comunicado_RPM.pdf/af6dd5e2-ac96-2143-8ada-399496498a21?t=1691758228363'],
-  ['Aumenta el costo del transporte','El IPC de octubre subió 1,3 % mensual. Transporte aumentó 3,9 %.','Las tiendas absorben parte de los costos de reparto. El dólar retrocede y resta valor en pesos a las posiciones de EE. UU.','8 nov 2021','INE',ine+'2021/11/08/ipc-de-octubre-aument%C3%B3-1-3-respecto-al-mes-anterior'],
-  ['Nueva decisión de tasas','El Banco Central elevó la TPM en 125 puntos base hasta 4,00 %.','El comercio a crédito vuelve a resentirse. Las compras habituales amortiguan el efecto en supermercados. Un dólar más alto protege parte de la cartera exterior.','14 dic 2021','Banco Central de Chile',bank+'monetary-policy-meeting-december-2021']
- ]},
- {name:'Liga Pacífico',code:'P23',span:'Jul – sep 2023',dates:['1 jul 2023','1 ago 2023','1 sep 2023','30 sep 2023'],about:'Un segundo trimestre para probar otra estrategia frente a noticias de Chile.',prices:[[2500,2675,2600,2890],[1500,1560,1580,1600],[6000,5970,5800,6020],[100,97,95,98],
- [150,157,150,155],[200,220,194,226],[300,318,304,323],[60,60,62,61],[400,415,398,426]],fx:[800,770,810,750],
- events:[
-  ['El Banco Central recorta la tasa','La TPM bajó 100 puntos base y quedó en 10,25 %.','El mercado del juego anticipa una recuperación de las ventas en cuotas y menos margen para la banca. Un dólar más barato reduce las ganancias en pesos.','28 jul 2023','Banco Central de Chile',bank+'monetary-policy-meeting-july-2023'],
-  ['Sube el precio de los alimentos','El IPC de julio varió 0,4 % mensual. Alimentos y bebidas no alcohólicas subieron 1,2 %.','Se reduce el presupuesto para compras postergables. El supermercado logra trasladar costos al precio. La tecnología corrige por expectativas altas.','8 ago 2023','INE',ine+'2023/08/08/ipc-de-julio-present%C3%B3-una-variaci%C3%B3n-mensual-de-0-4'],
-  ['Nuevo recorte de la TPM','La tasa de política monetaria bajó 75 puntos base hasta 9,50 %.','La demanda de crédito podría mejorar. Las tecnológicas suben en dólares, pero la apreciación del peso diluye la subida. Son hipótesis, no reglas.','5 sep 2023','Banco Central de Chile',bank+'comunicado-rpm-septiembre-2023']
- ]}
-]
-const lessons=[
- ['¿En qué te estás arriesgando?','Si inviertes $800.000 en una sola empresa y cae 10 %, pierdes $80.000 antes de comisiones. Con $200.000 en esa empresa perderías $20.000.'],
- ['¿Qué es la TPM?','Es la tasa de política monetaria del Banco Central. Influye en el costo del crédito. Una empresa con deudas que vencen pronto podría sentir más un cambio de tasa. Un punto porcentual equivale a 100 puntos base.'],
- ['Empresa y precio','Si la utilidad anual por acción es $500, pagar $10.000 equivale a 20 veces esa utilidad. Un precio alto puede reflejar expectativas que luego no se cumplen.'],
- ['El costo de moverse','Comprar y luego vender $100.000 al mismo precio cuesta $600 entre las dos comisiones. Antes de cambiar, identifica qué dato nuevo afecta tu tesis.'],
- ['Riesgos compartidos','Aunque tengas tres acciones, dos pueden depender del mismo factor. Un combustible caro afecta a una empresa de transporte y a un supermercado que paga por distribuir.'],
- ['Plazo y liquidez','El dinero que necesitarás mañana puede perder valor hoy en acciones. Por eso tu reserva familiar queda fuera de esta partida.']
-]
-
-return {editions,lessons};})();
-modules["exchange.js"]=(()=>{
-const {companies} = modules["data.js"];
-const {editions} = modules["episodes.js"];
-const capital=1000000
-function newMarket(mode=0){
- return {mode,round:0,cash:capital,units:companies.map(()=>0),trades:[],history:[],values:[capital]}
-}
-const done=m=>m.round>=editions[m.mode].events.length
-const fx=(m,r=m.round)=>editions[m.mode].fx[r]
-const localPrice=(m,id,r=m.round)=>editions[m.mode].prices[id][r]
-// Cada unidad de EE. UU. representa 1/10 de acción o cuota. Tipos múltiplos de 10.
-const price=(m,id,r=m.round)=>localPrice(m,id,r)*(companies[id].usd?fx(m,r)/10:1)
-const value=m=>m.cash+m.units.reduce((s,n,i)=>s+n*price(m,i),0)
-const fee=gross=>gross?Math.max(1,Math.round(gross*3/1000)):0
-const maxBuy=(cash,p)=>{
- if(!Number.isFinite(cash)||cash<0||!Number.isSafeInteger(p)||p<1)return 0
- let qty=Math.floor(cash/p)
- while(qty>0&&qty*p+fee(qty*p)>cash)qty--
- return qty
-}
-function quote(m,id,qty,side){
- if(done(m)||!Number.isInteger(id)||!companies[id]||!Number.isSafeInteger(qty)||qty<=0||![1,-1].includes(side))return null
- const p=price(m,id),gross=qty*p
- if(!Number.isSafeInteger(gross))return null
- const cost=fee(gross),delta=-gross*side-cost
- return {price:p,gross,cost,delta,valid:side===1?m.cash+delta>=0:m.units[id]>=qty}
-}
-function trade(m,id,qty,side,thesis){
- const q=quote(m,id,qty,side)
- if(!q?.valid||!thesis||!['expect','fact','risk'].every(k=>typeof thesis[k]==='string'&&thesis[k].trim()))return null
- const units=[...m.units]
- units[id]+=qty*side
- const t={id,qty,side,...q,round:m.round,thesis:{...thesis}}
- return {...m,cash:m.cash+q.delta,units,trades:[...m.trades,t]}
-}
-function advance(m,response=''){
- if(done(m))return m
- const n={...m,round:m.round+1}
- const changes=m.units.map((u,i)=>u*(price(n,i)-price(m,i)))
- const fees=m.trades.filter(t=>t.round===m.round).reduce((s,t)=>s+t.cost,0)
- const currency=m.units.reduce((v,u,i)=>v+(companies[i].usd?u*localPrice(n,i)*((fx(n)-fx(m))/10):0),0)
- const record={currency,cash:m.cash,units:[...m.units],changes,fees,response}
- return {...n,history:[...m.history,record],values:[...m.values,value(n)]}
-}
-// All investable benchmarks pay the same commission as a player, hold whole game units
-// and keep unused cash. The index alone is a frictionless theoretical series.
-function indexValue(m,r=m.round){
- return Math.round(capital*companies.reduce((s,c,i)=>s+price(m,i,r)/price(m,i,0),0)/companies.length)
-}
-function reference(m,weights){
- const units=weights.map((w,i)=>maxBuy(Math.floor(capital*w),price(m,i,0)))
- const cash=capital-units.reduce((s,n,i)=>{const v=n*price(m,i,0);return s+v+fee(v)},0)
- return m.values.map((_,r)=>r===0?capital:cash+units.reduce((s,n,i)=>s+n*price(m,i,r),0))
-}
-function drawdown(values){
- let peak=values[0],worst=0
- for(const v of values){peak=Math.max(peak,v);worst=Math.max(worst,(peak-v)/peak)}
- return worst*100
-}
-const balanced=companies.map(()=>1/companies.length)
-const cautious=balanced.map(w=>w*.6)
-function ranking(m){
- const portfolios=[['Equilibrada',balanced],['Cauta',cautious],['Tecnología',companies.map(c=>c.sector==='Tecnología'?1/3:0)],['Solo SPY',companies.map(c=>+(c.code==='SPY'))],['Todo en efectivo',companies.map(()=>0)]]
- return [['Tu cartera',m.values],...portfolios.map(([name,w])=>[name,reference(m,w)])]
-  .map(([name,series])=>({name,final:series.at(-1),drawdown:drawdown(series)})).sort((a,b)=>b.final-a.final)
-}
-function attribution(m){
- const impact=companies.map((_,i)=>m.history.reduce((s,h)=>s+h.changes[i],0))
- const costs=m.trades.reduce((s,t)=>s+t.cost,0)
- const avgCash=m.history.length?m.history.reduce((s,h,r)=>s+h.cash/(m.values[r]-h.fees),0)/m.history.length:0
- // Counterfactual: put the uninvested cash in the same companies each period
- // in equal parts. This is a one-period attribution, without compounding.
- const missed=m.history.reduce((sum,h,r)=>sum+h.cash*companies.reduce((s,c,i)=>s+(price(m,i,r+1)/price(m,i,r)-1)/companies.length,0),0)
- const currency=m.history.reduce((v,h)=>v+h.currency,0)
- return {impact,currency,costs,avgCash,missed:Math.round(missed)}
-}
-
-// Shocks are independent thought experiments and never mutate positions.
-function stress(m,scenario){
- const changes=m.units.map((n,i)=>{
-  const c=companies[i]
-  const rate=scenario===0?(c.usd?-.05:0):scenario===1?(c.sector==='Tecnología'?-.12:i===8?-.03:0):c.sector==='Comercio'?-.08:c.sector==='Banca' ? .02 : 0
-  return Math.round(n*price(m,i)*rate)
- })
- const delta=changes.reduce((a,b)=>a+b,0)
- return {delta,changes,after:value(m)+delta}
-}
-
-return {capital,newMarket,done,fx,localPrice,price,value,fee,maxBuy,quote,trade,advance,indexValue,reference,drawdown,balanced,cautious,ranking,attribution,stress};})();
 modules["academy.js"]=(()=>{
 const {catalog,courseRecord} = modules["courses.js"];
 const {icon,button,tag,line,tip,row,money,pct,escapeHtml} = modules["ui.js"];
@@ -4750,7 +5065,7 @@ function sample(s,pick){
 // A contextual exercise is a read-only projection of the student's saved game.
 function contextual(i,from,l,markets){
  const base=lessons[i]
- if(from==='vida'&&i===1&&l.stage==='event'&&l.q===0){
+ if(from==='vida'&&i===1&&l.stage==='event'&&l.q===0&&(!l.rules||l.edition===0)){
   const event=story(l),b=budget(l),bike=l.edition%2===1
   return {...base,intro:'Tu partida · '+event.title+'. Prueba cada alternativa con tu saldo real del juego. Mantenemos tus gastos y ahorro de marzo para estimar abril.',
    options:['Reserva','3 cuotas',bike?'Bici y Metro':'Préstamo'],
@@ -4884,6 +5199,7 @@ function mergeFeed(old,fresh){
  if(!old)return fresh
  const last=old.bars.at(-1).date
  if(fresh.bars.at(-1).date<last)throw Error('Ese archivo es anterior al cierre guardado.')
+ if(Date.parse(fresh.asOf)<Date.parse(old.asOf))throw Error('La fecha de actualización retrocede. Conservamos el archivo guardado.')
  const prev=new Map(old.bars.map(b=>[b.date,b]))
  if(!fresh.bars.some(b=>b.date===last)||fresh.bars.some(b=>prev.has(b.date)&&!same(prev.get(b.date),b)))throw Error('Hay una discontinuidad o corrección. Conservamos el historial local.')
  return {...fresh,bars:old.bars.concat(fresh.bars.filter(b=>b.date>last))}
@@ -4968,7 +5284,7 @@ function sample(){
  return {bars,a}
 }
 
-return {universe,codes,startCash,ny,plusDays,session,eligible,stale,clp,validateFeed,mergeFeed,createAccount,total,available,charge,queue,cancel,settleDaily,returns,sample};})();
+return {universe,codes,startCash,ny,plusDays,closed,session,eligible,stale,clp,validateFeed,mergeFeed,createAccount,total,available,charge,queue,cancel,settleDaily,returns,sample};})();
 modules["daily.js"]=(()=>{
 const {universe,codes,ny,eligible,stale,clp,validateFeed,mergeFeed,createAccount,total,available,charge,queue,cancel,settleDaily,returns,sample} = modules["daily-engine.js"];
 const {button,icon,tag,money,pct,tip,row,line,shell,tabs,escapeHtml,pixel} = modules["ui.js"];
@@ -5160,9 +5476,10 @@ function dailyView(){
  return shell('Mercado diario','Invierte un millón ficticio y vuelve para revisar tu tesis.',`<div class="daily">
 
  ${notice}
+ <small>Las órdenes esperan el primer cierre elegible. ${d?'Sin descargas de precios reales en esta demo.':'Archivo en USD y dólar diario. Revisa el cierre y la fecha de carga.'} Calendario 2026–2028, hora de Nueva York.</small>
  ${storeError?tip('No pudimos verificar el almacenamiento. Evita abrir dos pestañas a la vez. Recarga antes de operar. El avance puede ser temporal.',true):''}
  ${!d&&stale(end.date,clock())?tip('Faltan datos recientes o el calendario caducó. Se pausan las órdenes nuevas.',true):''}
- <small id="dailyResult" role="status">${feedMsg&&!feedMsg.includes('desactivada')?escapeHtml(feedMsg):''}</small>
+ <small id="dailyResult" role="status">${feedMsg?escapeHtml(feedMsg):''}</small>
  <div class="dhero"><div class="dtop"><div><span>Patrimonio · CLP</span><strong>${money(last.total)}</strong></div><div><span>Disponible</span><b>${money(available(a))}</b></div><div><span>Último cierre</span><b>${date(end.date)}</b></div></div>
  <div class="dmetrics">${metrics.map(([n,t])=>{const v=returns(a,t);return `<div><span>${n}</span>${v===null?'<b>—</b>':delta(v)}</div>`}).join('')}</div></div>
  <div class="dsub"><small>USD/CLP · $${end.fx.toLocaleString('es-CL')} · ${d?'simulado':'Alpha Vantage'}</small><small>${a.pending.length} pendientes · ${money(a.cash-available(a))} reservados</small></div>
@@ -5244,13 +5561,13 @@ const {banner} = modules["academy.js"];
 const {icon,logo,pixel,button,line} = modules["ui.js"];
 const activities=[
  ['vida','wallet','Tu primer año independiente','Recibe tu sueldo, organiza tus gastos y enfrenta imprevistos durante cuatro trimestres.','Vida financiera'],
- ['bolsa','chart','Desafío bursátil','Prueba Mercado diario, entrena con un millón ficticio o juega una liga trimestral.','Inversiones'],
+ ['bolsa','chart','Desafío bursátil','Investiga una empresa y decide si invertir o esperar. Juega con un millón ficticio.','Inversiones'],
  ['laboratorio','lab','Laboratorio de empresas','Explora ocho empresas reales y un ETF, detecta riesgos y defiende tu decisión de invertir o esperar.','Investigación']
 ]
 function header(page,started,finished){
  return `<div class="wrap bar">${logo}<nav id="nav"><a href="#inicio" class="${page==='inicio'?'active':''}">Inicio</a>
  <a href="#academia" class="${ /^(academia|reto-|pasaporte|cursos?|ruta|clase-|examen-|referencias)/.test(page)?'active':'' }">Academia</a><div class="drop"><button data-do="dropdown" aria-expanded="false" aria-controls="dropdown">Simuladores ${icon('ChevronDown',15)}</button><div hidden id="dropdown">${activities.map(([hash,,title])=>`<a href="#${hash}">${title}</a>`).join('')}<a href="#diario">Mercado diario</a><a href="#hoy">Mercado hoy</a><a href="#liga">Liga trimestral</a><a href="#caso">Caso · El aumento</a><a href="#metodo">Cómo funciona</a><a href="#simuladores">Ver todos</a></div></div><a href="#docentes">Para docentes</a></nav>
- <a class="btn navy" href="#demo">Demo rápida ${icon('ArrowRight',18)}</a><button class="mobile" data-do="menu" aria-expanded="false" aria-controls="nav" aria-label="Menú">${icon('Menu',26)}</button></div>`
+ <a class="btn navy" href="#jurado">Demo rápida ${icon('ArrowRight',18)}</a><button class="mobile" data-do="menu" aria-expanded="false" aria-controls="nav" aria-label="Menú">${icon('Menu',26)}</button></div>`
 }
 const footer=`<div class="wrap foot">${logo}<span>Simulación educativa · Dinero ficticio · Empresas reales · Chile</span>${button('Glosario','words','plain','BookOpen')}${button('Borrar mis datos','erase','plain','RotateCcw')}${button('Datos y fuentes','sources','plain','Info')}</div>`
 function home(l,m,notes){
@@ -5259,7 +5576,7 @@ function home(l,m,notes){
  <div class="copy"><div class="eyebrow">${pixel('pad',30)} Educación financiera interactiva</div>
  <h1>Tu vida financiera<br>empieza en <span>cero.</span></h1>
  <p>Recibe tu primer sueldo, enfrenta imprevistos y aprende a invertir en un simulador hecho para estudiantes de enseñanza media.</p>
- <div class="actions"><a class="btn primary" href="#vida">${icon('Play',19)} ${l.stage==='finish'?'Ver resultados':started?'Continuar partida':'Empezar a jugar'}</a><a class="btn glass" href="#simuladores">Ver simuladores ${icon('ArrowDown',18)}</a></div>
+ <div class="actions"><a class="btn primary" href="#vida">${icon('Play',19)} ${l.stage==='finish'?'Ver resultados':started?'Continuar partida':'Empezar a jugar'}</a><a class="btn glass" href="#simuladores">Ver simuladores ${icon('ArrowDown',18)}</a>${m.round||m.trades.length||m.waits?.length?`<a class="btn glass" href="#bolsa-${m.mode}">Retomar Bolsa ${icon('ArrowRight',16)}</a>`:''}</div>
  <div class="trust">${icon('CircleCheck',16)} Sin registro <i></i> ${icon('Coins',17)} Dinero ficticio</div></div></div>
  <button class="coin" data-do="coin" aria-label="Desafío extra de la moneda">${pixel('coin',56)}<i></i><i></i><i></i></button></section>
  <section class="wrap section" id="simuladores"><div class="kicker">Simuladores</div><h2>Elige tu aventura</h2>
@@ -5287,16 +5604,17 @@ function popup(name){
 
 return {activities,header,footer,home,popup};})();
 modules["life.js"]=(()=>{
+const {routes8,carry} = modules["paths.js"];
 const {learn} = modules["academy.js"];
 const {story,storyNames,consequence} = modules["stories.js"];
 const {profiles,categories,periods,quiz,instruments,reasons} = modules["data.js"];
-const {salary,budget,afterEvent} = modules["finance.js"];
+const {salary,budget,afterEvent,floorPlan,adjust} = modules["finance.js"];
 const {money,pct,icon,tag,button,row,tip,line,pixel,shell,chart} = modules["ui.js"];
 function intro(l){
  const p=profiles[l.id]
  return `<div class="split"><section class="panel"><h2>Elige tu historia</h2><p>Jugarás cuatro trimestres. En cada uno, tu presupuesto mensual se repite tres veces. Tú decides qué hacer con el dinero disponible.</p>
  <div class="choices">${profiles.map((a,i)=>`<button class="choice" aria-pressed="${i===l.id}" data-do="profile:${i}"><strong>${a.name} · ${a.grade}</strong><span>${a.text}</span></button>`).join('')}</div>
- <div class="story-pick"><span>Historia · <b>${storyNames[l.edition]}</b></span>${button('Cambiar historia','shuffle','plain','RefreshCcw')}</div>${button('Comenzar el año','start','primary')}</section>
+ <div class="story-pick"><span>Historia · <b>${l.rules?routes8[l.edition][0]:storyNames[l.edition]}</b></span>${button('Cambiar historia','shuffle','plain','RefreshCcw')}</div><p>${routes8[l.edition][1]}</p>${button('Comenzar el año','start','primary')}</section>
  <aside class="panel highlight">${pixel('wallet',66)}<h2>${p.job}</h2>${row('Sueldo bruto mensual',money(p.gross))}${row('Meta',p.target)}${row('Objetivo al cierre',money(p.goal))}<p>Partes sin ahorros ni deudas. Tu meta se mide con el saldo libre al cierre, sin contar tu fondo de emergencia.</p></aside></div>`
 }
 function quizView(l,final){
@@ -5331,24 +5649,27 @@ function budgetReadout(l){
  return `${row('Gastos mensuales',money(b.expenses))}${row('Cuota de crédito · '+pct(b.installment/b.pay*100)+' del líquido',money(b.installment))}${row('Capacidad de ahorro antes del fondo',money(b.free+b.saving))}
  <div class="total ${b.free<0?'negative':''}">${row('Libre cada mes',money(b.free))}</div>
  ${b.free<0?tip('Te faltan '+money(-b.free)+' cada mes. Ajusta los gastos o el aporte al fondo para evitar un déficit recurrente.',true):tip('En tres meses sumarás '+money(b.free*3)+' al saldo libre y '+money(b.saving*3)+' al fondo.')}
+ ${b.free<0?`<div class="v8Note"><b>Ajuste sugerido · por mes</b>${cuts(l.plan,adjust(l).plan)}${button('Probar ajuste','balancePlan','outline','SlidersHorizontal')}</div>`:''}
+ ${l.adjustment?button('Deshacer ajuste','restorePlan','plain','RotateCcw'):''}
  <div class="actions">${button('Confirmar presupuesto','event','primary','ArrowRight',b.free<0)}${button('Liquidación','pay','plain','ReceiptText')}</div>`
 }
 function updateBudget(l){
  document.getElementById('readout').innerHTML=budgetReadout(l)
  document.getElementById('aside').innerHTML=ledger(l)
 }
-function minimum(l,i){return profiles[l.id].min[i]+(l.q>=2&&i===1?15000:0)}
+function minimum(l,i){return floorPlan(l)[i]}
 function planView(l){
  return `<section class="panel"><h2>Distribuye tu sueldo</h2><p>Elige cuánto gastar y ahorrar al mes. Repetiremos tu plan tres veces.</p>${l.q===2?learn(2,'vida'):learn(0,'vida',budget(l).free<0?'¿Cómo cubro un déficit?':'¿Cuánto ahorro cada mes?')}${line('¿Por qué importa lo que queda cada mes?','Aunque tengas $90.000 acumulados, una cuota de $40.000 por tres meses exige $120.000. Aquí tu sueldo debe cubrir todos tus compromisos mensuales.')}
  ${l.q===2?tip('Subió la canasta de alimentos. Ya sumamos $15.000 al presupuesto inicial de este trimestre.'):''}
  ${row('Ingreso líquido mensual',money(salary(l.gross).net))}
- <div class="sliders">${categories.map(([ic,n],i)=>`<label><span>${icon(ic,18)} ${n}<output id="v${i}">${money(l.plan[i])}</output></span><input aria-label="${n}" type="range" min="${minimum(l,i)}" max="${[650000,l.q>=2?415000:400000,200000,350000,500000][i]}" step="5000" value="${l.plan[i]}" data-plan="${i}"></label>`).join('')}</div><div id="readout" aria-live="polite">${budgetReadout(l)}</div></section>`
+ <div class="sliders">${categories.map(([ic,n],i)=>`<label><span>${icon(ic,18)} ${n}<output id="v${i}">${money(l.plan[i])}</output></span><input aria-label="${n}" type="range" min="${minimum(l,i)}" max="${[650000+(l.fixed||0),l.q>=2?415000:400000,200000,350000,500000][i]}" step="5000" value="${l.plan[i]}" data-plan="${i}"></label>`).join('')}</div><div id="readout" aria-live="polite">${budgetReadout(l)}</div></section>`
 }
+function cuts(before,after){return before.map((v,i)=>v!==after[i]?row(categories[i][1],money(after[i]-v)):'').join('')}
 function eventView(l){
  const e=story(l),b=budget(l)
- return `<section class="panel"><div class="symbol">${icon(e.icon,28)}</div><h2>${e.title}</h2><p>${e.intro}</p><div class="balance-pair"><div>Saldo libre<b>${money(b.cash)}</b></div><div>Reserva<b>${money(b.reserve)}</b></div></div>${l.q===0?learn(1,'vida',l.edition%2?'Comparar el costo del pase':'Comparar cuotas con mi presupuesto'):learn(0,'vida')}${line('Una pista para decidir',e.lesson)}<div class="choices">${e.choices.map((c,i)=>{
+ return `<section class="panel"><div class="symbol">${icon(e.icon,28)}</div><h2>${e.title}</h2><p>${e.intro}</p><div class="balance-pair"><div>Saldo libre<b>${money(b.cash)}</b></div><div>Reserva<b>${money(b.reserve)}</b></div></div>${l.q===0&&(!l.rules||l.edition===0)?learn(1,'vida',l.edition%2?'Comparar el costo del pase':'Comparar cuotas con mi presupuesto'):learn(0,'vida')}${line('Una pista para decidir',e.lesson)}${e.choices.some(o=>o.debt)?creditLab(l,e):''}<div class="choices">${e.choices.map((c,i)=>{
  const possible=afterEvent(l,i)
- return `<button class="choice" data-do="choose:${i}" ${possible?'':'disabled'}><strong>${c.name}</strong><span>${c.info}</span>${possible?'':'<small>'+(c.blocked||('Te faltan '+money(c.reserve?c.reserve-b.reserve:c.cost-b.cash)+' en '+(c.reserve?'el fondo.':'tu saldo libre.')))+'</small>'}</button>`}).join('')}</div>${button('Ajustar presupuesto','budget','outline','SlidersHorizontal')}</section>`
+ return `<button class="choice" data-do="choose:${i}" ${possible?'':'disabled'}><strong>${c.name}</strong><span>${c.info}</span>${possible?'':'<small>'+(c.blocked||('Te faltan '+money(c.reserve>b.reserve?c.reserve-b.reserve:c.cost-b.cash)+' en '+(c.reserve>b.reserve?'el fondo.':'tu saldo libre.')))+'</small>'}</button>`}).join('')}</div>${button('Ajustar presupuesto','budget','outline','SlidersHorizontal')}</section>`
 }
 function investmentHint(l){
  const s=afterEvent(l,l.choice),b=budget(l)
@@ -5376,7 +5697,7 @@ function comparison(l,k=0){
  const e=l.log.at(-1),a=e.alternatives?.[k]
  if(!a)return ''
  const delta=v=>v>0?'+'+money(v):money(v)
- const changes=[['Saldo libre',a.cash],['Reserva',a.reserve],['Deuda pendiente',a.debt],['Bruto mensual del próximo trimestre',a.gross]].filter(([,v])=>v)
+ const changes=[['Saldo libre',a.cash],['Reserva',a.reserve],['Deuda pendiente',a.debt],['Bruto mensual del próximo trimestre',a.gross],['Gasto fijo mensual',a.fixed]].filter(([,v])=>v)
  return '<p>'+a.info+'</p>'+changes.map(([name,v])=>row(name,delta(v))).join('')+
    '<small>Diferencias frente a tu decisión antes de invertir. Un aumento de deuda reduce tu patrimonio.</small>'
 }
@@ -5389,7 +5710,9 @@ function whatIf(l){
 }
 function recap(l){
  const i=l.q-1,e=l.log[i]
- return `<section class="panel">${tag('Check','Trimestre '+l.q+' completado')}<h2>Así cerraste el trimestre</h2>${row('Cambio de patrimonio',money(e.wealth-(l.log.at(-2)?.wealth||0)))}${review(e,i)}
+ return `<section class="panel">${tag('Check','Trimestre '+l.q+' completado')}<h2>Así cerraste el trimestre</h2>${row('Cambio de patrimonio',money(e.wealth-(l.log.at(-2)?.wealth||0)))}${e.adjustment?`<div class="v8Note"><b>Reajuste mensual frente al plan previo</b>${cuts(e.adjustment,l.plan.map((v,k)=>v-(k===0?(e.fixed||0):k===1&&l.q===2?15000:0)))}</div>`:''}
+ ${l.rules&&l.q<4?tip('Próximo trimestre · '+carry(l)+(l.q===2?' La canasta subirá $15.000 al mes.':'')):''}
+ ${review(e,i)}
  ${tip(e.debt?'Se descontarán '+money(e.debt/3)+' al mes el próximo trimestre. El interés total es '+money(e.interest)+'.':e.asset?'La variación simulada fue de '+pct(instruments[e.asset].rates[i])+'. El monto final ya está en tu saldo libre.':'Conservaste liquidez sin exponerte a pérdidas de mercado. Compara tu saldo con los próximos gastos.')}
  ${whatIf(l)}${button(l.q===4?'Evaluación final':'Siguiente trimestre','next','primary')}</section>`
 }
@@ -5404,13 +5727,13 @@ function badges(l,months){
 }
 function finish(l){
  const correct=a=>quiz.filter((q,i)=>q[2]===a[i]).length
- const p=profiles[l.id],goal=l.cash>=p.goal,months=l.reserve/l.log.at(-1).expenses,interest=l.log[0].interest||0
+ const p=profiles[l.id],goal=l.cash>=p.goal,months=l.reserve/l.log.at(-1).expenses,interest=l.log.reduce((v,e)=>v+(e.interest||0),0)
  return `<div class="split"><section class="panel">${tag('Trophy','Año completado')}<h2>${goal?'Alcanzaste tu meta':'Terminaste tu primer año'}</h2>
  <p>${goal?'Puedes cubrir tu meta y conservar tu fondo.':'Te faltaron '+money(p.goal-l.cash)+' para tu meta. Revisa qué gastos podrías ajustar.'} Tu reserva cubre ${months.toFixed(1).replace('.',',')} meses de gastos al ritmo del último trimestre.</p>
  ${chart([{name:'Patrimonio',color:'#3655f0',values:[0,...l.log.map(e=>e.wealth)]}],['Inicio','Mar','Jun','Sep','Dic'],'yearChart')}
- ${tip(interest?'Pagaste '+money(interest)+' en intereses. ¿Qué oportunidad habrías perdido si pagabas todo al contado?':'Resolviste el primer imprevisto sin intereses. Compara qué habría pasado si hubieras preferido mantener ese efectivo.')}
+ ${tip(interest?'Pagaste '+money(interest)+' en intereses. ¿Qué oportunidad habrías perdido si pagabas todo al contado?':'Terminaste el año sin intereses. Compara qué habría pasado si hubieras preferido mantener ese efectivo.')}
  ${tip(months>=1?'Construiste al menos un mes de respaldo. Piensa cuánto tiempo necesitarías para encontrar otro empleo.':'Tu reserva no cubre un mes completo. Prueba reducir un gasto flexible antes de invertir.',months<1)}
- <h3>Una decisión abrió otra</h3><p>${l.log[0].flag==='delay'?'Al ahorrar en marzo, perdiste el horario para certificarte.':'Resolver el problema de marzo a tiempo te dejó libre para estudiar.'} ${l.log[1].flag==='cert'?'La capacitación protegió tus turnos y subió tu sueldo.':l.log[1].flag==='contact'?'El proyecto de junio generó una oferta de $220.000 en octubre.':'Al descansar en junio, tu sueldo siguió expuesto al recorte de invierno.'} ${l.log[2].flag==='busy'?'Tu aporte de tiempo en septiembre impidió tomar cuatro turnos.':'En septiembre preservaste tus sábados.'}</p>
+ <h3>Una decisión abrió otra</h3>${l.rules?trail(l):`<p>${l.log[0].flag==='delay'?'Al ahorrar en marzo, perdiste el horario para certificarte.':'Resolver el problema de marzo a tiempo te dejó libre para estudiar.'} ${l.log[1].flag==='cert'?'La capacitación protegió tus turnos y subió tu sueldo.':l.log[1].flag==='contact'?'El proyecto de junio generó una oferta de $220.000 en octubre.':'Al descansar en junio, tu sueldo siguió expuesto al recorte de invierno.'} ${l.log[2].flag==='busy'?'Tu aporte de tiempo en septiembre impidió tomar cuatro turnos.':'En septiembre preservaste tus sábados.'}</p>`}
  ${button('Revisar decisiones','lifeHistory','outline','History')}</section>
  <aside>${ledger(l)}</aside></div><section class="panel final"><h2>Tu aprendizaje</h2>${row('Aciertos al inicio',correct(l.pre)+' de 3')}${row('Aciertos al cierre',correct(l.post)+' de 3')}
  ${quiz.map(([q,o,a,desc],i)=>line((a===l.post[i]?'✓ ':'Revisar · ')+q,'Al inicio elegiste «'+o[l.pre[i]]+'». Al cierre elegiste «'+o[l.post[i]]+'». '+desc)).join('')}
@@ -5424,8 +5747,32 @@ function lifeView(l){
  return shell('Tu primer año independiente',phase?periods[i]+' · '+profiles[l.id].job+' · Valores simulados en CLP':'Simulación educativa · Solo dinero ficticio',content,l.stage==='intro'?'':'resetLife',phase?tag('CalendarDays','Trimestre '+(i+1)+' de 4'):'')
 }
 
+function creditLab(l,e){
+ const c=e.choices.find(o=>o.debt),principal=c.debt-c.interest
+ const second=principal+6000,monthly=c.debt/3
+ return `<details class="v8Note"><summary>Academia · ¿Qué cuota te conviene?</summary>
+ <p>Dos ofertas por ${money(principal)}. La segunda sirve solo para practicar.</p>
+ ${row('A · 3 × '+money(monthly),money(c.debt))}
+ ${row('B · 3 × '+money(second/3)+' + cargo inicial de $15.000',money(second+15000))}
+ <p>Con A, si mantienes tus gastos, te quedarían ${money(budget(l).free-monthly)} mensuales antes de otros cambios de sueldo.</p>
+ <details><summary>¿Cuál cuesta menos en total?</summary><p>A ahorra ${money(second+15000-c.debt)} en total. La cuota de B oculta un pago inicial. Compara el costo completo y revisa si la cuota cabe en tu mes.</p>
+ <details><summary>Otro caso · ¿3 × $26.000 o 3 × $24.000 más $8.000?</summary><p>La primera suma $78.000 y la segunda $80.000. Una cuota menor puede salir más cara.</p></details></details></details>`
+}
+function trail(l){
+ const goal=profiles[l.id].goal
+ return `<div class="v8Trail">${l.log.map((e,i)=>{
+ const old=l.log[i-1]?.cash||0
+ return `<article><small>T${i+1} · ${pct(e.cash*100/goal)} de la meta</small><b>${e.name}</b>
+ <progress max="${goal}" value="${Math.min(goal,e.cash)}"></progress>
+ ${row('Cambio de saldo libre',money(e.cash-old))}
+ <small>${e.impact||e.info} ${e.fixed?'Cambio de gasto mensual · '+money(e.fixed)+'.':''} ${e.raise?'Cambio de sueldo bruto mensual · '+money(e.raise)+'.':''}</small>
+ ${e.lost?.length?tip('En el trimestre siguiente quedó fuera «'+e.lost[0].name+'». '+e.lost[0].why):''}</article>`
+ }).join('')}</div>`
+}
+
 return {budgetReadout,updateBudget,minimum,investmentHint,historyView,comparison,lifeView};})();
 modules["market.js"]=(()=>{
+const {choices8,card8,overlap,waitLine,breakdown} = modules["decision.js"];
 const {learn} = modules["academy.js"];
 const {companies} = modules["data.js"];
 const {editions,lessons} = modules["episodes.js"];
@@ -5442,32 +5789,37 @@ const moves=(m,r)=>companies.map((c,i)=>{
  return `<span class="${change>=0?'good':'bad'}">${c.code} ${rate(change*100)}</span>`
 }).join('')
 function lobby(markets,leagueOnly=false){
- return shell(leagueOnly?'Liga trimestral':'Desafío bursátil','Cada partida empieza con $1.000.000 ficticios. El saldo de Vida independiente queda aparte.',`${leagueOnly?'':`<a class="dbanner" href="#diario"><div>${pixel('chart',50)}</div><span><small>NUEVO · SEGUIMIENTO EN CLP</small><strong>Mercado diario</strong><span>Deja una orden y descubre qué cambió al volver.</span></span>${icon('ArrowRight',24)}</a>`}<div class="actions routes"><a class="btn navy" href="#hoy">${icon('ChartLine')} Mercado hoy</a><a class="btn outline" href="#laboratorio">${icon('Search')} Investigar</a><a class="textlink" href="#demo">Demo rápida ${icon('Play',16)}</a></div><h2>${leagueOnly?'Elige una edición':'Entrenamiento y ligas históricas'}</h2><div class="editions ${leagueOnly?'league-only':''}">${editions.map((e,i)=>{
+ return shell(leagueOnly?'Liga trimestral':'Desafío bursátil','Cada partida empieza con $1.000.000 ficticios. El saldo de Vida independiente queda aparte.',`<p>Partida libre y ligas · Las órdenes se ejecutan al precio de juego que ves. La próxima noticia se revela al cerrar el mes.</p><h2>${leagueOnly?'Elige una edición':'Partidas sin conexión'}</h2><div class="editions ${leagueOnly?'league-only':''}">${editions.map((e,i)=>{
  const m=markets[i]
  if(leagueOnly&&i===0)return ''
  return `<button class="edition panel theme${i}" data-do="play:${i}"><span class="edition-head">${i===0?pixel('chart',45):icon(i===1?'Mountain':'Sun',40)}<b>${i?e.code:'Entrenamiento'}</b></span>
  <strong>${e.name}</strong><span>${e.span} · ${e.events.length} rondas</span><p>${e.about}</p>
- <span class="start">${done(m)?'Ver cierre':m.round||m.trades.length?'Continuar · '+m.round+'/'+e.events.length:'Empezar'} ${icon('ArrowRight',18)}</span></button>`
- }).join('')}</div><div class="panel final">${leagueOnly?'<a href="#bolsa" class="textlink">Ver también la partida libre</a>':''}<h2>¿Juegan en clase?</h2><p>Elijan el mismo código de liga. Decidan una vez por mes, comparen sus carteras al cierre y defiendan una decisión con los datos que tenían. En las ligas, las noticias económicas son históricas. Consulten solo material disponible al inicio de cada ronda. Los precios y las reacciones se inventaron para el juego.</p>
+ <span class="start">${done(m)?'Ver cierre':m.round||m.trades.length||m.waits?.length?'Continuar · '+m.round+'/'+e.events.length:'Empezar'} ${icon('ArrowRight',18)}</span></button>`
+ }).join('')}</div>
+ ${leagueOnly?'':`<div class="actions routes"><a class="btn outline" href="#laboratorio">${icon('Search')} Investigar</a><a class="textlink" href="#jurado">Demo rápida ${icon('Play',16)}</a></div>
+ <div class="duo v8Other"><a href="#diario" class="panel"><strong>Mercado diario ↗</strong><p>Ejemplo simulado o archivo privado. Tu orden espera un cierre futuro. Sin cotizaciones públicas automáticas.</p></a>
+ <a href="#hoy" class="panel"><strong>Mercado hoy ↗</strong><p>Consulta externa con internet. Los gráficos de TradingView no fijan el precio de juego.</p></a></div>`}
+ <div class="panel final">${leagueOnly?'<a href="#bolsa" class="textlink">Ver también la partida libre</a>':''}<h2>Organizar una clase</h2><p>Proyecta un código. Cada pareja abre la misma liga y pulsa Reiniciar si hay un intento previo. Usen únicamente las fichas del juego. Den cinco minutos por decisión y cierren los meses juntos.</p><div class="actions">${[1,2].map(i=>button('Iniciar '+editions[i].code,'launch:'+i,'outline','Play')).join('')}</div><small>Al iniciar, podrás confirmar el reinicio local. Al terminar, impriman la ficha de cada pareja y comparen las caídas además del retorno.</small><p>Elijan el mismo código de liga. Decidan una vez por mes, comparen sus carteras al cierre y defiendan una decisión con los datos que tenían. En las ligas, las noticias económicas son históricas. Consulten solo material disponible al inicio de cada ronda. Los precios y las reacciones se inventaron para el juego.</p>
  ${line('Cómo competir en una clase',rubric())}
- ${line('¿Qué se guarda?','Cada edición tiene una partida independiente en este navegador. La clasificación compara tu cartera con estrategias automáticas. Para comparar compañeros, muestren los cierres en clase. No hay cuentas ni clasificación en línea.')}
+ ${line('¿Qué se guarda?','Cada edición tiene una partida independiente en este navegador. Las tesis de una liga quedan en esa edición hasta reiniciarla. La clasificación compara tu cartera con estrategias automáticas. Para comparar compañeros, muestren los cierres en clase. No hay cuentas ni clasificación en línea.')}
  </div>`,'',tag('Trophy','Bolsa · Práctica sin registro'))
 }
 function rubric(){
  return 'Usen 15 minutos para jugar, 5 para revisar el diario y 5 para defender una decisión. El curso entrega una mención a la mejor argumentación. Revisen tres evidencias por separado y marquen cada una como lograda o pendiente. ¿Citó un dato disponible antes de operar? ¿Identificó una señal concreta que cambiaría su tesis? ¿Explicó por qué cambió o mantuvo su estrategia después de la noticia? Resuelvan empates por claridad del ejemplo. La rentabilidad se informa por separado.'
 }
-function orderView(m,id,side,note){
+function orderView(m,id,side,note,waiting=false){
  const c=companies[id],p=price(m,id),sell=side===-1,limit=sell?m.units[id]:maxBuy(m.cash,p)
  const facts=[c.fact,c.model,...(m.round?[editions[m.mode].events[m.round-1][1]]:[])]
  const risks=[...c.signals,...(c.usd?['El peso se aprecia frente al dólar']:[])]
  return `<div class="ticket">
  <div class="grow"><b>${c.name} · ${money(p)}</b><span>${sell?m.units[id]+' unidades':money(m.cash)+' libres'}</span></div>
+ <small>${editions[m.mode].dates[m.round]} · Precio y dólar simulados · CLP</small>${waiting?tip("No se enviará una orden. Elige cuántas unidades considerarías comprar para comparar al cierre."):""}
  <p>${unit(m,id)} · ${c.code}</p>${link(id)}
- <div class="ticketQty"><label>Unidades<input type="number" id="quantity" inputmode="numeric" step="1" min="1" max="${limit}" value="1"></label>
+ <div class="ticketQty"><label>${waiting?"Unidades para comparar":"Unidades"}<input type="number" id="quantity" inputmode="numeric" step="1" min="1" max="${limit}" value="1"></label>
  ${button('Máx. '+limit,'max:'+limit,'outline','',limit<1)}</div>
- <div id="quote" aria-live="polite">${quoteView(m,id,side,1)}</div>
+ <div id="quote" aria-live="polite">${quoteView(m,id,side,1,waiting)}</div>
  <fieldset><legend>Antes de confirmar</legend>
- ${note?`<label class="radio"><input type="checkbox" id="useNote">Usar mi tesis del laboratorio · ${escapeHtml(note.expect)}</label><div hidden id="savedThesis"><p>${escapeHtml(note.fact)}</p><small>Revisaría si ocurre esto · ${escapeHtml(note.risk)}</small></div>`:''}
+ ${note?`<label class="radio"><input type="checkbox" id="useNote">Usar mi tesis · ${escapeHtml(note.stance||'Archivo')} · ${escapeHtml(note.expect)}</label><div hidden id="savedThesis"><p>${escapeHtml(note.fact)}</p><small>Revisaría si ocurre esto · ${escapeHtml(note.risk)}</small></div>`:''}
  <div id="guided">
  <label>¿Qué pasará con el precio en CLP este mes?<select id="forecast">${options(['Subirá','Bajará','Se mantendrá'])}</select></label>
  <label>¿En qué dato te basas?<select id="evidence">${options(facts)}</select></label><small id="pickedFact" aria-live="polite"></small>
@@ -5475,11 +5827,12 @@ function orderView(m,id,side,note){
  <label>Mi argumento <span class="optional">· opcional</span><input type="text" maxlength="240" id="argument" placeholder="Creo que… porque…"></label>
  <small>La operación guarda tu razonamiento. Evita datos personales.</small>
  <div role="alert" id="orderError" class="bad"></div>
- ${button(sell?'Confirmar venta':'Confirmar compra','trade','primary','Check',!limit)}</div>`
+ ${button(waiting?'Registrar espera':sell?'Confirmar venta':'Confirmar compra','trade','primary','Check',!limit)}</div>`
 }
-function quoteView(m,id,side,n){
+function quoteView(m,id,side,n,waiting=false){
  const q=quote(m,id,n,side)
  if(!q?.valid)return '<p class="bad">'+(!q?'Usa una cantidad entera mayor que cero.':side===1?'Efectivo insuficiente, incluida la comisión.':'No tienes tantas unidades.')+'</p>'
+ if(waiting)return row('Compra hipotética con comisión',money(-q.delta))+'<small>Tu saldo seguirá en '+money(m.cash)+'.</small>'
  const amount=(m.units[id]+n*side)*q.price
  return `${row('Comisión · 0,3 %',money(q.cost))}${row(side===1?'Total a pagar':'Recibirás',money(Math.abs(q.delta)))}<small>Después tendrás ${money(m.cash+q.delta)} en efectivo y ${pct(amount*100/(value(m)-q.cost))} en ${companies[id].code}.</small>${amount>(value(m)-q.cost)*.50?tip('Más de la mitad quedaría en un activo. Si su precio cae 10 %, perderías '+money(Math.round(amount*.10))+'.',true):''}`
 }
@@ -5495,7 +5848,7 @@ function board(m,region){
  if(region===1&&i>=4||region===2&&(i<4||i===8)||region===3&&i!==8)return ''
  const n=m.units[i],p=price(m,i),change=m.round?p/price(m,i,m.round-1)-1:0
  return `<article class="stock"><div class="grow"><div class="stockName">${badge(c)}<div><b>${c.name}</b><small>${c.sector} · ${c.usd?'1/10 · EE. UU.':'Chile'}${n?' · '+n+' un.':''}</small></div></div><div class="price"><b>${money(p)}</b><small class="${change<0?'bad':'good'}">${m.round?rate(change*100):c.code}</small></div></div>
- <div class="orderbar">${link(i)}${n?button('Vender','sell:'+i,'outline',''):''}${button('Comprar','buy:'+i,'primary','')}</div></article>`
+ <div class="orderbar">${link(i)}${!choices8(m,m.round).some(t=>t.id===i)&&maxBuy(m.cash,p)?button('Esperar','wait:'+i,'plain',''):''}${n?button('Vender','sell:'+i,'outline',''):''}${button('Comprar','buy:'+i,'primary','')}</div></article>`
  }).join('')}<small>Precios ficticios en CLP · Comisión de 0,3 % por compra o venta.</small></div>`
 }
 function bulletin(m,i){
@@ -5512,6 +5865,8 @@ function bulletin(m,i){
 function advanceView(m){
  const e=editions[m.mode],n=m.trades.filter(t=>t.round===m.round).length
  return `<p>${e.dates[m.round]} · ${n} operaciones. Mantendrás ${money(m.cash)} en efectivo. Después de revelar la noticia ya no podrás operar a estos precios.</p>
+ ${choices8(m,m.round).filter(t=>t.wait).map(t=>tip('Espera registrada · '+companies[t.id].code+' × '+t.qty)).join('')}
+ ${m.round&&choices8(m,m.round-1).length?line('Tu señal anterior',choices8(m,m.round-1).map(t=>companies[t.id].code+' · '+escapeHtml(t.thesis.risk)).join(' / ')):''}
  <label>${m.round?'¿Cómo respondiste al último cambio?':'¿Qué buscas este mes?'}<select id="response">${options(m.round?['Mantuve mi estrategia','Revisé mi exposición al riesgo','Cambié mi tesis','Preferí observar']:['Distribuir el riesgo','Probar una tesis','Conservar liquidez','Esperar más información'])}</select></label>
  <label>¿Por qué? <span class="optional">· opcional</span><textarea id="reasoning" rows="2" maxlength="250" placeholder="Anota tu razón antes de conocer la noticia."></textarea></label>
  <div class="bad" role="alert" id="orderError"></div>
@@ -5549,7 +5904,7 @@ function assets(m){
 }
 function plot(m){
  const r=m.round,ref=indexValue(m),v=m.values.at(-1)
- return `<section class="panel"><h2>Comparar estrategias</h2>
+ return `<section class="panel"><h2>Comparar estrategias</h2><small>CLP · Precios y dólar simulados · Sin dividendos</small>
  ${r?chart([{name:'Tú',color:'#284ff5',values:m.values},{name:'Índice',color:'#d17a19',values:m.values.map((_,i)=>indexValue(m,i))},{name:'Cauta',color:'#12816a',values:reference(m,cautious)}],m.values.map((_,i)=>i?'M'+i:'Inicio'),'curve'):tip('Verás tu evolución después de revelar la primera noticia.')}
  ${row('Frente al índice al último cierre',signed(v-ref))}
  ${row('Mayor caída entre cierres',pct(drawdown(m.values)))}
@@ -5561,29 +5916,30 @@ function reasoning(m,t){
  const a=t.thesis,settled=m.round>t.round
  const diff=settled?price(m,t.id,t.round+1)-t.price:0
  const correct=a.expect===(diff>0?'Subirá':diff<0?'Bajará':'Se mantendrá')
- const gain=t.side*t.qty*diff-t.cost
+ const gain=t.side*t.qty*diff-t.cost,b=breakdown(m,t)
  return `<article class="reason"><b>${t.side===1?'Compra':'Venta'} · ${companies[t.id].name}</b>
  <small>${t.qty} × ${money(t.price)} · Comisión ${money(t.cost)}</small>
  <p><b>${a.stance?escapeHtml(a.stance)+' · ':''}${escapeHtml(a.expect)}</b> · ${escapeHtml(a.fact)}</p>
  <small><b>Revisaría si…</b> ${escapeHtml(a.risk)}</small>
  ${a.argument?`<p>«${escapeHtml(a.argument)}»</p>`:''}
- ${settled?`<div class="verdict"><b>${correct?'Acertaste la dirección':'El precio te sorprendió'}</b> · ${signed(diff)} por unidad. ${t.side===1?'Comprar frente a esperar':'Vender frente a mantener'} como operación aislada habría cambiado tu cierre en <b>${signed(gain)}</b>, incluida la comisión.</div>`:'<small>Se contrastará al cierre del mes.</small>'}</article>`
+ ${settled?`<div class="verdict"><b>${correct?'Acertaste la dirección':'El precio te sorprendió'}</b> · ${signed(diff)} por unidad. ${t.side===1?'Comprar frente a esperar':'Vender frente a mantener'} como operación aislada de un mes habría cambiado tu cierre en <b>${signed(gain)}</b>, incluida la comisión.<br>Precio ${signed(t.side*b.stock)} · dólar ${signed(t.side*b.dollar)} · comisión ${money(-t.cost)}.</div>`:'<small>Se contrastará al cierre del mes.</small>'}</article>`
 }
 function journal(m){
  return `<section class="panel"><h2>Diario de decisiones</h2><p>Compara tus razones con lo que sucedió. Un acierto de precio puede deberse al azar.</p>
  ${editions[m.mode].events.slice(0,m.round+(done(m)?0:1)).map((_,i)=>{
- const trades=m.trades.filter(t=>t.round===i),h=m.history[i]
- return `<details ${i===Math.max(0,m.round-1)||i===m.round?'open':''}><summary>Mes ${i+1} · ${trades.length} operaciones ${icon('ChevronDown',17)}</summary>
- ${trades.map(t=>reasoning(m,t)).join('')||'<p>Sin operaciones en este mes.</p>'}
+ const trades=m.trades.filter(t=>t.round===i),waits=(m.waits||[]).filter(t=>t.round===i),h=m.history[i]
+ return `<details ${i===Math.max(0,m.round-1)||i===m.round?'open':''}><summary>Mes ${i+1} · ${trades.length} operaciones · ${waits.length} esperas ${icon('ChevronDown',17)}</summary>
+ ${waits.map(t=>waitLine(m,t)).join('')}${trades.map(t=>reasoning(m,t)).join('')||waits.length&&' '||'<p>Sin operaciones en este mes.</p>'}
  ${h?`<p><b>Antes de la noticia</b> · ${escapeHtml(h.response)}</p>${bulletin(m,i)}`:''}</details>`
  }).reverse().join('')}</section>`
 }
 function impactView(m){
  const {impact,currency,costs,avgCash,missed}=attribution(m)
- return `<section class="panel"><h2>Cómo cambió tu millón</h2><p>Cada fila suma los cambios de precio por las unidades que tenías en cada cierre.</p>
+ return `<section class="panel"><h2>Cómo cambió tu millón</h2>
+ ${row('Precios de los activos',signed(impact.reduce((a,b)=>a+b,0)-currency))}${row('Efecto del dólar',signed(currency))}<details><summary>Desglose por activo</summary><p>Cada fila suma los cambios de precio por las unidades que tenías en cada cierre.</p>
  ${impact.map((v,i)=>v?row(companies[i].name,signed(v)):'').join('')}
  ${line('Separar precio y dólar','De las variaciones anteriores, '+signed(impact.reduce((v,p)=>v+p,0)-currency)+' vienen de precios al cambio inicial de cada mes y '+signed(currency)+' del dólar aplicado a las posiciones extranjeras al precio final. Ambos efectos ya están incluidos.')}
- ${row('Comisiones',money(-costs))}<div class="total">${row('Resultado neto',signed(value(m)-capital))}</div>
+ </details>${row('Comisiones',money(-costs))}<div class="total">${row('Resultado neto',signed(value(m)-capital))}</div>
  <p>En promedio mantuviste ${pct(avgCash*100)} en efectivo. En pesos, ese saldo rindió $0.</p>
  ${tip('Si cada mes hubieras repartido el efectivo disponible entre los nueve activos, el efecto adicional estimado sería '+signed(missed)+'.')}
  ${line('Cómo se estima','Para cada mes multiplicamos el efectivo inicial después de operar por el promedio simple de las nueve variaciones. Sumamos esos efectos sin reinvertir ni cobrar costos extra. Es una comparación aislada, no se suma al resultado.')}
@@ -5607,7 +5963,7 @@ function marketView(m,tab,region=0){
  <div><small>Efectivo</small><b>${money(m.cash)}</b></div><div><small>${e.dates[r]}</small><b>${end?'Cierre':'Mes '+(r+1)+' de '+e.events.length}</b></div></div>`
  const switcher=`<div class="switcher">${button('Cambiar partida','lobby','plain','LayoutGrid')}</div>`
  let content
- if(end)content=results(m)
+ if(end)content=card8(m)+results(m)
  else{
  const question=m.mode===1?'Una familia posterga una compra en cuotas. ¿Cambiaría igual la demanda de muebles y la de alimentos?':m.mode===2?'Si se abaratara el crédito, ¿a quién le convendría más, a las tiendas o al banco?':'¿Qué empresas podrían moverse juntas si cambia la demanda de tecnología?'
  const next=`<section class="panel action-panel">${tag('Clock',e.dates[r])}<h2>¿Listo para el cierre?</h2>
@@ -5616,7 +5972,7 @@ function marketView(m,tab,region=0){
  ${lesson(r)}</section>`
  const last=r?`<section class="panel">${tag('FileText','Última noticia')}${bulletin(m,r-1)}</section>`:''
  const exposure=Math.max(...m.units.map((n,i)=>n*price(m,i)))>v/2
- const pane=tab===0?board(m,region):tab===1?assets(m)+shockPanel(m)+plot(m)+impactView(m):journal(m)
+ const pane=tab===0?board(m,region):tab===1?assets(m)+overlap(m)+shockPanel(m)+plot(m)+impactView(m):journal(m)
  content=`<div class="fastclose">${button('Cerrar mes','advance','navy','ArrowRight')}</div><div class="market-tabs">${tabs(['Mercado','Cartera','Diario'],tab,'view')}</div>
  ${exposure?tip('Más de la mitad de tu cartera está en un solo activo. En Cartera puedes ver el riesgo en pesos.',true)+learn(4,'bolsa-'+m.mode,'¿Cuánto arriesgas con esta concentración?'):''}
  <div class="split trading"><div class="stack">${pane}</div><div class="stack">${exposure?'':learn(tab===1||m.units.some((u,i)=>u&&companies[i].usd)?3:4,'bolsa-'+m.mode)}${next}${last}</div></div>`
@@ -5624,7 +5980,7 @@ function marketView(m,tab,region=0){
  return shell(e.name,(m.mode?e.code+' · '+e.span+' · Noticias reales de Chile, precios simulados.':'Empresas reales · Noticias y precios ficticios.')+' CLP · Dólar simulado '+money(fx(m))+'.',switcher+ribbon+content,'resetMarket')
 }
 function reveal(m){
- return `${bulletin(m,m.round-1)}<div class="actions">${button(done(m)?'Ver resultados':'Continuar al mes '+(m.round+1),'close','primary')}</div>`
+ return `${bulletin(m,m.round-1)}${(m.waits||[]).filter(t=>t.round===m.round-1).map(t=>waitLine(m,t)).join('')}<div class="actions">${button(done(m)?'Ver resultados':'Continuar al mes '+(m.round+1),'close','primary')}</div>`
 }
 
 
@@ -5632,9 +5988,10 @@ return {lobby,orderView,quoteView,advanceView,stressView,marketView,reveal};})()
 modules["lab.js"]=(()=>{
 const {learn} = modules["academy.js"];
 const {companies} = modules["data.js"];
-const {price,fx,localPrice} = modules["exchange.js"];
+const {done,price,fx,localPrice} = modules["exchange.js"];
 const {editions} = modules["episodes.js"];
 const {button,icon,tag,money,tip,line,shell,chart,escapeHtml} = modules["ui.js"];
+const archiveDates=['4.º trimestre · dic 2020','4.º trimestre · dic 2020','Año al 31 dic 2020','Año al 31 dic 2020','Año al 26 sep 2020','Año al 26 ene 2020','Año al 30 jun 2020','Año al 31 dic 2020','Prospecto · ene 2021']
 const picker=(id,skip=-1)=>companies.map((c,i)=>i===skip?'':`<option value="${i}" ${i===id?'selected':''}>${c.name} · ${c.code}</option>`).join('')
 const options=(values,key)=>values.map(v=>`<option ${v===key?'selected':''}>${v}</option>`).join('')
 const fallback=['https://www.cmfchile.cl/institucional/mercados/entidad.php?control=svs&grupo=&mercado=V&pestania=49&row=&rut=90749000&tipoentidad=RVEMI&tpl=alt&vig=VI','https://www.cmfchile.cl/institucional/mercados/entidad.php?control=svs&grupo=&mercado=V&pestania=49&row=&rut=93834000&tipoentidad=RVEMI&vig=VI']
@@ -5648,26 +6005,29 @@ function labView(id,other,notes,fromLife,m,draft){
  ${learn(5,'laboratorio')}<label>Elige un activo<select id="companyPick">${picker(id)}</select></label>
  <div class="stockName"><span class="ticker" style="--t:${c.color}">${icon(c.icon,22)}</span><div><h2>${c.name}</h2><small>${c.code} · ${c.country} · ${c.venue} · ${c.usd?'USD':'CLP'}</small></div></div>
  <p>${c.kind} · ${c.sector}</p><p>${c.model}</p>
- <div class="archive">${tag('FileText','Dato de archivo')}<p>${c.fact}</p>${documentLink(c)}${fallback[id]?`<small>Si el PDF no abre, busca 2020 en <a class="textlink" target="_blank" rel="noopener noreferrer" href="${fallback[id]}">Memorias de la CMF</a>. Omite informes posteriores al turno.</small>`:''}</div>
+ <div class="archive">${tag('FileText',archiveDates[id])}<p>${c.fact}</p>${documentLink(c)}${fallback[id]?`<small>Si el PDF no abre, busca 2020 en <a class="textlink" target="_blank" rel="noopener noreferrer" href="${fallback[id]}">Memorias de la CMF</a>. Omite informes posteriores al turno.</small>`:''}</div>
  <h3>Dos hipótesis</h3><p><b class="good">A favor</b> · ${c.strength}</p><p><b class="bad">En contra</b> · ${c.risk}</p>
  ${tip(c.question)}
  ${line('¿Cómo leer el dato?','Las ventas no descuentan todos los costos. Busca la utilidad y el flujo de caja en el mismo informe. Compara períodos, moneda y sector antes de interpretar una diferencia. Para un ETF, revisa qué índice sigue y qué riesgo se repite.')}
  </section><section class="panel"><h2>Frente a otro activo</h2><label>Comparar con<select id="compare">${picker(other,id)}</select></label>
- <p><b>${d.name} · ${d.sector}</b> · ${d.model}</p><p>${d.fact}</p>${documentLink(d)}
+ <p><b>${d.name} · ${d.sector}</b> · ${d.model}</p><p>${archiveDates[other]} · ${d.fact}</p>${documentLink(d)}
  ${tip(c.sector===d.sector?'Comparten sector. ¿Qué noticia podría hacer caer a ambas?':d.risk)}
  <h3>${edition.name} · ${edition.dates[m.round]}</h3>
  <p>Precio de juego por unidad de ${c.code} · ${money(price(m,id))} CLP${c.usd?' (1/10 de US$'+localPrice(m,id)+' a '+money(fx(m))+' por dólar)':''}.</p>
  ${m.round?chart(curves,m.values.map((v,r)=>r?'M'+r:'Inicio'),'labCurve'):'<small>El gráfico se abre al completar el primer mes.</small>'}
  <small>Simulación de $100.000 por activo desde el inicio, con fracciones y sin comisiones. No son precios históricos.</small></section></div>
  <aside class="panel stack">${tag('NotebookPen',draft?'Borrador local':notes[id]?'Tesis guardada':'Antes de invertir')}
- <h2>Mi tesis · ${c.code}</h2>
+ <h2>Mi tesis · ${c.code}</h2><small>${edition.name} · ${edition.dates[m.round]} · Precio simulado ${money(price(m,id))} CLP</small>
+ <details><summary>Comparación rápida · ${d.code}</summary><p>${d.fact}</p><b>Riesgo de ${c.code}</b><p>${c.risk}</p><b>Riesgo de ${d.code}</b><p>${d.risk}</p></details>
+ ${button('Usar dato del informe','useArchive','outline','FileText')}
  <label>Decisión<select id="stance">${options(['Invertiría','Esperaría','Reduciría mi posición'],'stance' in a?a.stance:'Esperaría')}</select></label>
  <label>Precio en CLP durante el próximo mes<select id="expect">${options(['Subirá','Bajará','Se mantendrá'],a.expect)}</select></label>
  <label>¿Qué dato respalda tu idea?<textarea id="fact" rows="3" maxlength="350" placeholder="Cita el dato, el documento y su fecha.">${escapeHtml(a.fact||'')}</textarea></label>
  <label>¿Por qué importa? <span class="optional">· opcional</span><textarea id="caseText" rows="2" maxlength="240" placeholder="Espero que… porque…">${escapeHtml(a.argument||'')}</textarea></label>
  <label>¿Qué riesgo te haría cambiar de opinión?<textarea id="risk" rows="3" maxlength="300" placeholder="Revisaría mi decisión si…">${escapeHtml(a.risk||'')}</textarea></label>
- <small>Evita datos personales. Para una liga, cita solo fuentes publicadas antes de tu turno. La tesis se guarda en este navegador. Las órdenes conservan su propia copia.</small>
- ${button('Guardar tesis','saveNote','primary','Save')}
+ <small>Evita datos personales. Para una liga, cita solo fuentes publicadas antes de tu turno. Cada liga guarda sus notas por separado. Las notas antiguas quedan en Partida libre. Las órdenes conservan su propia copia.</small>
+ ${done(m)?'':button('Guardar y decidir','toTicket','primary','ArrowRight')}
+ ${button('Guardar tesis','saveNote','outline','Save')}
  <a class="btn outline" href="#bolsa-${m.mode}">Ir a ${edition.name} ${icon('ArrowRight',17)}</a>
  ${notes[id]||draft?button('Borrar tesis','deleteNote','plain','X'):''}</aside></div>`)
 }
@@ -5823,13 +6183,15 @@ ${button('Pagar en 3 cuotas','repair:2','outline')}</div>
 
 return {repair,demoTrade,demoView};})();
 modules["app.js"]=(()=>{
+const {pitchView,pitchAction} = modules["pitch.js"];
+const {recordWait,choices8} = modules["decision.js"];
 const {casePage,caseAct} = modules["case.js"];
 const {dictionary,glossary,tune} = modules["studio.js"];
 const {clearCourses,resetTrial,fieldStart,fieldBar,coursePage,courseAction,courseInput} = modules["courses.js"];
 const {academyView,newScreen,eduAction,stamp,closed,eraseEd,resetEd} = modules["academy.js"];
 const {dailyView,dayAction,dailyChange,dailyEnter,clearDaily,leaveDaily} = modules["daily.js"];
 const {companies,quiz} = modules["data.js"];
-const {newLife,budget,afterEvent,settle} = modules["finance.js"];
+const {year,adjust,budget,afterEvent,settle} = modules["finance.js"];
 const {icon,button,money} = modules["ui.js"];
 const {header,footer,home,popup} = modules["home.js"];
 const {lifeView,updateBudget,investmentHint,historyView,comparison} = modules["life.js"];
@@ -5841,9 +6203,12 @@ const {demoView} = modules["demo.js"];
 let demo=0,repair=1,invest=1,symbol=0,region=0
 const $=id=>document.getElementById(id)
 const key='capital-0:v3'
-let l=newLife(),markets=[0,1,2].map(newMarket),notes={},drafts={},mode=0,id=0,other=1,local=true,timer
+let l=year(),markets=[0,1,2].map(newMarket),notes={},drafts={},mode=0,id=0,other=1,local=true,timer
 let tab=0,ticket=null,fromLife=false
 const currentMarket=()=>markets[mode]
+// Keep legacy research in free play. Historical editions have independent notebooks.
+const book=()=>mode?(currentMarket().book??={}):notes
+const draftsForRun=()=>mode?(currentMarket().drafts??={}):drafts
 function save(){
  try{localStorage.setItem(key,JSON.stringify({l,markets,notes,drafts,id,other,mode,fromLife}))}
  catch{local=false;notify('Almacenamiento no disponible. El avance durará hasta cerrar o recargar.')}
@@ -5852,6 +6217,8 @@ try{
  const data=JSON.parse(localStorage.getItem(key))
  if(data?.l?.plan?.length===5&&data.markets?.length===3&&data.markets[data.mode]&&companies[data.id]&&companies[data.other]){
   ;({l,markets,notes,drafts,id,other,mode,fromLife}=data)
+  if(!l.rules&&l.stage==='intro')l=year(l.id,l.edition)
+  for(const e of l.log)if(!l.rules)e.reserve=e.wealth-e.cash+e.debt
  }
 }catch{local=false}
 function notify(message){
@@ -5866,7 +6233,7 @@ function show(title,body){
  $('modal').scrollTop=0
 }
 function confirmReset(name,action){
- show('¿Reiniciar '+name+'?','<p>Se eliminará el avance de esta partida. El resto de las actividades se conserva.</p><div class="actions">'+button('Reiniciar',action,'primary','RotateCcw')+button('Cancelar','close','outline','')+'</div>')
+ show('¿Reiniciar '+name+'?','<p>Se eliminará el avance de esta partida'+(action==='clearMarket'&&mode?' con su ficha y sus tesis de liga':'')+'. El resto de las actividades se conserva.</p><div class="actions">'+button('Reiniciar',action,'primary','RotateCcw')+button('Cancelar','close','outline','')+'</div>')
 }
 function page(){return location.hash.slice(1)||'inicio'}
 function render(top=true){
@@ -5876,7 +6243,7 @@ function render(top=true){
  const m=currentMarket()
  $('header').innerHTML=header(current,l.stage!=='intro',l.stage==='finish')
  $('footer').innerHTML=footer
- $('main').innerHTML=fieldBar(current)+(current==='caso'?casePage():coursePage(current)||academyView(current,l,markets)||(current==='diario'?dailyView():current==='demo'?demoView(demo,repair,invest):current==='hoy'?todayView(symbol):current==='vida'?lifeView(l):playing?marketView(m,tab,region):['bolsa','liga'].includes(current)?lobby(markets,current==='liga'):current==='laboratorio'?labView(id,other,notes,fromLife,m,drafts[id]):home(l,m,notes)))
+ $('main').innerHTML=fieldBar(current)+(current==='jurado'?pitchView():current==='caso'?casePage():coursePage(current)||academyView(current,l,markets)||(current==='diario'?dailyView():current==='demo'?demoView(demo,repair,invest):current==='hoy'?todayView(symbol):current==='vida'?lifeView(l):playing?marketView(m,tab,region):['bolsa','liga'].includes(current)?lobby(markets,current==='liga'):current==='laboratorio'?labView(id,other,book(),fromLife,m,draftsForRun()[id]):home(l,m,notes)))
  document.title=($('main').querySelector('h1')?.innerText.replaceAll('\n',' ')||'Simuladores')+' · Capital 0'
  if(!local)$('footer').insertAdjacentHTML('afterbegin','<p>Almacenamiento local bloqueado. Avance temporal.</p>')
  if(top){
@@ -5908,6 +6275,7 @@ document.addEventListener('click',e=>{
  if(!el){if(!e.target.closest('nav'))hideNav();return}
  const [action,param]=el.dataset.do.split(':'),i=Number(param)
  let top=false,message=''
+ if(action==='demo8')return pitchAction(i,render)
  if(action==='word'||action==='words')return dictionary(i,show)
  if(action==='story')return caseAct(i,render)
  if(action.startsWith('cs'))return courseAction(action,i,page(),render)
@@ -5930,15 +6298,21 @@ document.addEventListener('click',e=>{
  case 'quick':$('quickFeedback').textContent=i===2?'¡Exacto! El 10 % de $50.000 son $5.000. Ahora necesitas $55.000.':'Inténtalo otra vez. Suma el 10 % del precio inicial al precio original.';return
  case 'erase':show('¿Borrar los datos de esta versión?',`<p>Se borrarán el año, las tres partidas de bolsa, Mercado diario, los diarios, los borradores, la Academia y las tesis de Capital 0 en este navegador. No se puede deshacer.</p><div class="actions">${button('Borrar todo','eraseAll','primary','X')}${button('Cancelar','close','outline','')}</div>`);return
  case 'eraseAll':clearCourses();eraseEd();clearDaily();demo=0;region=0;symbol=0;
-  l=newLife();markets=[0,1,2].map(newMarket);notes={};drafts={};mode=0;id=0;other=1;tab=0;ticket=null;fromLife=false
+  l=year();markets=[0,1,2].map(newMarket);notes={};drafts={};mode=0;id=0;other=1;tab=0;ticket=null;fromLife=false
   $('modal').close()
   try{localStorage.removeItem(key);notify('Se borraron las partidas y las tesis de esta versión.')}catch{notify('No se pudo acceder al almacenamiento local.')}
   location.hash='inicio';render();return
  case 'close':$('modal').close();return
  case 'print':window.print();return
  case 'point':$(el.dataset.id).textContent=el.dataset.text;return
- case 'profile':l=newLife(i,l.edition);break
- case 'shuffle':l=newLife(l.id,(l.edition+1)%4);break
+ case 'profile':l=year(i,l.edition);break
+ case 'shuffle':l=year(l.id,(l.edition+1)%4);break
+ case 'balancePlan':{
+  if(l.stage!=='budget'||budget(l).free>=0)return
+  const before=l.plan.slice()
+  l=adjust(l);l.adjustment=l.adjustment||before;message='Revisa el ajuste antes de confirmar.';break
+ }
+ case 'restorePlan':if(l.adjustment){l.plan=l.adjustment;l.adjustment=null}break
  case 'start':l.stage='pre';top=true;break
  case 'submitQuiz':
   if(!quiz.every((_,j)=>l[l.stage][j]!=null))return
@@ -5960,16 +6334,19 @@ document.addEventListener('click',e=>{
  case 'next':l.stage=l.q===4?'post':'pay';top=true;break
  case 'lifeHistory':show('Historial del año',historyView(l));return
  case 'resetLife':confirmReset('tu año','clearLife');return
- case 'clearLife':$('modal').close();l=newLife(l.id,(l.edition+1)%4);top=true;break
+ case 'clearLife':$('modal').close();l=year(l.id,(l.edition+1)%4);top=true;break
+ case 'launch':if([1,2].includes(i))show('Iniciar edición en clase','<p>Se sustituirá esta liga, sus tesis y su ficha en este dispositivo. Cada equipo comienza con un millón ficticio. Guarda antes tu ficha si quieres compararla.</p>'+button('Comenzar nueva edición','restartLeague:'+i,'primary')+button('Cancelar','close','plain',''));return
+ case 'restartLeague':if([1,2].includes(i)){markets[i]=newMarket(i);tab=region=0;save();$('modal').close();location.hash='bolsa-'+i}return
+ case 'defendPrint':window.print();return
  case 'play':tab=0;region=0;location.hash='bolsa-'+i;return
  case 'lobby':location.hash='bolsa';return
  case 'view':tab=i;break
  case 'resetMarket':confirmReset('esta edición','clearMarket');return
  case 'clearMarket':$('modal').close();markets[mode]=newMarket(mode);tab=0;top=true;break
  case 'company':changeCompany(i);break
- case 'buy':case 'sell':
-  ticket={id:i,side:action==='buy'?1:-1}
-  show((action==='buy'?'Comprar ':'Vender ')+companies[i].code,orderView(currentMarket(),i,ticket.side,notes[i]))
+ case 'wait':case 'buy':case 'sell':
+  ticket={id:i,side:action==='sell'?-1:1,waiting:action==='wait'}
+  show((ticket.waiting?'Esperar · ':action==='buy'?'Comprar ':'Vender ')+companies[i].code,orderView(currentMarket(),i,ticket.side,book()[i],ticket.waiting))
   return
  case 'max':
   $('quantity').value=i
@@ -5986,24 +6363,40 @@ document.addEventListener('click',e=>{
  }
  case 'trade':{
   const qty=$('quantity').valueAsNumber
-  const thesis=$('useNote')?.checked?{...notes[ticket.id]}:{expect:$('forecast').value,fact:$('evidence').value,risk:$('trigger').value}
+  const thesis=$('useNote')?.checked?{...book()[ticket.id]}:{expect:$('forecast').value,fact:$('evidence').value,risk:$('trigger').value}
   thesis.argument=[thesis.argument,$('argument').value.trim()].filter(Boolean).join(' · ')
-  const next=trade(currentMarket(),ticket.id,qty,ticket.side,thesis)
+  const m=currentMarket()
+  thesis.when=m.round
+  thesis.action=ticket.waiting?'Esperar':ticket.side===1?'Comprar':'Vender'
+  const next=ticket.waiting?recordWait(m,ticket.id,qty,thesis):trade(m,ticket.id,qty,ticket.side,thesis)
   if(!next){$('orderError').textContent='Revisa la cantidad y completa las tres respuestas o usa tu tesis.';return}
   markets[mode]=next
   $('modal').close()
-  message=ticket.side===1?'Compra registrada en el diario':'Venta registrada en el diario'
+  if(page()==='laboratorio'){tab=2;save();location.hash='bolsa-'+mode;return}
+  message=ticket.waiting?'Espera registrada. Revisa el Diario al cierre.':ticket.side===1?'Compra registrada en el diario':'Venta registrada en el diario'
   break
  }
- case 'saveNote':{
+ case 'useArchive':$('fact').value=companies[id].fact;$('fact').dispatchEvent(new Event('input',{bubbles:true}));$('caseText').focus();return
+ case 'toTicket':case 'saveNote':{
   const fact=$('fact').value.trim(),risk=$('risk').value.trim()
   if(!fact||!risk)return notify('Incluye un dato y un riesgo para guardar tu tesis.')
-  notes[id]={stance:$('stance').value,expect:$('expect').value,argument:$('caseText').value.trim(),fact,risk};delete drafts[id]
+  book()[id]={mode,round:currentMarket().round,stance:$('stance').value,expect:$('expect').value,argument:$('caseText').value.trim(),fact,risk};delete draftsForRun()[id]
   stamp(5,'Laboratorio · Tesis guardada para '+companies[id].name+'.')
+  if(action==='toTicket'){
+   const m=currentMarket(),note=book()[id],waiting=note.stance==='Esperaría',side=note.stance==='Reduciría mi posición'?-1:1
+   save()
+   if(done(m))return notify('Esta partida terminó. Elige otra en Bolsa.')
+   if(waiting&&choices8(m,m.round).some(t=>t.id===id))return notify('Ya registraste una decisión para este activo este mes.')
+   if(side===-1&&!m.units[id])return notify('Aún no tienes unidades de este activo.')
+   ticket={id,side,waiting}
+   show((waiting?'Esperar':side===1?'Comprar':'Vender')+' · '+companies[id].code,orderView(m,id,side,note,waiting))
+   $('useNote').checked=true;$('guided').hidden=true;$('savedThesis').hidden=false
+   return
+  }
   message='Tesis guardada para '+companies[id].name;break
  }
  case 'deleteNote':show('¿Borrar esta tesis?',`<p>Se eliminará el análisis guardado de ${companies[id].name}.</p><div class="actions">${button('Borrar tesis','clearNote','primary','X')}${button('Cancelar','close','outline','')}</div>`);return
- case 'clearNote':$('modal').close();delete notes[id];delete drafts[id];break
+ case 'clearNote':$('modal').close();delete book()[id];delete draftsForRun()[id];break
  default:return
  }
  save();render(top)
@@ -6011,6 +6404,10 @@ document.addEventListener('click',e=>{
  if(message&&local)notify(message)
 })
 document.addEventListener('input',({target:t})=>{
+ if(t.id==='defenseText'){
+  const m=currentMarket();(m.feedback??={})[m.defense||0]=t.value;save()
+  document.querySelector('.v8Paper').textContent=t.value||'Reflexión pendiente';return
+ }
  if(t.id==='wordFind'){$('wordList').innerHTML=glossary(t.value);return}
  if(t.dataset.sandbox)return tune(t)
  if(t.id==='csRange'||t.dataset.courseTest!=null)return courseInput(page(),t)
@@ -6023,15 +6420,17 @@ document.addEventListener('input',({target:t})=>{
   l.amount=t.valueAsNumber||0
   $('hint').innerHTML=investmentHint(l)
  }else if(t.id==='quantity'){
-  $('quote').innerHTML=quoteView(currentMarket(),ticket.id,ticket.side,t.valueAsNumber)
+  $('quote').innerHTML=quoteView(currentMarket(),ticket.id,ticket.side,t.valueAsNumber,ticket.waiting)
   $('orderError').textContent=''
   return
  }else if(['fact','risk','stance','expect','caseText'].includes(t.id)){
-  drafts[id]={argument:$('caseText').value,fact:$('fact').value,risk:$('risk').value,expect:$('expect').value,stance:$('stance').value}
+  draftsForRun()[id]={argument:$('caseText').value,fact:$('fact').value,risk:$('risk').value,expect:$('expect').value,stance:$('stance').value}
  }else return
  save()
 })
 document.addEventListener('change',({target:t})=>{
+ if(t.id==='pickDefense'){currentMarket().defense=+t.value;save();render(false);$('pickDefense').focus({preventScroll:true});return}
+ if(t.dataset.vote!=null){const m=currentMarket();((m.vote??={})[m.defense||0]??={})[t.dataset.vote]=t.checked;save();return}
  if(t.id==='dailyRef'||t.id==='dailyFile'){dailyChange(t,render);return}
  if(t.id==='evidence'){$('pickedFact').textContent=t.value;return}
  if(t.id==='shock'){$('shockEffect').innerHTML=stressView(currentMarket(),+t.value);return}
