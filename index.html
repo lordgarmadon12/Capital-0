@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="Aprende a manejar tu dinero con simulaciones de vida independiente e inversión para enseñanza media en Chile.">
+<meta name="description" content="Aprende a manejar tu dinero con retos de la Academia y simulaciones de vida independiente e inversión para enseñanza media en Chile.">
 <title>Capital 0 · Educación financiera</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232951fa'/%3E%3Cpath d='M10 5H22V8H25V24H22V27H10V24H7V8H10ZM13 10V22H19V10Z' fill='white' fill-rule='evenodd'/%3E%3C/svg%3E">
 <style>:root{--ink:#101c3e;--blue:#284ff5;--muted:#51617b;--line:#dce4f0;--pale:#f4f7fd;--radius:22px;--shadow:0 5px 0 #1329570a;font-family:"Segoe UI",Arial,sans-serif;color:var(--ink);background:white;font-synthesis:none}
@@ -692,6 +692,124 @@ dialog{scroll-padding-block:16px}
 
 
 #dailyResult:empty{display:none}
+/* Academia */
+.eduBanner,.mentor,.edtabs,.edtabs a,.edfilters,.station,.station span,.edstats,.edstamp,.edstamp>span,.edanswers b{display:flex;align-items:center}
+.eduBanner,.mentor{padding:18px 24px;background:#edf3ff;border:1px solid #cadaff;color:#1e42ca;border-radius:17px;gap:16px;margin-top:24px}
+.eduBanner span,.mentor span,.station div,.edstamp div{flex:1}
+.eduBanner b{font-size:21px;color:var(--ink);letter-spacing:-.03em}
+.eduBanner small,.edstamp small,.station small,.edHero small,.edsource small{margin-top:3px}
+.mentor{font-size:15px;line-height:1.4;gap:10px;border-radius:13px;margin:14px 0;padding:12px 14px;text-align:left}
+.stack>.mentor{margin:0}
+.eduBanner:hover,.mentor:hover{background:#e1ebff;border-color:#7996ff}
+.edcheck{margin-bottom:16px;line-height:1.6}
+.edtabs{gap:26px;margin-bottom:25px;border-bottom:1px solid var(--line)}
+.edtabs a{min-height:48px;gap:9px;border-bottom:3px solid transparent;font-weight:650;color:var(--muted)}
+.edtabs a[aria-current],.edtabs a:hover{border-color:var(--blue);color:var(--blue)}
+.ed h1{font-size:clamp(34px,4vw,55px);letter-spacing:-.055em;line-height:1.08}
+.ed .crumb{margin-bottom:26px;flex-wrap:wrap}
+.ed .wrap>p{margin:14px 0;max-width:790px}
+.edHero{position:relative;isolation:isolate;border-radius:24px;background:#e4f1ff;overflow:hidden;box-shadow:0 5px 0 #284ff50d}
+.edScene,.edScene:before,.edScene:after{position:absolute;inset:0;content:"";z-index:-1}
+.edScene:before{left:29%;background:url("data:image/png;base64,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") right 99% /cover no-repeat;image-rendering:pixelated}
+.edScene:after{background:linear-gradient(90deg,#e4f1ff 32%,#e4f1ffe6 41%,#e4f1ff00 67%)}
+.edScene svg{position:absolute;width:25%;right:23%;bottom:0;filter:drop-shadow(0 5px 0 #15264a42)}
+.edcopy{padding:clamp(25px,3.4vw,48px)}
+.edcopy p{margin:12px 0 22px;max-width:49%;color:#304969;font-size:17px}
+.edtitle{margin:32px 0 18px}
+.edtitle h2,.ed .wrap>h2{font-size:clamp(23px,2.6vw,32px)}
+.edtitle a{font-weight:650;color:var(--blue);font-size:15px;padding:10px 0}
+.edgrid,.edstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+.etrack{background:white;border:1px solid var(--line);border-radius:20px;padding:18px 14px 10px;box-shadow:var(--shadow);--rail:#3057eb}
+.etrack.g1{--rail:#05785f}.etrack.g2{--rail:#7944c3}
+.etrack .grow{padding:0 5px 16px;margin-bottom:6px;border-bottom:1px solid #edf1f9}
+.etrack .grow small{margin:0}
+.etrack h3{font-size:19px;letter-spacing:-.03em}
+.etrack h3 b{display:inline-block;background:var(--rail);color:white;border-radius:7px;padding:6px 7px;font-size:14px;margin-right:5px}
+.station{min-height:84px;gap:11px;position:relative;padding:12px 4px;border-radius:12px;line-height:1.28}
+.station b{letter-spacing:-.016em}
+.station small{font-size:13px}
+.station>svg{color:#62738e}
+.station:hover{background:#f2f6ff}
+.station span,.edstamp>span{justify-content:center;width:38px;height:38px;border:2px solid var(--rail);border-radius:50%;color:var(--rail);background:white;z-index:1;flex:none}
+.station:not(:last-child):before,.station+.station:after{content:'';position:absolute;left:21px;top:50%;height:50%;width:4px;background:var(--rail)}
+.station+.station:after{top:0}
+.station.passed span{background:var(--rail);color:white}
+.edlesson{align-items:start;margin-top:22px}
+.edfilters{flex-wrap:wrap;gap:8px;margin:20px 0}
+.edfilters button{font-size:15px;font-weight:650;border-radius:12px;min-height:44px;padding:8px 16px;border:1px solid #c1cee0}
+.edfilters button[aria-pressed=true]{color:white;background:var(--blue);border-color:var(--blue)}
+.edfilters button:hover{box-shadow:0 0 0 2px #284ff537}
+.edlesson .edfilters button{flex:1;font-size:14px;padding:7px}
+.edresult{overflow-wrap:anywhere;border-radius:16px;color:white;background:linear-gradient(130deg,#10204b,#1c3772);padding:18px 22px}
+.edresult small,.edresult p,.edresult .row span{color:#deebff;margin:0}
+.edresult>b{font-size:30px;letter-spacing:-.04em;display:block;margin:3px 0 10px}
+.edresult .row{border-color:#ffffff38;padding:8px 0}
+.edresult p{margin:9px 0 0;font-size:15px}
+.edbar{height:7px;border-radius:5px;overflow:hidden;background:#ffffff24}
+.edbar i{display:block;height:100%;background:#7eeec9}
+.edanswers{display:grid;gap:10px}
+.edanswers button{display:flex;align-items:center;gap:12px;font-size:16px;padding:13px 16px;font-weight:600}
+.edanswers b{height:30px;width:30px;flex:none;justify-content:center;background:#e8efff;color:#1f45c3;border-radius:9px;font-size:14px}
+.edlesson .panel>p{margin:14px 0 20px}
+.edlesson .textlink,.edsource .textlink{width:fit-content}
+.edsource{display:flex;flex-direction:column;align-items:start}
+.edsource .grow,.edsource details{width:100%}
+.edsource .grow{flex-wrap:wrap;gap:5px}
+.edsource .grow+h2{font-size:25px;margin:18px 0 8px}
+.edsource>b{font-size:15px;color:#344c78}
+.edsource details{margin:9px 0 auto}
+.edsource .grow:last-child{margin-top:12px}
+.edstats{margin:24px 0}
+.edstats div{background:#eaf1ff;color:#2240a0;font-weight:600;padding:19px 23px;border-radius:16px}
+.edstats b{display:block;font-size:32px}
+.edstamp{gap:16px;padding:16px 0}
+.edstamp+.edstamp{border-top:1px solid var(--line)}
+.edstamp>span{color:#586882;background:#f2f5fb;border:none}
+.edstamp>span.achieved{background:#daf7ea;color:#006c50}
+@media(max-width:1000px){
+ .edgrid{grid-template-columns:1fr}
+ .edcopy p{max-width:47%}
+ .edScene:after{background:linear-gradient(90deg,#e4f1ff 34%,#e4f1ffe6 47%,transparent 74%)}
+ .station{min-height:72px}
+}
+@media(max-width:700px){
+ .edHero{padding-bottom:106px;border-radius:18px}
+ .edScene:before{inset:auto 0 0;height:175px;background-position:center 67%}
+ .edScene:after{background:linear-gradient(180deg,#e4f1ff 0,#e4f1ff calc(100% - 173px),transparent calc(100% - 75px))}
+ .edScene svg{width:52%;right:33%}
+ .edcopy{padding:24px 21px 12px}
+ .edcopy p{font-size:15px;max-width:100%;margin-bottom:15px}
+ .edtabs{gap:0;justify-content:space-between;margin-bottom:16px}
+ .edtabs a{gap:5px;font-size:14px}
+ .edtitle{flex-wrap:wrap;gap:2px;margin:22px 0 10px}
+ .edtitle a{font-size:13px}
+ .edgrid{gap:14px}
+ .ed .wrap>.kicker{margin-top:18px}
+ .ed .panel{padding:20px}
+ .edresult{padding:16px}
+ .edresult .row strong{white-space:normal}
+ .edstats{gap:7px}
+ .edstats div{padding:10px;font-size:13px;min-height:92px}
+ .edstats b{font-size:25px}
+ .edstamp{gap:9px;align-items:flex-start;flex-wrap:wrap}
+ .edstamp div{min-width:125px}
+ .edstamp>a{font-size:14px}
+ .eduBanner{padding:16px 14px;gap:10px}
+ .eduBanner strong{display:none}
+ .eduBanner b{font-size:17px}
+ .ed{padding-top:8px}
+}
+@media(max-width:380px){
+ .edtabs svg,.edstamp>span{display:none}
+ .edlesson .edfilters{display:grid;grid-template-columns:1fr}
+ .ed .panel{padding:16px}
+}
+@media print{
+ body:has(.edstamp) header,body:has(.edstamp) footer,.edtabs,.ed .actions,.edstamp a{display:none}
+ .ed .wrap{width:98%}
+ .edstamp,.edstats div{padding:6px}
+ .edstamp{break-inside:avoid}
+}
 </style>
 </head>
 <body>
@@ -703,146 +821,6 @@ dialog{scroll-padding-block:16px}
 <div id="toast" role="status"></div>
 <noscript>Para iniciar la simulación, activa JavaScript en tu navegador.</noscript>
 <script>"use strict";const modules={};
-modules["daily-engine.js"]=(()=>{
-// Mercado diario. Sin dependencia de los precios por ronda de los otros juegos.
-const universe=[
- ['SQM','SQM','Materiales','NYSE · Chile · ADS','La empresa chilena vende litio, yodo y nutrientes. Aquí operas el título estadounidense en USD.','¿Qué pasaría con el margen si cayera el precio del litio?','https://ir.sqm.com/'],
- ['NVDA','NVIDIA','Tecnología','Nasdaq','Diseña chips y plataformas de cómputo. Los pedidos de centros de datos importan tanto como el precio pagado.','¿Los pedidos crecen al ritmo que espera el mercado?','https://investor.nvidia.com/'],
- ['AAPL','Apple','Tecnología','Nasdaq','Combina ventas de equipos con servicios digitales.','¿Los servicios compensarían menos ventas de teléfonos?','https://investor.apple.com/'],
- ['MSFT','Microsoft','Tecnología','Nasdaq','Cobra por software, suscripciones y servicios de nube.','¿Cuánto cuesta ampliar la capacidad de la nube?','https://www.microsoft.com/en-us/Investor/'],
- ['AMZN','Amazon','Comercio','Nasdaq','Combina comercio, logística, publicidad y servicios de nube.','¿Qué negocio aporta más utilidad operativa?','https://ir.aboutamazon.com/'],
- ['KO','Coca-Cola','Consumo','NYSE','Vende bebidas y concentrados junto con una red de embotelladores.','Si suben los precios, ¿se mantienen los volúmenes?','https://investors.coca-colacompany.com/'],
- ['JPM','JPMorgan Chase','Banca','NYSE','Recibe depósitos, presta y ofrece servicios financieros.','¿Podrían los atrasos neutralizar el ingreso por intereses?','https://www.jpmorganchase.com/ir'],
- ['SPY','S&P 500','ETF','NYSE Arca','Cesta de grandes empresas estadounidenses. Busca seguir el S&P 500.','¿Qué firmas de tu cartera aparecen también en el fondo?','https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy'],
- ['QQQ','Nasdaq-100','ETF','EE. UU.','Sigue el Nasdaq-100. Muchas posiciones pueden compartir el mismo riesgo tecnológico.','¿Qué empresas dominan la cartera del fondo?','https://www.invesco.com/qqq-etf/en/home.html'],
- ['DIA','Dow Jones','ETF','NYSE Arca','Busca seguir el Dow Jones Industrial Average, ponderado por precio.','¿Cómo cambia la exposición si se pondera por precio?','https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-dow-jones-industrial-average-etf-trust-dia']
-]
-const codes=universe.map(x=>x[0])
-const startCash=1000000
-function ny(now){
- const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hourCycle:'h23',minute:'2-digit'}).formatToParts(now)
- const t=Object.fromEntries(parts.map(p=>[p.type,p.value]))
- return {date:t.year+'-'+t.month+'-'+t.day,hour:Number(t.hour),time:t.hour+':'+t.minute}
-}
-const plusDays=(date,n)=>new Date(Date.parse(date+'T00:00Z')+n*86400000).toISOString().slice(0,10)
-const closed='2026-01-01 2026-01-19 2026-02-16 2026-04-03 2026-05-25 2026-06-19 2026-07-03 2026-09-07 2026-11-26 2026-12-25 2027-01-01 2027-01-18 2027-02-15 2027-03-26 2027-05-31 2027-06-18 2027-07-05 2027-09-06 2027-11-25 2027-12-24 2028-01-17 2028-02-21 2028-04-14 2028-05-29 2028-06-19 2028-07-04 2028-09-04 2028-11-23 2028-12-25'.split(' ')
-const session=d=>![0,6].includes(new Date(d+'T00:00Z').getUTCDay())&&!closed.includes(d)
-function eligible(now,last){
- const t=ny(now)
- let d=t.hour<12?t.date:plusDays(t.date,1)
- if(d<=last)d=plusDays(last,1)
- while(!session(d))d=plusDays(d,1)
- return d
-}
-const stale=(d,now)=>d<plusDays(ny(now).date,-5)||ny(now).date>'2028-12-31'
-const clp=(bar,k)=>bar.p[k]*bar.fx
-const valid=v=>Number.isFinite(v)&&v>0&&v<1000000
-const same=(a,b)=>a.date===b.date&&a.fx===b.fx&&codes.every(k=>a.p[k]===b.p[k]&&(a.s[k]||1)===(b.s[k]||1))
-function validateFeed(data,now=Date.now()){
- const today=ny(now).date
- if(typeof data?.asOf!=='string'||data?.schema!==1||data.source!=='Alpha Vantage'||!Array.isArray(data.bars)||!data.bars.length||data.bars.length>2000||!/^\d{4}-\d\d-\d\dT/.test(data.asOf)||!(Date.parse(data.asOf)<=now+300000))throw Error('Formato, fuente o fecha de actualización inválida.')
- const bars=[]
- for(const b of data.bars){
-  const prev=bars.at(-1)
-  if(!/^202[678]-\d\d-\d\d$/.test(b.date)||plusDays(b.date,0)!==b.date||b.date>=today||b.date>=ny(Date.parse(data.asOf)).date||!session(b.date)||!valid(b.fx)||!b.p||!b.s||!Object.keys(b.s).every(k=>codes.includes(k)&&valid(b.s[k]))||!codes.every(k=>valid(b.p[k])))throw Error('Falta un cierre válido, una fecha o el dólar.')
-  if(prev){
-   if(b.date<=prev.date)throw Error('Fechas repetidas o invertidas.')
-   for(let d=plusDays(prev.date,1);d<b.date;d=plusDays(d,1))if(session(d))throw Error('Faltan jornadas. Se conserva la cartera anterior.')
-   if(Math.abs(b.fx/prev.fx-1)>.25||codes.some(k=>Math.abs(b.p[k]*(b.s[k]||1)/prev.p[k]-1)>.45))throw Error('Variación excepcional. Revisa los ajustes antes de continuar.')
-  }
-  bars.push({date:b.date,fx:b.fx,p:Object.fromEntries(codes.map(k=>[k,b.p[k]])),s:{...b.s}})
- }
- return {schema:1,source:data.source,asOf:new Date(data.asOf).toISOString(),bars}
-}
-function mergeFeed(old,fresh){
- if(!old)return fresh
- const last=old.bars.at(-1).date
- if(fresh.bars.at(-1).date<last)throw Error('Ese archivo es anterior al cierre guardado.')
- const prev=new Map(old.bars.map(b=>[b.date,b]))
- if(!fresh.bars.some(b=>b.date===last)||fresh.bars.some(b=>prev.has(b.date)&&!same(prev.get(b.date),b)))throw Error('Hay una discontinuidad o corrección. Conservamos el historial local.')
- return {...fresh,bars:old.bars.concat(fresh.bars.filter(b=>b.date>last))}
-}
-function createAccount(bar){
- return {cash:startCash,units:{},pending:[],log:[],curve:[{date:bar.date,total:startCash,fx:0,price:0,fee:0,refs:{SPY:startCash,QQQ:startCash,DIA:startCash}}],bench:{},visit:null,ref:'SPY'}
-}
-const total=(a,b)=>a.cash+codes.reduce((sum,k)=>sum+Math.round((a.units[k]||0)*clp(b,k)),0)
-const available=a=>a.cash-a.pending.reduce((v,o)=>v+(o.side==='buy'?o.amount:0),0)
-const charge=n=>Math.round(n*.003)
-function queue(a,bar,now,{code,side,amount,thesis}){
- const target=eligible(now,bar.date)
- if(stale(bar.date,now)||target>'2028-12-31'||a.curve.at(-1).date!==bar.date||!codes.includes(code)||!['buy','sell'].includes(side)||!Number.isSafeInteger(amount)||!thesis?.trim()||thesis.length>230||a.pending.some(o=>o.code===code))throw Error('Revisa la fecha, la tesis y las órdenes pendientes del activo.')
- if(side==='buy'?(amount<1000||available(a)<amount):(!(a.units[code]>0)||amount<=0||amount>100||Math.round(a.units[code]*clp(bar,code)*amount/100)<1))throw Error('Monto fuera del saldo disponible o de la posición.')
- const order={code,side,amount,thesis:thesis.trim(),placed:new Date(now).toISOString(),target}
- return {...a,pending:[...a.pending,order]}
-}
-function cancel(a,k,now){
- const order=a.pending.find(o=>o.code===k)
- const t=ny(now)
- if(!order||t.date>order.target||t.date===order.target&&t.hour>=12)throw Error('El plazo para anular ya venció. Espera el cierre.')
- return {...a,pending:a.pending.filter(o=>o!==order),log:[...a.log,{...order,date:t.date,cancelled:true}]}
-}
-function settleDaily(account,bars){
- const a=JSON.parse(JSON.stringify(account))
- const first=bars.findIndex(b=>b.date===a.curve.at(-1).date)
- if(first<0)throw Error('Falta la última fecha guardada.')
- for(let i=first+1;i<bars.length;i++){
-  const b=bars[i],prev=bars[i-1],old=a.curve.at(-1).total
-  let fee=0,fx=0
-  for(const k of codes){
-   const ratio=b.s[k]||1
-   if(a.units[k]){
-    a.units[k]*=ratio
-    fx+=a.units[k]*b.p[k]*(b.fx-prev.fx)
-    if(ratio!==1)a.log.push({code:k,ratio,date:b.date})
-   }
-  }
-  for(const o of a.pending.filter(o=>o.target<=b.date)){
-   const k=o.code,p=clp(b,k),buy=o.side==='buy'
-   const amount=buy?o.amount:Math.round(a.units[k]*o.amount/100*p)
-   if(amount<1){a.log.push({...o,date:b.date,cancelled:true});continue}
-   const cost=charge(amount),qty=buy?(amount-cost)/p:a.units[k]*o.amount/100
-   a.units[k]=buy?(a.units[k]||0)+qty:o.amount===100?0:a.units[k]-qty
-   a.cash+=buy?-amount:amount-cost
-   fee+=cost
-   a.log.push({...o,date:b.date,qty,usd:b.p[k],fx:b.fx,fee:cost,net:buy?-amount:amount-cost})
-  }
-  a.pending=a.pending.filter(o=>o.target>b.date)
-  const refs={}
-  for(const k of ['SPY','QQQ','DIA']){
-   if(!a.bench[k])a.bench[k]=(startCash-charge(startCash))/clp(b,k)
-   else a.bench[k]*=b.s[k]||1
-   refs[k]=Math.round(a.bench[k]*clp(b,k))
-  }
-  const v=total(a,b)
-  if(a.cash<0||!Number.isSafeInteger(v)||codes.some(k=>a.units[k]<0))throw Error('Saldo inconsistente. Se conserva el estado anterior.')
-  a.curve.push({date:b.date,total:v,refs,fee,fx:Math.round(fx),price:v-old+fee-Math.round(fx)})
- }
- return a
-}
-function returns(a,days){
- const end=a.curve.at(-1),start=days===1?a.curve.at(-2):days?a.curve.filter(p=>p.date<=plusDays(end.date,-days)).at(-1):a.curve[0]
- return start?100*(end.total/start.total-1):null
-}
-// Exclusivo del ejemplo guiado. Jamás se usa para rellenar datos del proveedor.
-function sample(){
- let date='2026-08-03',bars=[]
- const base=[52,130,190,380,180,65,200,530,440,395]
- while(bars.length<33){
-  if(session(date)){
-   const i=bars.length
-   const p=Object.fromEntries(codes.map((k,j)=>[k,Math.round(base[j]*(1+.002*i+.04*Math.sin(i*.43+j)+.012*Math.cos(i+j*.6))*100)/100]))
-   bars.push({date,fx:Math.round(875+18*Math.cos(i*.3)),p,s:{}})
-  }
-  date=plusDays(date,1)
- }
- let a=createAccount(bars[0])
- for(const [code,amount,thesis] of [['SQM',220000,'Revisaré la demanda de litio.'],['MSFT',250000,'Vigilaré cuánto cuesta ampliar la nube.'],['SPY',200000,'Quiero repartir el riesgo entre sectores.']])a=queue(a,bars[0],Date.parse('2026-08-03T17:00Z'),{code,amount,side:'buy',thesis})
- a=settleDaily(a,bars.slice(0,27))
- a.visit=a.curve.at(-4).date
- return {bars,a}
-}
-
-return {universe,codes,startCash,ny,plusDays,session,eligible,stale,clp,validateFeed,mergeFeed,createAccount,total,available,charge,queue,cancel,settleDaily,returns,sample};})();
 modules["icons.js"]=(()=>{
 // Lucide. See assets/LICENSE-lucide.txt
 const icons = {
@@ -3027,6 +3005,880 @@ function chart(series,labels,id){
 }
 
 return {money,pct,escapeHtml,icon,button,tag,row,tip,line,mark,logo,pixel,shell,tabs,chart};})();
+modules["data.js"]=(()=>{
+// Sueldos, precios de juego y retornos hipotéticos en CLP.
+const profiles=[
+ {name:'Vida independiente',grade:'3.º y 4.º medio',job:'Diseño digital',gross:1250000,goal:1800000,target:'Estudios técnicos',base:[415000,185000,55000,80000,90000],min:[330000,145000,35000,0,0],text:'Compartes un departamento y quieres financiar tus próximos estudios.'},
+ {name:'Fundamentos',grade:'1.º y 2.º medio',job:'Asistente de tienda',gross:730000,goal:750000,target:'Tu primer computador',base:[210000,120000,40000,45000,60000],min:[180000,90000,25000,0,0],text:'Vives con tu familia, aportas a la casa y ahorras para estudiar.'}
+]
+const categories=[['House','Vivienda y cuentas'],['Utensils','Alimentación'],['Bus','Transporte'],['Gamepad2','Tiempo libre'],['PiggyBank','Fondo de emergencia']]
+const periods=['Enero – marzo','Abril – junio','Julio – septiembre','Octubre – diciembre']
+const instruments=[
+ {name:'Mantener el saldo',text:'Dinero disponible para tu meta. No genera intereses y puede perder poder de compra.',rates:[0,0,0,0]},
+ {name:'Depósito a plazo',text:'Retiro al cierre del trimestre. Paga 1 % en este ejercicio.',rates:[1,1,1,1]},
+ {name:'Fondo de acciones',text:'Cesta ficticia independiente de Bolsa. Su precio cambia y puedes perder parte del aporte.',rates:[-7,5,-4,9]}]
+const reasons=['Necesito dinero disponible','Quiero un resultado previsible','Puedo asumir pérdidas']
+const quiz=[
+ ['¿Qué monto puedes distribuir después de los descuentos obligatorios?',['El sueldo bruto','El sueldo líquido','Solo la cotización de salud'],1,'Tu sueldo líquido es lo que efectivamente recibes.'],
+ ['Un arreglo cuesta $120.000 o tres cuotas de $45.000. ¿Cuánto más pagas en cuotas?',['$15.000','$45.000','$135.000'],0,'Las cuotas suman $135.000. Restar el precio al contado da $15.000 de interés.'],
+ ['Si mantienes tu sueldo y suben los precios, ¿qué pasa con tu poder de compra?',['Aumenta','Se mantiene','Disminuye'],2,'Con la misma cantidad de pesos puedes comprar menos.']
+]
+
+// Archivo común a ambos episodios. Las preguntas y señales son hipótesis.
+const reports=[
+ "https://investors.grupofalabella.com/app/uploads/2020/12/Falabella-Memoria-Anual-2020.pdf",
+ "https://www.cencosud.com/cencosud/site/docs/20220112/20220112173800/memoria_cencosud_2020.pdf",
+ "https://www.empresascopec.cl/wp-content/uploads/2021/04/Memoria-Empresas-Copec-2020.pdf",
+ "https://www.sec.gov/Archives/edgar/data/1161125/000121390021023927/f20f2020_bancodechile.htm",
+ "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
+ "https://www.sec.gov/Archives/edgar/data/1045810/000104581020000010/nvda-2020x10k.htm",
+ "https://www.sec.gov/Archives/edgar/data/789019/000156459020034944/msft-10k_20200630.htm",
+ "https://www.sec.gov/Archives/edgar/data/21344/000002134421000008/ko-20201231.htm",
+ "https://www.sec.gov/Archives/edgar/data/884394/000119312521009991/d33381d497.htm"
+]
+const catalog=[
+ ['Falabella','FALABELLA','Comercio','ShoppingBag','#138260','Tiendas, mejoramiento del hogar y servicios financieros. Cobra por productos y por financiar compras.','En 2020 combinaba comercio y banca. Sus ingresos consolidados alcanzaron $9.468.800 millones CLP.','La venta a crédito podría impulsar compras grandes.','El crédito caro podría enfriar las ventas y aumentar atrasos.','¿Cuánto depende del pago en cuotas frente a Cencosud?','Aumenta la mora','Crece la venta al contado'],
+ ['Cencosud','CENCOSUD','Comercio','ShoppingCart','#235ace','Opera supermercados, tiendas y centros comerciales en varios países. Gana margen al revender productos.','Brasil aportó 12,9 % de los ingresos consolidados en 2020. La operación en varios países expone a la firma a distintas monedas.','La compra frecuente de alimentos puede sostener el volumen.','Costos de distribución y monedas regionales pueden reducir el margen.','¿Qué parte del negocio resistiría una baja del consumo discrecional?','Suben los fletes','Aumenta el margen de supermercados'],
+ ['Empresas Copec','COPEC','Recursos','TreePine','#00787a','Grupo con negocios forestales y de distribución de combustibles. Importan tanto los volúmenes como los costos.','Su memoria 2020 distingue los negocios forestales de Arauco y de combustibles de Copec.','Una mejor demanda externa de celulosa podría favorecer al grupo.','Una desaceleración mundial puede golpear a varios negocios a la vez.','Compara el riesgo de exportar con el de vender en el mercado local.','Cae el precio de la celulosa','Sube el volumen distribuido'],
+ ['Banco de Chile','CHILE','Banca','Landmark','#293776','Recibe depósitos y presta a hogares y empresas. Obtiene intereses y comisiones.','Su informe de 2020 registra 334 sucursales de banca minorista al cierre del año.','Si el rendimiento de los créditos sube antes que el costo de los depósitos, mejora el margen.','Los atrasos pueden consumir esa mejora.','¿Cómo distinguirías alzas de margen y deterioro de cartera?','Sube la morosidad','Baja el costo de los depósitos'],
+ ['Apple','AAPL','Tecnología','Smartphone','#7050d7','Vende dispositivos, accesorios y servicios digitales. Importan el ciclo de renovación y la fidelidad.','Ventas netas del ejercicio fiscal 2020 de US$274.515 millones, frente a US$260.174 millones en 2019.','Los servicios podrían suavizar los ciclos del hardware.','Un consumidor con menos presupuesto puede postergar el recambio.','¿Qué mirarías en servicios además de las ventas de equipos?','Caen las ventas de teléfonos','Aumentan los ingresos por servicios'],
+ ['NVIDIA','NVDA','Tecnología','Monitor','#548221','Diseña procesadores gráficos y plataformas de cómputo para juegos y centros de datos.','Ingresos de US$10.918 millones en su ejercicio fiscal cerrado el 26 de enero de 2020.','Más cómputo podría aumentar los pedidos de chips.','Pagar por mucho crecimiento deja poco margen para decepciones.','¿Qué crecimiento ya estará reflejado en el precio?','Se aplazan compras de servidores','Aumentan los pedidos de chips'],
+ ['Microsoft','MSFT','Tecnología','LayoutGrid','#0079a7','Vende licencias, suscripciones y servicios de nube para empresas y hogares.','Ingresos de US$143.015 millones en el año fiscal a junio de 2020, frente a US$125.843 millones en 2019.','Renovar suscripciones puede hacer más predecibles los ingresos.','Los centros de datos exigen inversión aun si la demanda se frena.','¿Qué costo de crecer buscarías en el informe anual?','Bajan las renovaciones','Mejora el margen de la nube'],
+ ['Coca-Cola','KO','Bebidas','Package','#bf414c','Vende concentrados y bebidas. Trabaja con una red de embotelladores y distribuidores.','Ingresos operativos netos 2020 de US$33.014 millones, frente a US$37.266 millones en 2019.','Una marca conocida podría conservar clientes pese a un cambio de precio.','Envases e insumos más caros pueden reducir el margen.','¿Qué pasa con el volumen si sube el precio por botella?','Caen los volúmenes','Se abaratan los insumos'],
+ ['SPDR S&P 500','SPY','ETF','ChartPie','#c2760e','Una cuota da exposición a una cesta de acciones grandes de EE. UU. Busca seguir al S&P 500.','El prospecto de enero de 2021 describe la réplica del índice antes de gastos. No garantiza el mismo retorno.','Repartir entre emisores reduce la dependencia de una firma.','La cesta también puede caer y comparte empresas con tu cartera.','¿Si ya tienes Apple, cuánta tecnología podrías estar repitiendo?','Aumenta la concentración del índice','Cambia mi necesidad de pesos']
+]
+const companies=catalog.map(([name,code,sector,icon,color,model,fact,strength,risk,question,...signals],i)=>({
+ name,code,sector,icon,color,model,fact,strength,risk,question,signals,report:reports[i],
+ venue:i<4?'Bolsa de Santiago':i<7?'Nasdaq':i===7?'NYSE':'NYSE Arca',
+ kind:i===8?'Cuota de ETF':'Acción ordinaria',country:i<4?'Chile':'EE. UU.',usd:i>=4,
+ tv:(i<4?'BCS':i<7?'NASDAQ':i===7?'NYSE':'AMEX')+':'+code
+}))
+
+return {profiles,categories,periods,instruments,reasons,quiz,companies};})();
+modules["stories.js"]=(()=>{
+// Stories depend on the saved edition and previous choices. Rendering never rolls dice.
+const storyNames=['Turnos y entregas','Santiago en bici','Trabajo desde casa','Cambio de recorrido']
+function story(l){
+ const bike=l.edition%2===1, winter=l.edition>=2
+ const first=l.log[0],second=l.log[1],third=l.log[2]
+ const delay=first?.flag==='delay'
+ const cert=second?.flag==='cert',contact=second?.flag==='contact'
+ const free=third?.flag!=='busy'
+ if(l.q===0){
+  const action=bike?'Pagar el pase':'Reparar hoy'
+  return {
+    icon:bike?'Bike':'Laptop',
+    title:bike?'El último bus sale antes':'Pantalla en negro',
+    intro:bike?'El nuevo horario de la micro te deja a pie al salir. Un furgón compartido cobra $90.000 por todo el próximo trimestre. También puedes combinar bici y Metro.':'Tu notebook falla a días de entregar un proyecto. Arreglarlo cuesta $180.000. Una amiga te presta el suyo hasta junio, solo los fines de semana.',
+    lesson:bike?'El tiempo también tiene un costo. Diez horas al mes en traslados son treinta horas que no podrás dedicar a estudiar o trabajar.':'Tres cuotas de $66.000 suman $198.000. Pagas $18.000 por conservar efectivo hoy. La cuota saldrá de los próximos tres sueldos.',
+    choices:[
+     {name:action,cost:bike?90000:180000,info:bike?'Paga $90.000 hoy y conserva tus tardes de abril a junio.':'Usa $180.000 del saldo libre. Conservas tu equipo y tus horarios.'},
+     {name:'Usar la reserva',reserve:bike?90000:180000,info:bike?'Destina $90.000 del fondo al pase. Tu saldo libre queda intacto.':'Usa $180.000 del fondo para reparar. No pagas intereses.'},
+     {name:'Financiar en tres cuotas',debt:bike?99000:198000,interest:bike?9000:18000,info:bike?'De abril a junio pagas $33.000 al mes. Total $99.000, incluidos $9.000 de interés.':'De abril a junio pagas $66.000 al mes. Total $198.000, incluidos $18.000 de interés.'},
+     {name:bike?'Combinar bici y Metro':'Pedir el equipo prestado',flag:'delay',info:bike?'Sin gasto adicional. Pierdes 10 horas al mes de abril a junio.':'Pagas $0. Hasta junio no tendrás equipo propio entre semana. Puede limitar trabajos extra.'}
+    ]}
+ }
+ if(l.q===1){
+  const constraint=bike?'Tus traslados ocupan las tardes.':'El equipo prestado solo está libre los fines de semana.'
+  return {
+   icon:'GraduationCap',title:bike?'Una vacante en la jornada de tarde':'Un curso con cupos limitados',
+   intro:(delay?constraint+' Tendrás que elegir una opción de fin de semana.':(bike?'El furgón te deja tiempo para capacitarte.':'Tu notebook reparado te permite asistir en línea.'))+(l.debt?' Tus tres cuotas ya se descontaron del presupuesto.':''),
+   lesson:'El curso cuesta $145.000 y ofrece $40.000 brutos más durante seis meses en esta historia. Compara el aumento líquido con el costo y con el tiempo que exige.',
+   choices:[
+    {name:'Certificarme entre semana',cost:145000,raise:40000,flag:'cert',blocked:delay?constraint:'',info:'Invierte $145.000. Desde julio el contrato suma $40.000 brutos al mes y garantiza tus turnos de invierno.'},
+    {name:'Proyecto de sábado',bonus:85000,flag:'contact',info:'Ganas $85.000 líquidos por cuatro sábados. El cliente guarda tu contacto para futuros encargos.'},
+    {name:'Priorizar el descanso',flag:'rest',info:'Sin costos ni ingresos extra. Mantienes libres tus fines de semana.'}
+   ]}
+ }
+ if(l.q===2){
+  return {
+   icon:winter?'House':'Wrench',title:winter?'Una gotera en pleno invierno':'La cuenta de la luz se disparó',
+   intro:winter?'La lluvia dañó el techo de la casa familiar. Tu parte de la reparación son $120.000. También puedes aportar trabajo.':'Llegó una cuenta extraordinaria de $75.000 por calefacción. Pueden dividirla si te encargas de los trámites y las compras.',
+   lesson:'Una reserva es dinero que puedes usar de inmediato. Si debes vender una inversión en un mal momento, podrías recuperar menos de lo que pusiste.',
+   choices:[
+    {name:'Pagar con el fondo',reserve:winter?120000:75000,info:winter?'Usas $120.000 del fondo. Mantienes libres los sábados de octubre.':'Usas $75.000 de la reserva, sin tocar tu saldo ni tus horarios.'},
+    {name:'Pagar con mi saldo',cost:winter?120000:75000,info:winter?'Destinas $120.000 a la reparación sin usar la reserva.':'Pagas $75.000 al contado. Conservas el fondo para otra emergencia.'},
+    {name:'Aportar tiempo',flag:'busy',info:'La familia cubre el pago. Te comprometes a ayudar los sábados de octubre, sin desembolso.'},
+    {name:'Dividir el pago',flag:'busy',cost:winter?50000:30000,bonus:0,info:winter?'Aportas $50.000. Solo ocupas dos sábados de octubre.':'Aportas $30.000 y haces trámites durante dos sábados de octubre.',partial:true}
+   ]}
+ }
+ const limited=third?.partial
+ const client=contact?'El contacto que hiciste en junio vuelve a llamarte.':cert?'Tu certificado te da acceso a una tarifa más alta.':'Te ofrecen un reemplazo por temporada.'
+ return {
+  icon:'Gift',title:bike?'Feria de fin de año':'Una oferta para octubre',
+  intro:client+' '+(free?'Tienes los cuatro sábados disponibles.':limited?'Solo tienes dos sábados libres por tu acuerdo familiar.':'Tus sábados ya están comprometidos con la familia.'),
+  lesson:'Una meta no exige sacrificar todo el tiempo libre. Compara el dinero que falta para alcanzarla con las horas que entregarías.',
+  choices:[
+   {name:'Aceptar cuatro turnos',blocked:free?'':'Necesitas los cuatro sábados libres.',bonus:contact?220000:cert?180000:125000,info:'Trabajas 32 horas y recibes '+(contact?'$220.000':cert?'$180.000':'$125.000')+' líquidos al cierre.'},
+   {name:'Cubrir dos sábados',blocked:free||limited?'':'Ya comprometiste tus sábados.',bonus:65000,info:'16 horas de trabajo por $65.000 líquidos.'},
+   {name:'Hacer una entrega breve',bonus:35000,info:'Trabajas dos tardes de domingo por $35.000 líquidos. No afecta los sábados.'},
+   {name:'Cerrar el año con tiempo libre',info:'Descansas y conservas tu saldo actual, sin ingresos adicionales.'}
+  ]}
+}
+function consequence(l){
+ if(l.q===1)return l.debt?'La decisión de marzo se refleja en tres cuotas de este trimestre.':''
+ if(l.q===2)return l.log[1]?.flag==='cert'?'Tu certificado protege tus turnos. El bruto ya incluye el aumento mensual de $40.000.':'Se reducen tus turnos de invierno. Tu sueldo bruto baja $60.000 al mes solo de julio a septiembre. Revisa tu presupuesto.'
+ if(l.q===3)return l.log[1]?.flag==='cert'?'Sigue vigente el aumento por certificación.':'Terminó la reducción temporal y recuperaste tu sueldo habitual.'
+ return ''
+}
+
+return {storyNames,story,consequence};})();
+modules["finance.js"]=(()=>{
+const {profiles,instruments} = modules["data.js"];
+function salary(gross){
+  const pension=Math.round(gross*.10), fee=Math.round(gross*.01), health=Math.round(gross*.07), insurance=Math.round(gross*.006)
+  const base=gross-pension-fee-health-insurance
+  // Only the two relevant monthly brackets from SII, December 2026.
+  if(base>2184060||gross<0||!Number.isSafeInteger(gross))throw Error('Sueldo fuera del escenario')
+  const tax=Math.max(0,Math.round(base*.04-39313.08))
+  return {gross,pension,fee,health,insurance,base,tax,net:base-tax}
+}
+const {story} = modules["stories.js"];
+function newLife(id=0,edition=0){
+  const p=profiles[id]
+  return {id,edition,stage:'intro',q:0,gross:p.gross,cash:0,reserve:0,debt:0,plan:[...p.base],log:[],pre:[],post:[],choice:null,asset:0,amount:0,reason:null}
+}
+function budget(l){
+  const pay=salary(l.gross).net
+  const expenses=l.plan.slice(0,4).reduce((a,b)=>a+b,0)
+  const saving=l.plan[4],installment=l.debt/3
+  const free=pay-expenses-saving-installment
+  return {pay,expenses,saving,installment,free,cash:l.cash+3*free,reserve:l.reserve+3*saving}
+}
+function afterEvent(l,i){
+  if(l.q>=4)return null
+  const b=budget(l),c=story(l).choices[i]
+  if(!c||c.blocked||b.free<0)return null
+  const cash=b.cash-(c.cost||0)+(c.bonus||0),reserve=b.reserve-(c.reserve||0)+(c.fund||0)
+  if(cash<0||reserve<0)return null
+  const seasonal=l.q===1&&c.flag!=='cert'?-60000:l.q===2&&l.log[1]?.flag!=='cert'?60000:0
+  return {cash,reserve,debt:c.debt||0,gross:l.gross+(c.raise||0)+seasonal}
+}
+function settle(l){
+  const s=afterEvent(l,l.choice), n=l.amount, b=budget(l)
+  if(!s||!Number.isSafeInteger(n)||n<0||n>s.cash||!instruments[l.asset]||(l.asset===0?n!==0:n===0)||![0,1,2].includes(l.reason))return null
+  const gain=Math.round(n*instruments[l.asset].rates[l.q]/100)
+  const result={...s,cash:s.cash+gain}
+  // Compare at the same instant, before the chosen investment earns a return.
+  const scene=story(l),selected=scene.choices[l.choice]
+  const alternatives=scene.choices.map((option,i)=>{
+    const alternative=afterEvent(l,i)
+    if(i===l.choice||!alternative)return null
+    return {i,name:option.name,info:option.info,cash:alternative.cash-s.cash,reserve:alternative.reserve-s.reserve,debt:alternative.debt-s.debt,gross:alternative.gross-s.gross}
+  }).filter(Boolean)
+  const entry={...result,...selected,title:scene.title,alternatives,...bSnapshot(b),gain,asset:l.asset,amount:n,choice:l.choice,reason:l.reason,wealth:result.cash+s.reserve-s.debt}
+  const plan=[...l.plan]
+  if(l.q===1)plan[1]+=15000
+  return {...l,...result,plan,log:[...l.log,entry],stage:'recap',q:l.q+1,asset:0,amount:0,choice:null,reason:null}
+}
+function bSnapshot({pay,expenses,installment,saving}){return {pay,expenses,installment,saving}}
+
+
+return {salary,newLife,budget,afterEvent,settle};})();
+modules["library.js"]=(()=>{
+// Each official destination is a voluntary outbound link. Original editorial notes.
+const library=[
+ [
+  0,
+  "Herramienta",
+  "CMF Educa",
+  "Calculadora para estudiantes",
+  "Chile",
+  "Español",
+  "Escolares · Inicial",
+  "Sin duración fija",
+  "Calcula cuánto separar para lograr una meta.",
+  "Prueba una meta de $90.000. ¿En cuántos meses llegas si ahorras $15.000?",
+  "Ficha pública. Si la calculadora no carga, divide tu meta por el ahorro mensual.",
+  "https://www.cmfchile.cl/educa/621/w3-article-1118.html"
+ ],
+ [
+  1,
+  "Guía",
+  "CMF Educa",
+  "¿Cuánto cuesta un crédito de consumo?",
+  "Chile",
+  "Español",
+  "Público general · Inicial",
+  "Lectura libre",
+  "Distingue el monto solicitado de los gastos que acompañan al crédito.",
+  "Anota qué cargos revisarías además de los intereses del notebook.",
+  "Lectura abierta.",
+  "https://www.cmfchile.cl/educa/621/w3-article-27481.html"
+ ],
+ [
+  2,
+  "Juego",
+  "Banco Central de Chile",
+  "Acción Inflación",
+  "Chile",
+  "Español",
+  "Estudiantes · Inicial",
+  "A tu ritmo",
+  "Explora cómo cambian los precios en una economía.",
+  "Explica qué compra dejarías para después si sube el costo de la canasta.",
+  "Página pública. El juego externo puede requerir otro dispositivo o instalación.",
+  "https://www.centralentuvida.cl/aprende-educacion-financiera/recursos/accion-inflacion"
+ ],
+ [
+  3,
+  "Artículo",
+  "Banco Central de Chile",
+  "Variación del dólar ¿por qué sube o baja?",
+  "Chile",
+  "Español",
+  "Público general · Intermedio",
+  "Lectura libre",
+  "Conecta la oferta y demanda de dólares con el valor del peso.",
+  "Busca un producto importado. ¿Qué otros costos podrían alterar su precio final?",
+  "Lectura abierta.",
+  "https://www.centralentuvida.cl/detalle-noticias-educacion-financiera/2022/variaci%C3%B3n-del-d%C3%B3lar-por-qu%C3%A9-sube-o-baja"
+ ],
+ [
+  4,
+  "Guía",
+  "CMF Educa",
+  "Llegó la hora de diversificar su cartera de inversión",
+  "Chile",
+  "Español",
+  "Público general · Inicial",
+  "Lectura libre",
+  "Observa cómo repartir el riesgo entre alternativas.",
+  "Compara tres tiendas chilenas con una tienda, un banco y una minera. ¿Qué riesgo comparten?",
+  "Lectura abierta.",
+  "https://www.cmfchile.cl/educa/621/w3-article-1091.html"
+ ],
+ [
+  5,
+  "Guía",
+  "SEC · Investor.gov",
+  "How to Read a 10-K",
+  "EE. UU.",
+  "Inglés",
+  "Con acompañamiento · Avanzado",
+  "Lectura libre",
+  "Localiza el negocio, los riesgos y los estados financieros en un informe anual.",
+  "En Chile, busca secciones similares en una memoria de la CMF. El 10-K corresponde a EE. UU.",
+  "Lectura abierta.",
+  "https://www.investor.gov/introduction-investing/getting-started/researching-investments/how-read-10-k"
+ ],
+ [
+  6,
+  "Alerta",
+  "CMF Chile",
+  "Suplantación de la CMF por correo",
+  "Chile",
+  "Español",
+  "Público general · Inicial",
+  "Lectura libre",
+  "Reconoce cómo un mensaje imita a una institución conocida.",
+  "Explica cómo comprobarías quién envió un aviso sin abrir su enlace.",
+  "Comunicado público. Título abreviado.",
+  "https://www.cmfchile.cl/cmf/prensa/Comunicados/115476%3ACMF-alerta-sobre-masivo-fraude-via-correo-electronico-que-suplanta-la-identidad-de-la-institucion"
+ ],
+ [
+  0,
+  "Curso",
+  "Junior Achievement México",
+  "Domino mis cuentas",
+  "México",
+  "Español",
+  "13 a 29 años · Inicial",
+  "Autogestionado",
+  "Organiza gastos y metas. Elige la opción para quienes solo estudian si ese es tu caso.",
+  "Usa montos en pesos chilenos. Compara un gasto de transporte con un gusto semanal.",
+  "Virtual y gratuito. La ficha ofrece rutas de acceso. Registro, admisión desde Chile, duración exacta y certificado sin confirmar.",
+  "https://www.jamexico.org.mx/domino-mis-cuentas-autogestionable"
+ ],
+ [
+  1,
+  "Curso",
+  "The Open University · OpenLearn",
+  "Managing my money for young adults",
+  "Reino Unido",
+  "Inglés",
+  "Jóvenes · Inicial",
+  "8 sesiones · hasta 24 h",
+  "Practica decisiones de gasto, préstamo y vida independiente.",
+  "Compara el costo total y revisa la CAE chilena. Los impuestos y productos británicos tienen otras reglas.",
+  "Estudio gratuito sin cuenta. Cuenta desde los 13 años para registrar progreso y optar a una insignia digital gratuita sujeta a requisitos.",
+  "https://www.open.edu/openlearn/money-business/personal-finance/managing-my-money-young-adults"
+ ],
+ [
+  4,
+  "Curso",
+  "Khan Academy",
+  "Financial Literacy",
+  "EE. UU.",
+  "Inglés",
+  "Secundaria · Inicial",
+  "A tu ritmo",
+  "Explora ahorro, presupuesto, crédito e inversión.",
+  "Busca dos riesgos al invertir. Los planes de retiro y el historial crediticio estadounidenses difieren de los chilenos.",
+  "Curso gratuito. Requiere JavaScript. Cuenta para guardar progreso. Duración total y certificado sin confirmar.",
+  "https://www.khanacademy.org/college-careers-more/financial-literacy"
+ ],
+ [
+  2,
+  "Convocatoria",
+  "Banco Central de Chile e Instituto Milenio MIPP",
+  "Aprende Central",
+  "Chile",
+  "Español",
+  "Desde 15 años · Inicial",
+  "4 semanas",
+  "Economía, sistema financiero y decisiones cotidianas.",
+  "Explica cómo una decisión del Banco Central puede afectar un crédito nuevo.",
+  "Edición 2026 gratuita por inscripción y evaluaciones. Certificado al aprobar. Consulta futuras fechas. No hay cupos vigentes verificados.",
+  "https://www.centralentuvida.cl/aprende-central"
+ ],
+ [
+  0,
+  "Docentes",
+  "CMF Educa",
+  "Manual del Profesor · Mi primer presupuesto",
+  "Chile",
+  "Español",
+  "Docentes · Inicial",
+  "Según planificación",
+  "Organiza un taller de ingresos, gastos y balance.",
+  "Usa el perfil Fundamentos en parejas. Cambien un gasto y expliquen cómo afecta su meta.",
+  "Ficha pública para preparar clase.",
+  "https://www.cmfchile.cl/educa/621/w3-article-68058.html"
+ ],
+ [
+  0,
+  "Docentes",
+  "Finanzas para Todos",
+  "Elaboración de un presupuesto",
+  "España",
+  "Español",
+  "Docentes · Inicial",
+  "Según planificación",
+  "Actividad escolar para clasificar gastos.",
+  "Convierte la actividad a un presupuesto ficticio en CLP y discute qué gastos dependen del contexto familiar.",
+  "PDF público para preparar clase. Evita usar datos familiares reales.",
+  "https://www.finanzasparatodos.es/programa-educacion-financiera/actividades/elaboracion_presupuesto.pdf"
+ ]
+]
+
+return {library};})();
+modules["lessons.js"]=(()=>{
+const {money,pct} = modules["ui.js"];
+const {budget,newLife} = modules["finance.js"];
+// Every sample is fictitious. The second case changes both the numbers and the context.
+const lessons=[
+ {ico:'PiggyBank',name:'Un colchón para imprevistos',skill:'Presupuesto',to:'vida',
+ intro:'Recibes $80.000 al mes. Después de transporte y colación te quedan $40.000. ¿Cuánto guardarías cada mes durante un trimestre?',
+ options:['$5.000','$15.000','$30.000'],
+ calc(i){let a=[5,15,30][i]*1000;return ['Fondo a los 3 meses',money(a*3),'Libre cada mes',money(40000-a),a<15000?'Una urgencia de $45.000 agota tu fondo. Te faltan $30.000.':'Puedes pagar una urgencia de $45.000 y quedan '+money(a*3-45000)+' en la reserva.',a/30e3]},
+ more:'Parte del ingreso líquido, lo que recibes después de descuentos. Separa gastos necesarios, compromisos y ahorro. Un fondo disponible permite cubrir urgencias sin vender una inversión en un mal momento.',
+ ask:'Tienes $60.000 guardados, pero te sobran $10.000 al mes. ¿Qué ocurre si agregas un plan de $15.000 mensuales?',
+ choices:['Siempre alcanza porque tienes ahorros','Faltan $5.000 cada mes','Ahorras $5.000 al mes'],ok:1,
+ hints:['El saldo puede cubrir el primer mes. ¿Qué pasa cuando se agota?','','Resta el precio del plan a lo que sobraba. ¿El resultado es positivo?'],
+ why:'En 12 meses gastarías los $60.000 del fondo si nada cambia. Una reserva puede ocultar un déficit recurrente.',
+ practice:'Ajusta el ahorro en Vida y confirma un presupuesto.'},
+ {ico:'Laptop',name:'El precio de las cuotas',skill:'Crédito',to:'vida',
+ intro:'Reparar el notebook cuesta $180.000. Compara cómo queda tu presupuesto desde abril. La cotización a crédito incluye todos los cargos.',
+ options:['Usar reserva','3 × $66.000','6 × $36.000'],
+ calc(i){const b=budget(newLife()),cost=[180000,198000,216000][i],fee=[0,66000,36000][i]
+ return ['Costo total',money(cost),'Libre al mes durante el pago',money(b.free-fee),i?'Conservas '+money(b.reserve)+' en la reserva y pagas '+money(cost-180000)+' extra. '+(i===2?'Esta oferta de seis meses solo existe en el ejercicio.':'Terminas en junio.'):'Te quedan $90.000 de reserva. No comprometes los próximos sueldos.',(b.free-fee)/b.free]},
+ more:'Para este ejemplo, multiplica el número de cuotas por su valor. Suma cualquier pago inicial o cargo separado si lo hubiera. La CAE expresa el costo anual en porcentaje y sirve para comparar ofertas por igual monto, plazo y condiciones. El costo total se expresa en pesos.',
+ ask:'Ahora una bicicleta cuesta $120.000 al contado o 3 cuotas de $45.000 sin otros cargos. ¿Cuánto pagas de más?',
+ choices:['$45.000','$135.000','$15.000'],ok:2,
+ hints:['Esa es una sola cuota. Suma las tres y descuenta el precio al contado.','Ese es el total. Falta restar el precio al contado.',''],
+ why:'3 × $45.000 = $135.000. La diferencia de $15.000 es lo que cuesta conservar tu efectivo hoy.',
+ practice:'Resuelve el imprevisto del primer trimestre en Vida y confirma el cierre.'},
+ {ico:'ShoppingCart',name:'La misma plata, ¿qué alcanza?',skill:'Inflación',to:'vida',
+ intro:'Tu canasta costaba $50.000. Hoy tienes $52.000. Cambia el alza de precios y revisa tu poder de compra.',
+ options:['Sube 2 %','Sube 4 %','Sube 10 %'],
+ calc(i){let c=[51000,52000,55000][i];return ['Nueva canasta',money(c),'Saldo al comprar',money(52000-c),['Aún te queda margen para otra compra.','El ingreso y el gasto subieron un 4 %. Compras lo mismo.','Aunque tienes más pesos, debes ajustar la compra o usar ahorros.'][i],c/55000]},
+ more:'La inflación describe un alza general de precios. Que suba un producto por sí solo no basta. En Chile el IPC sigue una canasta representativa. Tu gasto personal puede variar de otra manera.',
+ ask:'Tu transporte mensual sube de $20.000 a $22.000 y tu presupuesto aumenta 5 %. Si partías justo, ¿cuánto falta?',
+ choices:['$1.000','$2.000','Nada'],ok:0,hints:['','Considera que recibes un 5 % más.','El gasto subió un 10 %. Compara las dos alzas.'],
+ why:'El presupuesto pasa a $21.000. Necesitas $22.000 para los mismos viajes.',practice:'Confirma el presupuesto de julio en Vida tras el alza de alimentos.'},
+ {ico:'CircleDollarSign',name:'Un dólar, dos efectos',skill:'Tipo de cambio',to:'bolsa-0',
+ intro:'Tienes una inversión de US$100 y quieres importar un repuesto de US$50. El dólar partió en $900. Cambia su valor en pesos.',
+ options:['$810 CLP','$900 CLP','$990 CLP'],
+ calc(i){let d=[810,900,990][i];return ['Inversión en CLP',money(100*d),'Repuesto en CLP',money(50*d),['Recibes menos por tu inversión en pesos, pero importar cuesta menos.','Con el dólar estable, nada cambia en este ejemplo.','Tu inversión vale $9.000 más y el repuesto cuesta $4.500 más.'][i],d/990]},
+ more:'Multiplica el precio en dólares por los pesos que cuesta cada dólar. En el ejemplo omitimos comisiones, envío e impuestos. Si también se mueve la acción, ambos cambios se combinan.',
+ ask:'Una acción pasa de US$100 a US$110 y el dólar baja de $900 a $810. ¿Cuál es su valor final en pesos?',
+ choices:['$99.000','$90.000','$89.100'],ok:2,hints:['Usaste el dólar inicial. Usa $810 por cada dólar.','Un alza de 10 % y una baja de 10 % se multiplican.',''],
+ why:'110 × $810 = $89.100. El precio subió en dólares y el valor cayó 1 % en pesos.',practice:'En Bolsa, cierra un mes con exposición en dólares y observa el efecto cambiario.'},
+ {ico:'ChartPie',name:'Tres acciones, un solo riesgo',skill:'Diversificación',to:'bolsa-0',
+ intro:'Inviertes un millón en tres empresas. Las tiendas caen 20 % y los otros sectores se mantienen. Cambia la proporción invertida en tiendas.',
+ options:['100 %','50 %','20 %'],
+ calc(i){let s=[1,.5,.2][i];return ['Patrimonio final',money(1e6-2e5*s),'Pérdida',money(-2e5*s),i?'La misma noticia afecta a una parte menor de tu dinero. Otros sectores también podrían caer.':'Tres tiendas pueden sufrir al mismo tiempo si baja el consumo.',1-.2*s]},
+ more:'Diversificar implica mirar qué mueve cada inversión. Un ETF puede agrupar muchas empresas y aun así concentrarse en una industria. Si necesitas el dinero pronto, piensa cuánto podrías perder.',
+ ask:'Si el 30 % de tu cartera está en tecnología y ese sector cae 10 %, ¿qué pasa con el total si lo demás no cambia?',
+ choices:['Cae 10 %','Cae 3 %','Cae 30 %'],ok:1,hints:['Solo una parte de la cartera cae ese 10 %.','','Esa es la parte expuesta. No se pierde completa.'],
+ why:'De cada $100, hay $30 expuestos. Pierdes $3. El peso de la posición importa tanto como la caída.',practice:'Cierra un mes en Bolsa con al menos una posición para registrar tu exposición.'},
+ {ico:'Search',name:'¿Vender más es ganar más?',skill:'Investigación',to:'laboratorio',
+ intro:'Una tienda ficticia vendía $1.000.000 con costos de $800.000. Ahora vende $1.200.000. Elige los costos nuevos para poner a prueba tu tesis.',
+ options:['$900 mil','$1 millón','$1,1 millones'],
+ calc(i){let gain=300000-i*100000;return ['Ganancia del caso',money(gain),'Margen sobre ventas',pct(gain/12000),['El margen subió de 20 % a 25 %. ¿Se mantendrá?','Ganas lo mismo, pero por cada $100 vendidos queda menos.','Las ventas crecieron y la ganancia se redujo a la mitad.'][i],gain/300000]},
+ more:'Usamos ventas menos todos los costos del ejemplo. Divide la ganancia por las ventas. Los informes reales distinguen margen bruto, operacional y neto. Una buena empresa también puede resultar cara al precio que pagas.',
+ ask:'Una empresa gana $50 por cada $500 vendidos. ¿Qué dato debilita la tesis de que duplicará su margen?',
+ choices:['Gana $60 al vender $1.000','Aumentan las visitas a la web','Gana $200 al vender $1.000'],ok:0,hints:['','Eso no dice cuánto gana por peso vendido.','Ese dato sí respalda la tesis. Busca el que la contradice.'],
+ why:'El margen pasó de 10 % a 6 %. Investigar también consiste en buscar datos que contradigan tu primera idea.',practice:'Guarda una tesis en el Laboratorio con evidencia y una señal para revisarla.'},
+ {ico:'ShieldCheck',name:'Un mensaje con trampa',skill:'Seguridad',to:'hoy',
+ intro:'«Tu beca vence hoy. Verifica tu clave aquí para recibir el pago». Inspecciona las pistas del mensaje ficticio.',
+ options:['Remitente','Urgencia','Solicitud'],
+ calc(i){return ['Pista',['Nombre conocido','Plazo de minutos','Pide tu clave'][i],'Qué hacer',['Verificar el canal','Pausar','No compartir'][i],['Un nombre visible y un logo se pueden imitar.','La presión busca que actúes antes de comprobar.','Cierra el mensaje y contacta a la institución por su canal oficial.'][i],null]},
+ more:'Entra por la aplicación oficial o una dirección que ya conoces. Nunca compartas contraseñas ni códigos de un solo uso. Si entregaste datos, contacta de inmediato a tu institución por una vía independiente.',
+ ask:'Un supuesto asesor te garantiza ganancias por mensaje y te pide un código. ¿Cómo compruebas su identidad?',
+ choices:['Le pido una foto de su credencial','Llamo al número del mensaje','Busco yo el canal oficial'],ok:2,hints:['Una imagen se puede falsificar.','El mismo remitente controla ese número.',''],
+ why:'Verifica por otra vía, sin seguir enlaces del mensaje ni compartir códigos. Una ganancia garantizada merece cautela.',practice:'Resuelve la verificación de fuentes en Mercado hoy. Funciona sin conexión.'}
+]
+
+return {lessons};})();
+modules["episodes.js"]=(()=>{
+// Public release dates and facts are separate from fictional prices and explanations.
+const bank='https://www.bcentral.cl/contenido/-/details/'
+const ine='https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/'
+const editions=[
+ {name:'Partida libre',code:'Libre',span:'6 meses',dates:['Inicio','Mes 2','Mes 3','Mes 4','Mes 5','Mes 6','Cierre'],about:'Prueba seis meses ficticios con ocho empresas reales y un ETF.',fx:[800,810,840,800,790,820,850],prices:[
+ [2500,2700,2600,2400,2550,2800,3000],[1500,1550,1540,1450,1550,1600,1570],[6000,6020,6300,6600,6450,6370,6300],[100,103,102,98,99,107,110],
+ [150,151,144,145,150,156,160],[200,222,180,175,198,215,192],[300,315,295,301,320,328,315],[60,61,62,59,60,62,65],[400,411,380,375,393,420,405]],events:[
+ ['Más compras digitales','Hogares y tiendas aceleran la compra de equipos.','El comercio y los proveedores de tecnología captan el entusiasmo del mercado.'],
+ ['Expectativas demasiado altas','Los pedidos crecen menos de lo que se esperaba.','El mercado penaliza las promesas de crecimiento. Un dólar más caro amortigua la caída en pesos.'],
+ ['Suben los fletes','La energía encarece el transporte.','El mercado teme por los márgenes de las tiendas y favorece al sector de recursos.'],
+ ['Se reactivan los pedidos','Una nueva ola de inversión impulsa centros de datos.','Los fabricantes de chips y las plataformas de nube comparten un impulso.'],
+ ['El crédito se abarata','La oferta de financiamiento se amplía.','Las tiendas y los bancos podrían ganar por volumen, con riesgo de mora.'],
+ ['Nueva competencia en chips','Un proveedor ofrece alternativas de bajo costo.','La tecnología retrocede en dólares. Comprueba cómo el cambio de moneda altera el efecto.']
+ ]},
+ {name:'Liga Cordillera',code:'C21',span:'Oct – dic 2021',dates:['1 oct 2021','1 nov 2021','1 dic 2021','31 dic 2021'],about:'Tres decisiones en Chile. Mismo millón inicial, precios, noticias y comisiones para el curso.',prices:[[2500,2300,2260,2100],[1500,1470,1410,1430],[6000,6100,6330,6200],[100,104,103,105],
+ [150,147,154,150],[200,188,213,191],[300,295,307,290],[60,61,59,60],[400,394,410,398]],fx:[800,820,790,830],
+ events:[
+  ['Sube la tasa de política monetaria','El Banco Central subió la TPM desde 1,50 % hasta 2,75 %.','Financiar compras nuevas podría costar más. Falabella cae más que Cencosud, donde pesan las compras básicas. Al banco le favorece un mayor margen supuesto. Las cuotas ya pactadas a tasa fija se mantienen.','13 oct 2021','Banco Central de Chile','https://www.bcentral.cl/documents/33528/3225953/13octubre2021_Comunicado_RPM.pdf/af6dd5e2-ac96-2143-8ada-399496498a21?t=1691758228363'],
+  ['Aumenta el costo del transporte','El IPC de octubre subió 1,3 % mensual. Transporte aumentó 3,9 %.','Las tiendas absorben parte de los costos de reparto. El dólar retrocede y resta valor en pesos a las posiciones de EE. UU.','8 nov 2021','INE',ine+'2021/11/08/ipc-de-octubre-aument%C3%B3-1-3-respecto-al-mes-anterior'],
+  ['Nueva decisión de tasas','El Banco Central elevó la TPM en 125 puntos base hasta 4,00 %.','El comercio a crédito vuelve a resentirse. Las compras habituales amortiguan el efecto en supermercados. Un dólar más alto protege parte de la cartera exterior.','14 dic 2021','Banco Central de Chile',bank+'monetary-policy-meeting-december-2021']
+ ]},
+ {name:'Liga Pacífico',code:'P23',span:'Jul – sep 2023',dates:['1 jul 2023','1 ago 2023','1 sep 2023','30 sep 2023'],about:'Un segundo trimestre para probar otra estrategia frente a noticias de Chile.',prices:[[2500,2675,2600,2890],[1500,1560,1580,1600],[6000,5970,5800,6020],[100,97,95,98],
+ [150,157,150,155],[200,220,194,226],[300,318,304,323],[60,60,62,61],[400,415,398,426]],fx:[800,770,810,750],
+ events:[
+  ['El Banco Central recorta la tasa','La TPM bajó 100 puntos base y quedó en 10,25 %.','El mercado del juego anticipa una recuperación de las ventas en cuotas y menos margen para la banca. Un dólar más barato reduce las ganancias en pesos.','28 jul 2023','Banco Central de Chile',bank+'monetary-policy-meeting-july-2023'],
+  ['Sube el precio de los alimentos','El IPC de julio varió 0,4 % mensual. Alimentos y bebidas no alcohólicas subieron 1,2 %.','Se reduce el presupuesto para compras postergables. El supermercado logra trasladar costos al precio. La tecnología corrige por expectativas altas.','8 ago 2023','INE',ine+'2023/08/08/ipc-de-julio-present%C3%B3-una-variaci%C3%B3n-mensual-de-0-4'],
+  ['Nuevo recorte de la TPM','La tasa de política monetaria bajó 75 puntos base hasta 9,50 %.','La demanda de crédito podría mejorar. Las tecnológicas suben en dólares, pero la apreciación del peso diluye la subida. Son hipótesis, no reglas.','5 sep 2023','Banco Central de Chile',bank+'comunicado-rpm-septiembre-2023']
+ ]}
+]
+const lessons=[
+ ['¿En qué te estás arriesgando?','Si inviertes $800.000 en una sola empresa y cae 10 %, pierdes $80.000 antes de comisiones. Con $200.000 en esa empresa perderías $20.000.'],
+ ['¿Qué es la TPM?','Es la tasa de política monetaria del Banco Central. Influye en el costo del crédito. Una empresa con deudas que vencen pronto podría sentir más un cambio de tasa. Un punto porcentual equivale a 100 puntos base.'],
+ ['Empresa y precio','Si la utilidad anual por acción es $500, pagar $10.000 equivale a 20 veces esa utilidad. Un precio alto puede reflejar expectativas que luego no se cumplen.'],
+ ['El costo de moverse','Comprar y luego vender $100.000 al mismo precio cuesta $600 entre las dos comisiones. Antes de cambiar, identifica qué dato nuevo afecta tu tesis.'],
+ ['Riesgos compartidos','Aunque tengas tres acciones, dos pueden depender del mismo factor. Un combustible caro afecta a una empresa de transporte y a un supermercado que paga por distribuir.'],
+ ['Plazo y liquidez','El dinero que necesitarás mañana puede perder valor hoy en acciones. Por eso tu reserva familiar queda fuera de esta partida.']
+]
+
+return {editions,lessons};})();
+modules["exchange.js"]=(()=>{
+const {companies} = modules["data.js"];
+const {editions} = modules["episodes.js"];
+const capital=1000000
+function newMarket(mode=0){
+ return {mode,round:0,cash:capital,units:companies.map(()=>0),trades:[],history:[],values:[capital]}
+}
+const done=m=>m.round>=editions[m.mode].events.length
+const fx=(m,r=m.round)=>editions[m.mode].fx[r]
+const localPrice=(m,id,r=m.round)=>editions[m.mode].prices[id][r]
+// Cada unidad de EE. UU. representa 1/10 de acción o cuota. Tipos múltiplos de 10.
+const price=(m,id,r=m.round)=>localPrice(m,id,r)*(companies[id].usd?fx(m,r)/10:1)
+const value=m=>m.cash+m.units.reduce((s,n,i)=>s+n*price(m,i),0)
+const fee=gross=>gross?Math.max(1,Math.round(gross*3/1000)):0
+const maxBuy=(cash,p)=>{
+ if(!Number.isFinite(cash)||cash<0||!Number.isSafeInteger(p)||p<1)return 0
+ let qty=Math.floor(cash/p)
+ while(qty>0&&qty*p+fee(qty*p)>cash)qty--
+ return qty
+}
+function quote(m,id,qty,side){
+ if(done(m)||!Number.isInteger(id)||!companies[id]||!Number.isSafeInteger(qty)||qty<=0||![1,-1].includes(side))return null
+ const p=price(m,id),gross=qty*p
+ if(!Number.isSafeInteger(gross))return null
+ const cost=fee(gross),delta=-gross*side-cost
+ return {price:p,gross,cost,delta,valid:side===1?m.cash+delta>=0:m.units[id]>=qty}
+}
+function trade(m,id,qty,side,thesis){
+ const q=quote(m,id,qty,side)
+ if(!q?.valid||!thesis||!['expect','fact','risk'].every(k=>typeof thesis[k]==='string'&&thesis[k].trim()))return null
+ const units=[...m.units]
+ units[id]+=qty*side
+ const t={id,qty,side,...q,round:m.round,thesis:{...thesis}}
+ return {...m,cash:m.cash+q.delta,units,trades:[...m.trades,t]}
+}
+function advance(m,response=''){
+ if(done(m))return m
+ const n={...m,round:m.round+1}
+ const changes=m.units.map((u,i)=>u*(price(n,i)-price(m,i)))
+ const fees=m.trades.filter(t=>t.round===m.round).reduce((s,t)=>s+t.cost,0)
+ const currency=m.units.reduce((v,u,i)=>v+(companies[i].usd?u*localPrice(n,i)*((fx(n)-fx(m))/10):0),0)
+ const record={currency,cash:m.cash,units:[...m.units],changes,fees,response}
+ return {...n,history:[...m.history,record],values:[...m.values,value(n)]}
+}
+// All investable benchmarks pay the same commission as a player, hold whole game units
+// and keep unused cash. The index alone is a frictionless theoretical series.
+function indexValue(m,r=m.round){
+ return Math.round(capital*companies.reduce((s,c,i)=>s+price(m,i,r)/price(m,i,0),0)/companies.length)
+}
+function reference(m,weights){
+ const units=weights.map((w,i)=>maxBuy(Math.floor(capital*w),price(m,i,0)))
+ const cash=capital-units.reduce((s,n,i)=>{const v=n*price(m,i,0);return s+v+fee(v)},0)
+ return m.values.map((_,r)=>r===0?capital:cash+units.reduce((s,n,i)=>s+n*price(m,i,r),0))
+}
+function drawdown(values){
+ let peak=values[0],worst=0
+ for(const v of values){peak=Math.max(peak,v);worst=Math.max(worst,(peak-v)/peak)}
+ return worst*100
+}
+const balanced=companies.map(()=>1/companies.length)
+const cautious=balanced.map(w=>w*.6)
+function ranking(m){
+ const portfolios=[['Equilibrada',balanced],['Cauta',cautious],['Tecnología',companies.map(c=>c.sector==='Tecnología'?1/3:0)],['Solo SPY',companies.map(c=>+(c.code==='SPY'))],['Todo en efectivo',companies.map(()=>0)]]
+ return [['Tu cartera',m.values],...portfolios.map(([name,w])=>[name,reference(m,w)])]
+  .map(([name,series])=>({name,final:series.at(-1),drawdown:drawdown(series)})).sort((a,b)=>b.final-a.final)
+}
+function attribution(m){
+ const impact=companies.map((_,i)=>m.history.reduce((s,h)=>s+h.changes[i],0))
+ const costs=m.trades.reduce((s,t)=>s+t.cost,0)
+ const avgCash=m.history.length?m.history.reduce((s,h,r)=>s+h.cash/(m.values[r]-h.fees),0)/m.history.length:0
+ // Counterfactual: put the uninvested cash in the same companies each period
+ // in equal parts. This is a one-period attribution, without compounding.
+ const missed=m.history.reduce((sum,h,r)=>sum+h.cash*companies.reduce((s,c,i)=>s+(price(m,i,r+1)/price(m,i,r)-1)/companies.length,0),0)
+ const currency=m.history.reduce((v,h)=>v+h.currency,0)
+ return {impact,currency,costs,avgCash,missed:Math.round(missed)}
+}
+
+// Shocks are independent thought experiments and never mutate positions.
+function stress(m,scenario){
+ const changes=m.units.map((n,i)=>{
+  const c=companies[i]
+  const rate=scenario===0?(c.usd?-.05:0):scenario===1?(c.sector==='Tecnología'?-.12:i===8?-.03:0):c.sector==='Comercio'?-.08:c.sector==='Banca' ? .02 : 0
+  return Math.round(n*price(m,i)*rate)
+ })
+ const delta=changes.reduce((a,b)=>a+b,0)
+ return {delta,changes,after:value(m)+delta}
+}
+
+return {capital,newMarket,done,fx,localPrice,price,value,fee,maxBuy,quote,trade,advance,indexValue,reference,drawdown,balanced,cautious,ranking,attribution,stress};})();
+modules["academy.js"]=(()=>{
+const {icon,button,tag,line,tip,row,money,pct,escapeHtml} = modules["ui.js"];
+const {budget,afterEvent} = modules["finance.js"];
+const {story} = modules["stories.js"];
+const {library} = modules["library.js"];
+const {lessons} = modules["lessons.js"];
+const {price,value} = modules["exchange.js"];
+const {companies} = modules["data.js"];
+const key='capital-0:academy:v1'
+const blank=()=>({wins:{},used:{},reads:{},picks:{}})
+let progress=blank(), demo=blank(), temp=false, filter=0, answer=-1, inspected=false
+try{
+ const p=JSON.parse(localStorage.getItem(key))
+ if(p&&['wins','reads','used','picks'].every(k=>p[k]&&typeof p[k]==='object'))progress=p
+}catch{temp=true}
+function save(){
+ try{localStorage.setItem(key,JSON.stringify(progress))}catch{temp=true}
+}
+function resetEd(){demo=blank();answer=-1}
+function eraseEd(){
+ resetEd();progress=blank();filter=0;inspected=false
+ try{localStorage.removeItem(key)}catch{temp=true}
+}
+function stamp(i,detail){
+ if(!progress.wins[i])return
+ progress.used[i]=detail
+ save()
+}
+function closed(m){
+ const weights=m.units.map((n,i)=>n*price(m,i)/value(m))
+ const max=Math.max(...weights)
+ if(max)stamp(4,'Mes '+m.round+' · Mayor posición al cierre, '+companies[weights.indexOf(max)].code+' ('+pct(max*100)+').')
+ if(m.units.some((u,i)=>u&&companies[i].usd))stamp(3,'Mes '+m.round+' · Efecto del dólar al cierre, '+money(m.history.at(-1).currency)+'.')
+}
+const sections=[['academia','Route','Mi ruta'],['cursos','LibraryBig','Biblioteca'],['pasaporte','BadgeCheck','Pasaporte']]
+const groups=[['Mi bolsillo',0,1],['Mi economía',2,3],['Mis decisiones',4,5,6]]
+const routes={vida:'Vida independiente','bolsa-0':'Partida libre','bolsa-1':'la liga','bolsa-2':'la liga',laboratorio:'Laboratorio',hoy:'Mercado hoy',diario:'Mercado diario',demo:'la demo',cursos:'la Biblioteca',pasaporte:'mi Pasaporte'}
+const route=/^reto-([0-6])(?:-(vida|bolsa-[012]|laboratorio|hoy|diario|demo|cursos|pasaporte))?$/
+const count=()=>lessons.filter((_,i)=>progress.wins[i]).length
+const link=(to,label,cls='btn primary',symbol='ArrowRight')=>`<a href="#${to}" class="${cls}">${label} ${symbol?icon(symbol,18):''}</a>`
+function learn(i,from,label){
+ return `<a class="mentor" href="#reto-${i}-${from}">${icon('GraduationCap',21)}<span><b>Academia</b> · ${label||lessons[i].name}</span>${icon('ChevronRight',17)}</a>`
+}
+function banner(){
+ return `<a href="#academia" class="eduBanner">${icon('GraduationCap',31)}<span><b>Academia Capital 0</b><small>Resuelve siete retos, descubre cursos y arma tu pasaporte financiero.</small></span><strong>${count()} / 7</strong>${icon('ArrowRight')}</a>`
+}
+function train(){
+ const car=i=>`<g transform="translate(${i*58} 0)"><path fill="#14214a" d="M2 4h51v2h2v3h2v16H0V6h2zM8 25h6v3H8zm33 0h6v3h-6zM9 2h33v2H9z"/><path fill="#eaf9ff" d="M2 7h51v3h2v12H2z"/><path fill="#ff5d50" d="M2 6h51v3H2zM2 18h53v4H2z"/><path fill="#24345d" d="M4 10h9v7H4zm11 0h8v7h-8zm10-1h10v13H25zm12 1h7v7h-7zm9 0h9v7h-9z"/><path fill="#83caff" d="M5 11h6v4H5zm11 0h6v4h-6zm10 0h3v6h-3zm5 0h3v6h-3zm7 0h5v4h-5zm9 0h6v4h-6z"/><path fill="#fff693" d="M51 19h4v2h-4z"/></g>`
+ return `<svg aria-hidden="true" viewBox="0 0 182 34" shape-rendering="crispEdges"><path fill="#263461" d="M0 28h182v4H0zm20 4h6v2h-6zm72 0h6v2h-6zm62 0h6v2h-6z"/>${[0,1,2].map(car).join('')}</svg>`
+}
+function map(){
+ const next=lessons.findIndex((_,i)=>!progress.wins[i])
+ return `<section class="edHero"><div class="edScene">${train()}</div><div class="edcopy"><div class="kicker">Academia Capital 0</div>
+ <h1>Tu ruta financiera</h1><p>Prueba una idea, resuelve el reto y llévala al juego.</p>
+ ${next<0?link('pasaporte','Ver mis logros'):link('reto-'+next,(count()?'Continuar':'Empezar')+' · '+lessons[next].skill)}
+ </div></section>
+ <div class="grow edtitle"><h2>Elige una estación</h2><a href="#pasaporte">${count()} de 7 resueltas ${icon('ChevronRight',16)}</a></div>
+ <div class="edgrid">${groups.map(([name,...ids],g)=>`<section class="etrack g${g}"><div class="grow"><h3><b>L${g+1}</b> ${name}</h3><small>${ids.filter(i=>progress.wins[i]).length}/${ids.length}</small></div>
+ ${ids.map(i=>`<a class="station ${progress.wins[i]?'passed':''}" href="#reto-${i}"><span>${icon(progress.wins[i]?'Check':lessons[i].ico,20)}</span><div><b>${lessons[i].name}</b><small>${progress.wins[i]?(progress.used[i]?'Aplicado en el juego':'Reto resuelto'):lessons[i].skill+' · 2 min'}</small></div>${icon('ChevronRight',15)}</a>`).join('')}</section>`).join('')}</div>
+ <div class="actions">${link('cursos','Ver cursos y recursos','btn outline','LibraryBig')}<small>Actividades propias · Valores simulados · Sin orden obligatorio</small></div>`
+}
+const out=(a,label)=>`<a href="${a[11]}" class="textlink" target="_blank" rel="noopener noreferrer">${label} ${icon('ArrowUpRight',16)}</a>`
+function shelf(){
+ const ids=[8,7,9,10,0,1,2,3,4,5,6,11,12].filter(i=>[true,library[i][5]==='Español',library[i][1]==='Curso',library[i][1]==='Docentes',!!progress.reads[i]][filter])
+ return `<div class="kicker">Academia Capital 0</div><h1>Biblioteca</h1><p>Explora una fuente y vuelve para poner a prueba una idea en Chile. Cada institución administra su acceso. Los enlaces requieren internet.</p>
+ <div class="edfilters">${['Todo','En español','Cursos','Docentes','Mis lecturas'].map((s,i)=>`<button data-do="eduFilter:${i}" aria-pressed="${i===filter}">${s}</button>`).join('')}</div>
+ <div class="duo">${ids.map(i=>{
+ const a=library[i], [lesson,type,org,name,country,lang,who,time,desc,task,access]=a
+ return `<article class="panel edsource"><div class="grow">${tag(type==='Curso'?'GraduationCap':type==='Docentes'?'Users':'BookOpen',type)}<small>${country} · ${lang}</small></div><h2>${name}</h2><b>${org}</b><p>${desc}</p><small>${who} · ${time}</small>
+ <details><summary>Acceso y actividad en Chile</summary><p>${access} ${['Curso','Convocatoria'].includes(type)?'':'Consulta gratuita de la página. Sin acreditación ofrecida aquí.'}</p>${tip(task)}
+ <button class="textlink" data-do="eduRead:${i}" aria-pressed="${!!progress.reads[i]}">${progress.reads[i]?'Quitar de mis lecturas':'Ya lo consulté · Registrar lectura'}</button></details>
+ <div class="grow">${out(a,type==='Convocatoria'?'Consultar fechas':'Sitio oficial')}${link('reto-'+lesson+'-cursos','Reto de '+lessons[lesson].skill.toLowerCase(),'textlink')}</div></article>`
+ }).join('')||'<p>En cada ficha puedes registrar una lectura desde «Acceso y actividad en Chile».</p>'}</div>
+ <p>Selección editorial de Capital 0 · 17 dic 2026. Dificultad orientativa. Los autores conservan sus derechos. No hay convenios ni certificación conjunta. Consulta las condiciones de edad antes de crear cuentas externas.</p>`
+}
+function passport(){
+ const n=count(),a=lessons.filter((_,i)=>progress.used[i]).length,reads=library.filter((_,i)=>progress.reads[i])
+ return `<div class="kicker">Academia Capital 0</div><h1>Pasaporte financiero</h1>
+ <p>Tu recorrido en este navegador. Los sellos registran retos resueltos y acciones posteriores. La calidad de tu argumento se conversa en clase.</p>
+ <div class="edstats">${[[n,'Retos resueltos'],[a,'Aplicados al juego'],[reads.length,'Lecturas declaradas']].map(([v,k])=>`<div><b>${v}</b> ${k}</div>`).join('')}</div>
+ <div class="panel">${lessons.map((s,i)=>`<div class="edstamp"><span class="${progress.wins[i]?'achieved':''}">${icon(progress.wins[i]?'BadgeCheck':s.ico,23)}</span><div><b>${s.skill} · ${progress.wins[i]?progress.used[i]?'Aplicado':'Resuelto':'Pendiente'}</b><small>${progress.used[i]?escapeHtml(progress.used[i]):progress.wins[i]?s.practice:s.name}</small></div>${link('reto-'+i+'-pasaporte',progress.wins[i]?'Revisar':'Probar','textlink')}</div>`).join('')}</div>
+ ${reads.length?'<h2>Lecturas que registraste</h2><p>'+reads.map(a=>a[3]).join(' · ')+'</p>':''}
+ <p>Reconocimiento interno de práctica. Las lecturas son autorreportes. Capital 0 no comprueba la finalización de cursos externos ni emite certificados. Al repetir un desafío se conserva el logro y la última aplicación.</p>
+ <div class="actions">${button('Imprimir pasaporte','print','outline','Printer')}${link('academia','Volver a la ruta')}</div>`
+}
+const notice=()=>temp?tip('Almacenamiento bloqueado. El avance de Academia es temporal.',true):''
+function academyView(page,l,markets){
+ const match=route.exec(page)
+ const path=sections.find(s=>s[0]===page)
+ if(!match&&!path)return ''
+ return `<div class="work ed"><div class="wrap">${notice()}${match?lessonPage(+match[1],match[2],l,markets):`<div class="edtabs">${sections.map(([to,svg,t])=>`<a href="#${to}" ${page===to?'aria-current="page"':''}>${icon(svg,18)}${t}</a>`).join('')}</div>${page==='academia'?map():page==='cursos'?shelf():passport()}`}</div></div>`
+}
+function sample(s,pick){
+ const [a,v,b,w,msg,width]=s.calc(pick)
+ return `<div class="edresult" aria-live="polite"><small>${a}</small><b>${v}</b>${width==null?'':`<div class="edbar"><i style="width:${width*100}%"></i></div>`}${row(b,w)}<p>${msg}</p></div>`
+}
+// A contextual exercise is a read-only projection of the student's saved game.
+function contextual(i,from,l,markets){
+ const base=lessons[i]
+ if(from==='vida'&&i===1&&l.stage==='event'&&l.q===0){
+  const event=story(l),b=budget(l),bike=l.edition%2===1
+  return {...base,intro:'Tu partida · '+event.title+'. Prueba cada alternativa con tu saldo real del juego. Mantenemos tus gastos y ahorro de marzo para estimar abril.',
+   options:['Reserva','3 cuotas',bike?'Bici y Metro':'Préstamo'],
+   calc(j){
+    const r=afterEvent(l,j+1),c=event.choices[j+1]
+    if(!r)return ['Faltan en tu reserva',money(c.reserve-b.reserve),'Fondo disponible',money(b.reserve),'Esta alternativa está bloqueada. Prueba otra forma de resolverlo.',b.reserve/c.reserve]
+    const free=b.free-r.debt/3
+    return ['Costo total',money(r.debt+(c.reserve||0)),'Libre al mes en abril',money(free),j===2?c.info:'Conservas '+money(r.reserve)+' en la reserva. '+(free<0?'Para pagar la cuota debes ajustar tus gastos.':j?'El interés suma '+money(c.interest)+'.':'Evitas pagar intereses.'),null]
+   }}
+ }
+ if(i===4&&from?.startsWith('bolsa-')){
+  const m=markets[Number(from.at(-1))],v=value(m)
+  const parts=m.units.map((n,k)=>n*price(m,k)),max=Math.max(...parts)
+  if(max>0){
+   const label=companies[parts.indexOf(max)].code
+   return {...base,name:'Si cae tu mayor posición',intro:'Tu partida · '+label+' representa '+pct(100*max/v)+' de tu patrimonio. Prueba una caída aislada de 20 % con distintas asignaciones. El resto se mantiene. Sin comisiones.',
+   options:['Mi cartera','50 %','20 %'],calc(j){
+    const risk=[max,v*.5,v*.2][j],loss=Math.round(risk*.2)
+    return ['Patrimonio final',money(v-loss),'Pérdida',money(-loss),'Si asignas '+money(Math.round(risk))+' a '+label+', esta caída reduce el total en '+pct(loss*100/v)+'. Es una prueba hipotética. Tu cartera sigue intacta.',1-loss/v]
+   }}
+  }
+ }
+ return base
+}
+function lessonPage(i,from,l,markets){
+ const s=contextual(i,from,l,markets),trial=from==='demo',p=trial?demo:progress,choice=[0,1,2].includes(p.picks[i])?p.picks[i]:0,won=p.wins[i],back=from||'academia'
+ const study=library.find(a=>a[0]===i&&a[1]==='Curso')
+ const enter=from&&from!=='cursos'&&from!=='pasaporte'?from:s.to
+ const label=trial?'Volver al notebook':(from===enter?'Volver a ':'Ir a ')+routes[enter]
+ return `<div class="crumb"><a href="#${back}">${icon('ArrowLeft',16)} ${routes[back]||'Mi ruta'}</a>${tag(s.ico,trial?'Demo · Sin guardar':s.skill+' · 2 min')}</div>
+ <div class="kicker">Academia Capital 0 · Reto 0${i+1}</div><h1>${s.name}</h1>
+ <div class="duo edlesson"><section class="panel"><h2>Prueba un cambio</h2><p>${s.intro}</p>
+ <div class="edfilters">${s.options.map((v,j)=>`<button data-do="eduPick:${j}" aria-pressed="${j===choice}">${v}</button>`).join('')}</div>
+ ${sample(s,choice)}${line('Entender el concepto',s.more)}${out(library[i],'Fuente · '+library[i][2])}${!trial&&study?`<details><summary>Profundiza con ${study[2]}</summary><p>${study[3]} · ${study[5]}. ${study[10]}</p>${tip(study[9])}${out(study,'Abrir curso externo')}</details>`:''}</section>
+ <section class="panel"><h2>Otro caso, tu turno</h2><p>${s.ask}</p>
+ <div class="edanswers">${s.choices.map((t,j)=>`<button class="choice" data-do="eduAnswer:${j}" aria-pressed="${answer===j}"><b>${String.fromCharCode(65+j)}</b>${t}</button>`).join('')}</div>
+ <div id="edfeedback" role="status" tabindex="-1">${answer<0?'':answer===s.ok?tip('<b>¡Exacto!</b> '+s.why):tip(s.hints[answer]+' Inténtalo otra vez.',true)}</div>
+ ${won&&answer<0?tip('Reto resuelto. Repite el caso cuando quieras.') :''}
+ ${won||from?`<div class="actions">${link(enter,label,won?'btn primary':'btn outline')}${won&&!trial?link('pasaporte','Pasaporte','textlink','BadgeCheck'):''}</div>`:''}
+ ${won&&!trial?'<small>'+s.practice+'</small>':''}</section></div>
+ <p>Actividad original de Capital 0 · Ejemplo ficticio en CLP. El enlace externo es opcional.</p>`
+}
+function safeSource(){
+ return progress.wins[6]?`<div class="panel edcheck"><b>Verifica la fuente</b> · Un mensaje privado ofrece «activar» este gráfico si compartes un código. ¿Qué harías?
+ ${inspected?tip('Bien. Ningún gráfico de Capital 0 requiere tus claves. Usa el sitio oficial por separado. '+link('pasaporte','Ver pasaporte','textlink')):`<div class="actions">${button('Enviar el código','eduSafe:0','outline','')}${button('Cerrar y verificar por mi cuenta','eduSafe:1','navy','ShieldCheck')}</div>`}</div>`:learn(6,'hoy','Antes de confiar en un mensaje')
+}
+function newScreen(){answer=-1}
+function eduAction(action,i,page,render,notify){
+ if(action==='eduSafe'){
+  if(!i)return notify('El mensaje podría ser falso. No compartas códigos. Prueba otra vía.')
+  inspected=true;stamp(6,'Mercado hoy · Verificaste el canal sin entregar un código.')
+ }else if(action==='eduFilter')filter=i
+ else if(action==='eduRead'){
+  progress.reads[i]=!progress.reads[i];save()
+  notify(progress.reads[i]?'Lectura registrada por ti.':'Lectura retirada.')
+ }else{
+  const m=route.exec(page)
+  if(!m||![0,1,2].includes(i))return
+  const k=+m[1],p=m[2]==='demo'?demo:progress
+  if(action==='eduPick')p.picks[k]=i
+  if(action==='eduAnswer'){
+   answer=i
+   if(i===lessons[k].ok)p.wins[k]=true
+  }
+  if(p===progress)save()
+ }
+ render(false)
+ const target=document.querySelector('[data-do="'+action+':'+i+'"]')
+ if(action==='eduPick')document.querySelector('.edresult')?.scrollIntoView({block:'nearest'})
+ if(action==='eduRead'&&target)target.closest('details').open=true
+ const el=action==='eduAnswer'?document.getElementById('edfeedback'):target
+ el?.focus({preventScroll:true})
+ if(action==='eduAnswer'){const target=el?.nextElementSibling||el;target?.scrollIntoView({block:'nearest'})}
+}
+
+
+
+return {resetEd,eraseEd,stamp,closed,learn,banner,academyView,safeSource,newScreen,eduAction};})();
+modules["daily-engine.js"]=(()=>{
+// Mercado diario. Sin dependencia de los precios por ronda de los otros juegos.
+const universe=[
+ ['SQM','SQM','Materiales','NYSE · Chile · ADS','La empresa chilena vende litio, yodo y nutrientes. Aquí operas el título estadounidense en USD.','¿Qué pasaría con el margen si cayera el precio del litio?','https://ir.sqm.com/'],
+ ['NVDA','NVIDIA','Tecnología','Nasdaq','Diseña chips y plataformas de cómputo. Los pedidos de centros de datos importan tanto como el precio pagado.','¿Los pedidos crecen al ritmo que espera el mercado?','https://investor.nvidia.com/'],
+ ['AAPL','Apple','Tecnología','Nasdaq','Combina ventas de equipos con servicios digitales.','¿Los servicios compensarían menos ventas de teléfonos?','https://investor.apple.com/'],
+ ['MSFT','Microsoft','Tecnología','Nasdaq','Cobra por software, suscripciones y servicios de nube.','¿Cuánto cuesta ampliar la capacidad de la nube?','https://www.microsoft.com/en-us/Investor/'],
+ ['AMZN','Amazon','Comercio','Nasdaq','Combina comercio, logística, publicidad y servicios de nube.','¿Qué negocio aporta más utilidad operativa?','https://ir.aboutamazon.com/'],
+ ['KO','Coca-Cola','Consumo','NYSE','Vende bebidas y concentrados junto con una red de embotelladores.','Si suben los precios, ¿se mantienen los volúmenes?','https://investors.coca-colacompany.com/'],
+ ['JPM','JPMorgan Chase','Banca','NYSE','Recibe depósitos, presta y ofrece servicios financieros.','¿Podrían los atrasos neutralizar el ingreso por intereses?','https://www.jpmorganchase.com/ir'],
+ ['SPY','S&P 500','ETF','NYSE Arca','Cesta de grandes empresas estadounidenses. Busca seguir el S&P 500.','¿Qué firmas de tu cartera aparecen también en el fondo?','https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy'],
+ ['QQQ','Nasdaq-100','ETF','EE. UU.','Sigue el Nasdaq-100. Muchas posiciones pueden compartir el mismo riesgo tecnológico.','¿Qué empresas dominan la cartera del fondo?','https://www.invesco.com/qqq-etf/en/home.html'],
+ ['DIA','Dow Jones','ETF','NYSE Arca','Busca seguir el Dow Jones Industrial Average, ponderado por precio.','¿Cómo cambia la exposición si se pondera por precio?','https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-dow-jones-industrial-average-etf-trust-dia']
+]
+const codes=universe.map(x=>x[0])
+const startCash=1000000
+function ny(now){
+ const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hourCycle:'h23',minute:'2-digit'}).formatToParts(now)
+ const t=Object.fromEntries(parts.map(p=>[p.type,p.value]))
+ return {date:t.year+'-'+t.month+'-'+t.day,hour:Number(t.hour),time:t.hour+':'+t.minute}
+}
+const plusDays=(date,n)=>new Date(Date.parse(date+'T00:00Z')+n*86400000).toISOString().slice(0,10)
+const closed='2026-01-01 2026-01-19 2026-02-16 2026-04-03 2026-05-25 2026-06-19 2026-07-03 2026-09-07 2026-11-26 2026-12-25 2027-01-01 2027-01-18 2027-02-15 2027-03-26 2027-05-31 2027-06-18 2027-07-05 2027-09-06 2027-11-25 2027-12-24 2028-01-17 2028-02-21 2028-04-14 2028-05-29 2028-06-19 2028-07-04 2028-09-04 2028-11-23 2028-12-25'.split(' ')
+const session=d=>![0,6].includes(new Date(d+'T00:00Z').getUTCDay())&&!closed.includes(d)
+function eligible(now,last){
+ const t=ny(now)
+ let d=t.hour<12?t.date:plusDays(t.date,1)
+ if(d<=last)d=plusDays(last,1)
+ while(!session(d))d=plusDays(d,1)
+ return d
+}
+const stale=(d,now)=>d<plusDays(ny(now).date,-5)||ny(now).date>'2028-12-31'
+const clp=(bar,k)=>bar.p[k]*bar.fx
+const valid=v=>Number.isFinite(v)&&v>0&&v<1000000
+const same=(a,b)=>a.date===b.date&&a.fx===b.fx&&codes.every(k=>a.p[k]===b.p[k]&&(a.s[k]||1)===(b.s[k]||1))
+function validateFeed(data,now=Date.now()){
+ const today=ny(now).date
+ if(typeof data?.asOf!=='string'||data?.schema!==1||data.source!=='Alpha Vantage'||!Array.isArray(data.bars)||!data.bars.length||data.bars.length>2000||!/^\d{4}-\d\d-\d\dT/.test(data.asOf)||!(Date.parse(data.asOf)<=now+300000))throw Error('Formato, fuente o fecha de actualización inválida.')
+ const bars=[]
+ for(const b of data.bars){
+  const prev=bars.at(-1)
+  if(!/^202[678]-\d\d-\d\d$/.test(b.date)||plusDays(b.date,0)!==b.date||b.date>=today||b.date>=ny(Date.parse(data.asOf)).date||!session(b.date)||!valid(b.fx)||!b.p||!b.s||!Object.keys(b.s).every(k=>codes.includes(k)&&valid(b.s[k]))||!codes.every(k=>valid(b.p[k])))throw Error('Falta un cierre válido, una fecha o el dólar.')
+  if(prev){
+   if(b.date<=prev.date)throw Error('Fechas repetidas o invertidas.')
+   for(let d=plusDays(prev.date,1);d<b.date;d=plusDays(d,1))if(session(d))throw Error('Faltan jornadas. Se conserva la cartera anterior.')
+   if(Math.abs(b.fx/prev.fx-1)>.25||codes.some(k=>Math.abs(b.p[k]*(b.s[k]||1)/prev.p[k]-1)>.45))throw Error('Variación excepcional. Revisa los ajustes antes de continuar.')
+  }
+  bars.push({date:b.date,fx:b.fx,p:Object.fromEntries(codes.map(k=>[k,b.p[k]])),s:{...b.s}})
+ }
+ return {schema:1,source:data.source,asOf:new Date(data.asOf).toISOString(),bars}
+}
+function mergeFeed(old,fresh){
+ if(!old)return fresh
+ const last=old.bars.at(-1).date
+ if(fresh.bars.at(-1).date<last)throw Error('Ese archivo es anterior al cierre guardado.')
+ const prev=new Map(old.bars.map(b=>[b.date,b]))
+ if(!fresh.bars.some(b=>b.date===last)||fresh.bars.some(b=>prev.has(b.date)&&!same(prev.get(b.date),b)))throw Error('Hay una discontinuidad o corrección. Conservamos el historial local.')
+ return {...fresh,bars:old.bars.concat(fresh.bars.filter(b=>b.date>last))}
+}
+function createAccount(bar){
+ return {cash:startCash,units:{},pending:[],log:[],curve:[{date:bar.date,total:startCash,fx:0,price:0,fee:0,refs:{SPY:startCash,QQQ:startCash,DIA:startCash}}],bench:{},visit:null,ref:'SPY'}
+}
+const total=(a,b)=>a.cash+codes.reduce((sum,k)=>sum+Math.round((a.units[k]||0)*clp(b,k)),0)
+const available=a=>a.cash-a.pending.reduce((v,o)=>v+(o.side==='buy'?o.amount:0),0)
+const charge=n=>Math.round(n*.003)
+function queue(a,bar,now,{code,side,amount,thesis}){
+ const target=eligible(now,bar.date)
+ if(stale(bar.date,now)||target>'2028-12-31'||a.curve.at(-1).date!==bar.date||!codes.includes(code)||!['buy','sell'].includes(side)||!Number.isSafeInteger(amount)||!thesis?.trim()||thesis.length>230||a.pending.some(o=>o.code===code))throw Error('Revisa la fecha, la tesis y las órdenes pendientes del activo.')
+ if(side==='buy'?(amount<1000||available(a)<amount):(!(a.units[code]>0)||amount<=0||amount>100||Math.round(a.units[code]*clp(bar,code)*amount/100)<1))throw Error('Monto fuera del saldo disponible o de la posición.')
+ const order={code,side,amount,thesis:thesis.trim(),placed:new Date(now).toISOString(),target}
+ return {...a,pending:[...a.pending,order]}
+}
+function cancel(a,k,now){
+ const order=a.pending.find(o=>o.code===k)
+ const t=ny(now)
+ if(!order||t.date>order.target||t.date===order.target&&t.hour>=12)throw Error('El plazo para anular ya venció. Espera el cierre.')
+ return {...a,pending:a.pending.filter(o=>o!==order),log:[...a.log,{...order,date:t.date,cancelled:true}]}
+}
+function settleDaily(account,bars){
+ const a=JSON.parse(JSON.stringify(account))
+ const first=bars.findIndex(b=>b.date===a.curve.at(-1).date)
+ if(first<0)throw Error('Falta la última fecha guardada.')
+ for(let i=first+1;i<bars.length;i++){
+  const b=bars[i],prev=bars[i-1],old=a.curve.at(-1).total
+  let fee=0,fx=0
+  for(const k of codes){
+   const ratio=b.s[k]||1
+   if(a.units[k]){
+    a.units[k]*=ratio
+    fx+=a.units[k]*b.p[k]*(b.fx-prev.fx)
+    if(ratio!==1)a.log.push({code:k,ratio,date:b.date})
+   }
+  }
+  for(const o of a.pending.filter(o=>o.target<=b.date)){
+   const k=o.code,p=clp(b,k),buy=o.side==='buy'
+   const amount=buy?o.amount:Math.round(a.units[k]*o.amount/100*p)
+   if(amount<1){a.log.push({...o,date:b.date,cancelled:true});continue}
+   const cost=charge(amount),qty=buy?(amount-cost)/p:a.units[k]*o.amount/100
+   a.units[k]=buy?(a.units[k]||0)+qty:o.amount===100?0:a.units[k]-qty
+   a.cash+=buy?-amount:amount-cost
+   fee+=cost
+   a.log.push({...o,date:b.date,qty,usd:b.p[k],fx:b.fx,fee:cost,net:buy?-amount:amount-cost})
+  }
+  a.pending=a.pending.filter(o=>o.target>b.date)
+  const refs={}
+  for(const k of ['SPY','QQQ','DIA']){
+   if(!a.bench[k])a.bench[k]=(startCash-charge(startCash))/clp(b,k)
+   else a.bench[k]*=b.s[k]||1
+   refs[k]=Math.round(a.bench[k]*clp(b,k))
+  }
+  const v=total(a,b)
+  if(a.cash<0||!Number.isSafeInteger(v)||codes.some(k=>a.units[k]<0))throw Error('Saldo inconsistente. Se conserva el estado anterior.')
+  a.curve.push({date:b.date,total:v,refs,fee,fx:Math.round(fx),price:v-old+fee-Math.round(fx)})
+ }
+ return a
+}
+function returns(a,days){
+ const end=a.curve.at(-1),start=days===1?a.curve.at(-2):days?a.curve.filter(p=>p.date<=plusDays(end.date,-days)).at(-1):a.curve[0]
+ return start?100*(end.total/start.total-1):null
+}
+// Exclusivo del ejemplo guiado. Jamás se usa para rellenar datos del proveedor.
+function sample(){
+ let date='2026-08-03',bars=[]
+ const base=[52,130,190,380,180,65,200,530,440,395]
+ while(bars.length<33){
+  if(session(date)){
+   const i=bars.length
+   const p=Object.fromEntries(codes.map((k,j)=>[k,Math.round(base[j]*(1+.002*i+.04*Math.sin(i*.43+j)+.012*Math.cos(i+j*.6))*100)/100]))
+   bars.push({date,fx:Math.round(875+18*Math.cos(i*.3)),p,s:{}})
+  }
+  date=plusDays(date,1)
+ }
+ let a=createAccount(bars[0])
+ for(const [code,amount,thesis] of [['SQM',220000,'Revisaré la demanda de litio.'],['MSFT',250000,'Vigilaré cuánto cuesta ampliar la nube.'],['SPY',200000,'Quiero repartir el riesgo entre sectores.']])a=queue(a,bars[0],Date.parse('2026-08-03T17:00Z'),{code,amount,side:'buy',thesis})
+ a=settleDaily(a,bars.slice(0,27))
+ a.visit=a.curve.at(-4).date
+ return {bars,a}
+}
+
+return {universe,codes,startCash,ny,plusDays,session,eligible,stale,clp,validateFeed,mergeFeed,createAccount,total,available,charge,queue,cancel,settleDaily,returns,sample};})();
 modules["daily.js"]=(()=>{
 const {universe,codes,ny,eligible,stale,clp,validateFeed,mergeFeed,createAccount,total,available,charge,queue,cancel,settleDaily,returns,sample} = modules["daily-engine.js"];
 const {button,icon,tag,money,pct,tip,row,line,shell,tabs,escapeHtml,pixel} = modules["ui.js"];
@@ -3297,177 +4149,8 @@ function dailyChange(t,render){
 
 
 return {clearDaily,leaveDaily,refreshDaily,dailyEnter,dailyView,dayAction,dailyChange};})();
-modules["data.js"]=(()=>{
-// Sueldos, precios de juego y retornos hipotéticos en CLP.
-const profiles=[
- {name:'Vida independiente',grade:'3.º y 4.º medio',job:'Diseño digital',gross:1250000,goal:1800000,target:'Estudios técnicos',base:[415000,185000,55000,80000,90000],min:[330000,145000,35000,0,0],text:'Compartes un departamento y quieres financiar tus próximos estudios.'},
- {name:'Fundamentos',grade:'1.º y 2.º medio',job:'Asistente de tienda',gross:730000,goal:750000,target:'Tu primer computador',base:[210000,120000,40000,45000,60000],min:[180000,90000,25000,0,0],text:'Vives con tu familia, aportas a la casa y ahorras para estudiar.'}
-]
-const categories=[['House','Vivienda y cuentas'],['Utensils','Alimentación'],['Bus','Transporte'],['Gamepad2','Tiempo libre'],['PiggyBank','Fondo de emergencia']]
-const periods=['Enero – marzo','Abril – junio','Julio – septiembre','Octubre – diciembre']
-const instruments=[
- {name:'Mantener el saldo',text:'Dinero disponible para tu meta. No genera intereses y puede perder poder de compra.',rates:[0,0,0,0]},
- {name:'Depósito a plazo',text:'Retiro al cierre del trimestre. Paga 1 % en este ejercicio.',rates:[1,1,1,1]},
- {name:'Fondo de acciones',text:'Cesta ficticia independiente de Bolsa. Su precio cambia y puedes perder parte del aporte.',rates:[-7,5,-4,9]}]
-const reasons=['Necesito dinero disponible','Quiero un resultado previsible','Puedo asumir pérdidas']
-const quiz=[
- ['¿Qué monto puedes distribuir después de los descuentos obligatorios?',['El sueldo bruto','El sueldo líquido','Solo la cotización de salud'],1,'Tu sueldo líquido es lo que efectivamente recibes.'],
- ['Un arreglo cuesta $120.000 o tres cuotas de $45.000. ¿Cuánto más pagas en cuotas?',['$15.000','$45.000','$135.000'],0,'Las cuotas suman $135.000. Restar el precio al contado da $15.000 de interés.'],
- ['Si mantienes tu sueldo y suben los precios, ¿qué pasa con tu poder de compra?',['Aumenta','Se mantiene','Disminuye'],2,'Con la misma cantidad de pesos puedes comprar menos.']
-]
-
-// Archivo común a ambos episodios. Las preguntas y señales son hipótesis.
-const reports=[
- "https://investors.grupofalabella.com/app/uploads/2020/12/Falabella-Memoria-Anual-2020.pdf",
- "https://www.cencosud.com/cencosud/site/docs/20220112/20220112173800/memoria_cencosud_2020.pdf",
- "https://www.empresascopec.cl/wp-content/uploads/2021/04/Memoria-Empresas-Copec-2020.pdf",
- "https://www.sec.gov/Archives/edgar/data/1161125/000121390021023927/f20f2020_bancodechile.htm",
- "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
- "https://www.sec.gov/Archives/edgar/data/1045810/000104581020000010/nvda-2020x10k.htm",
- "https://www.sec.gov/Archives/edgar/data/789019/000156459020034944/msft-10k_20200630.htm",
- "https://www.sec.gov/Archives/edgar/data/21344/000002134421000008/ko-20201231.htm",
- "https://www.sec.gov/Archives/edgar/data/884394/000119312521009991/d33381d497.htm"
-]
-const catalog=[
- ['Falabella','FALABELLA','Comercio','ShoppingBag','#138260','Tiendas, mejoramiento del hogar y servicios financieros. Cobra por productos y por financiar compras.','En 2020 combinaba comercio y banca. Sus ingresos consolidados alcanzaron $9.468.800 millones CLP.','La venta a crédito podría impulsar compras grandes.','El crédito caro podría enfriar las ventas y aumentar atrasos.','¿Cuánto depende del pago en cuotas frente a Cencosud?','Aumenta la mora','Crece la venta al contado'],
- ['Cencosud','CENCOSUD','Comercio','ShoppingCart','#235ace','Opera supermercados, tiendas y centros comerciales en varios países. Gana margen al revender productos.','Brasil aportó 12,9 % de los ingresos consolidados en 2020. La operación en varios países expone a la firma a distintas monedas.','La compra frecuente de alimentos puede sostener el volumen.','Costos de distribución y monedas regionales pueden reducir el margen.','¿Qué parte del negocio resistiría una baja del consumo discrecional?','Suben los fletes','Aumenta el margen de supermercados'],
- ['Empresas Copec','COPEC','Recursos','TreePine','#00787a','Grupo con negocios forestales y de distribución de combustibles. Importan tanto los volúmenes como los costos.','Su memoria 2020 distingue los negocios forestales de Arauco y de combustibles de Copec.','Una mejor demanda externa de celulosa podría favorecer al grupo.','Una desaceleración mundial puede golpear a varios negocios a la vez.','Compara el riesgo de exportar con el de vender en el mercado local.','Cae el precio de la celulosa','Sube el volumen distribuido'],
- ['Banco de Chile','CHILE','Banca','Landmark','#293776','Recibe depósitos y presta a hogares y empresas. Obtiene intereses y comisiones.','Su informe de 2020 registra 334 sucursales de banca minorista al cierre del año.','Si el rendimiento de los créditos sube antes que el costo de los depósitos, mejora el margen.','Los atrasos pueden consumir esa mejora.','¿Cómo distinguirías alzas de margen y deterioro de cartera?','Sube la morosidad','Baja el costo de los depósitos'],
- ['Apple','AAPL','Tecnología','Smartphone','#7050d7','Vende dispositivos, accesorios y servicios digitales. Importan el ciclo de renovación y la fidelidad.','Ventas netas del ejercicio fiscal 2020 de US$274.515 millones, frente a US$260.174 millones en 2019.','Los servicios podrían suavizar los ciclos del hardware.','Un consumidor con menos presupuesto puede postergar el recambio.','¿Qué mirarías en servicios además de las ventas de equipos?','Caen las ventas de teléfonos','Aumentan los ingresos por servicios'],
- ['NVIDIA','NVDA','Tecnología','Monitor','#548221','Diseña procesadores gráficos y plataformas de cómputo para juegos y centros de datos.','Ingresos de US$10.918 millones en su ejercicio fiscal cerrado el 26 de enero de 2020.','Más cómputo podría aumentar los pedidos de chips.','Pagar por mucho crecimiento deja poco margen para decepciones.','¿Qué crecimiento ya estará reflejado en el precio?','Se aplazan compras de servidores','Aumentan los pedidos de chips'],
- ['Microsoft','MSFT','Tecnología','LayoutGrid','#0079a7','Vende licencias, suscripciones y servicios de nube para empresas y hogares.','Ingresos de US$143.015 millones en el año fiscal a junio de 2020, frente a US$125.843 millones en 2019.','Renovar suscripciones puede hacer más predecibles los ingresos.','Los centros de datos exigen inversión aun si la demanda se frena.','¿Qué costo de crecer buscarías en el informe anual?','Bajan las renovaciones','Mejora el margen de la nube'],
- ['Coca-Cola','KO','Bebidas','Package','#bf414c','Vende concentrados y bebidas. Trabaja con una red de embotelladores y distribuidores.','Ingresos operativos netos 2020 de US$33.014 millones, frente a US$37.266 millones en 2019.','Una marca conocida podría conservar clientes pese a un cambio de precio.','Envases e insumos más caros pueden reducir el margen.','¿Qué pasa con el volumen si sube el precio por botella?','Caen los volúmenes','Se abaratan los insumos'],
- ['SPDR S&P 500','SPY','ETF','ChartPie','#c2760e','Una cuota da exposición a una cesta de acciones grandes de EE. UU. Busca seguir al S&P 500.','El prospecto de enero de 2021 describe la réplica del índice antes de gastos. No garantiza el mismo retorno.','Repartir entre emisores reduce la dependencia de una firma.','La cesta también puede caer y comparte empresas con tu cartera.','¿Si ya tienes Apple, cuánta tecnología podrías estar repitiendo?','Aumenta la concentración del índice','Cambia mi necesidad de pesos']
-]
-const companies=catalog.map(([name,code,sector,icon,color,model,fact,strength,risk,question,...signals],i)=>({
- name,code,sector,icon,color,model,fact,strength,risk,question,signals,report:reports[i],
- venue:i<4?'Bolsa de Santiago':i<7?'Nasdaq':i===7?'NYSE':'NYSE Arca',
- kind:i===8?'Cuota de ETF':'Acción ordinaria',country:i<4?'Chile':'EE. UU.',usd:i>=4,
- tv:(i<4?'BCS':i<7?'NASDAQ':i===7?'NYSE':'AMEX')+':'+code
-}))
-
-return {profiles,categories,periods,instruments,reasons,quiz,companies};})();
-modules["stories.js"]=(()=>{
-// Stories depend on the saved edition and previous choices. Rendering never rolls dice.
-const storyNames=['Turnos y entregas','Santiago en bici','Trabajo desde casa','Cambio de recorrido']
-function story(l){
- const bike=l.edition%2===1, winter=l.edition>=2
- const first=l.log[0],second=l.log[1],third=l.log[2]
- const delay=first?.flag==='delay'
- const cert=second?.flag==='cert',contact=second?.flag==='contact'
- const free=third?.flag!=='busy'
- if(l.q===0){
-  const action=bike?'Pagar el pase':'Reparar hoy'
-  return {
-    icon:bike?'Bike':'Laptop',
-    title:bike?'El último bus sale antes':'Pantalla en negro',
-    intro:bike?'El nuevo horario de la micro te deja a pie al salir. Un furgón compartido cobra $90.000 por todo el próximo trimestre. También puedes combinar bici y Metro.':'Tu notebook falla a días de entregar un proyecto. Arreglarlo cuesta $180.000. Una amiga te presta el suyo hasta junio, solo los fines de semana.',
-    lesson:bike?'El tiempo también tiene un costo. Diez horas al mes en traslados son treinta horas que no podrás dedicar a estudiar o trabajar.':'Tres cuotas de $66.000 suman $198.000. Pagas $18.000 por conservar efectivo hoy. La cuota saldrá de los próximos tres sueldos.',
-    choices:[
-     {name:action,cost:bike?90000:180000,info:bike?'Paga $90.000 hoy y conserva tus tardes de abril a junio.':'Usa $180.000 del saldo libre. Conservas tu equipo y tus horarios.'},
-     {name:'Usar la reserva',reserve:bike?90000:180000,info:bike?'Destina $90.000 del fondo al pase. Tu saldo libre queda intacto.':'Usa $180.000 del fondo para reparar. No pagas intereses.'},
-     {name:'Financiar en tres cuotas',debt:bike?99000:198000,interest:bike?9000:18000,info:bike?'De abril a junio pagas $33.000 al mes. Total $99.000, incluidos $9.000 de interés.':'De abril a junio pagas $66.000 al mes. Total $198.000, incluidos $18.000 de interés.'},
-     {name:bike?'Combinar bici y Metro':'Pedir el equipo prestado',flag:'delay',info:bike?'Sin gasto adicional. Pierdes 10 horas al mes de abril a junio.':'Pagas $0. Hasta junio no tendrás equipo propio entre semana. Puede limitar trabajos extra.'}
-    ]}
- }
- if(l.q===1){
-  const constraint=bike?'Tus traslados ocupan las tardes.':'El equipo prestado solo está libre los fines de semana.'
-  return {
-   icon:'GraduationCap',title:bike?'Una vacante en la jornada de tarde':'Un curso con cupos limitados',
-   intro:(delay?constraint+' Tendrás que elegir una opción de fin de semana.':(bike?'El furgón te deja tiempo para capacitarte.':'Tu notebook reparado te permite asistir en línea.'))+(l.debt?' Tus tres cuotas ya se descontaron del presupuesto.':''),
-   lesson:'El curso cuesta $145.000 y ofrece $40.000 brutos más durante seis meses en esta historia. Compara el aumento líquido con el costo y con el tiempo que exige.',
-   choices:[
-    {name:'Certificarme entre semana',cost:145000,raise:40000,flag:'cert',blocked:delay?constraint:'',info:'Invierte $145.000. Desde julio el contrato suma $40.000 brutos al mes y garantiza tus turnos de invierno.'},
-    {name:'Proyecto de sábado',bonus:85000,flag:'contact',info:'Ganas $85.000 líquidos por cuatro sábados. El cliente guarda tu contacto para futuros encargos.'},
-    {name:'Priorizar el descanso',flag:'rest',info:'Sin costos ni ingresos extra. Mantienes libres tus fines de semana.'}
-   ]}
- }
- if(l.q===2){
-  return {
-   icon:winter?'House':'Wrench',title:winter?'Una gotera en pleno invierno':'La cuenta de la luz se disparó',
-   intro:winter?'La lluvia dañó el techo de la casa familiar. Tu parte de la reparación son $120.000. También puedes aportar trabajo.':'Llegó una cuenta extraordinaria de $75.000 por calefacción. Pueden dividirla si te encargas de los trámites y las compras.',
-   lesson:'Una reserva es dinero que puedes usar de inmediato. Si debes vender una inversión en un mal momento, podrías recuperar menos de lo que pusiste.',
-   choices:[
-    {name:'Pagar con el fondo',reserve:winter?120000:75000,info:winter?'Usas $120.000 del fondo. Mantienes libres los sábados de octubre.':'Usas $75.000 de la reserva, sin tocar tu saldo ni tus horarios.'},
-    {name:'Pagar con mi saldo',cost:winter?120000:75000,info:winter?'Destinas $120.000 a la reparación sin usar la reserva.':'Pagas $75.000 al contado. Conservas el fondo para otra emergencia.'},
-    {name:'Aportar tiempo',flag:'busy',info:'La familia cubre el pago. Te comprometes a ayudar los sábados de octubre, sin desembolso.'},
-    {name:'Dividir el pago',flag:'busy',cost:winter?50000:30000,bonus:0,info:winter?'Aportas $50.000. Solo ocupas dos sábados de octubre.':'Aportas $30.000 y haces trámites durante dos sábados de octubre.',partial:true}
-   ]}
- }
- const limited=third?.partial
- const client=contact?'El contacto que hiciste en junio vuelve a llamarte.':cert?'Tu certificado te da acceso a una tarifa más alta.':'Te ofrecen un reemplazo por temporada.'
- return {
-  icon:'Gift',title:bike?'Feria de fin de año':'Una oferta para octubre',
-  intro:client+' '+(free?'Tienes los cuatro sábados disponibles.':limited?'Solo tienes dos sábados libres por tu acuerdo familiar.':'Tus sábados ya están comprometidos con la familia.'),
-  lesson:'Una meta no exige sacrificar todo el tiempo libre. Compara el dinero que falta para alcanzarla con las horas que entregarías.',
-  choices:[
-   {name:'Aceptar cuatro turnos',blocked:free?'':'Necesitas los cuatro sábados libres.',bonus:contact?220000:cert?180000:125000,info:'Trabajas 32 horas y recibes '+(contact?'$220.000':cert?'$180.000':'$125.000')+' líquidos al cierre.'},
-   {name:'Cubrir dos sábados',blocked:free||limited?'':'Ya comprometiste tus sábados.',bonus:65000,info:'16 horas de trabajo por $65.000 líquidos.'},
-   {name:'Hacer una entrega breve',bonus:35000,info:'Trabajas dos tardes de domingo por $35.000 líquidos. No afecta los sábados.'},
-   {name:'Cerrar el año con tiempo libre',info:'Descansas y conservas tu saldo actual, sin ingresos adicionales.'}
-  ]}
-}
-function consequence(l){
- if(l.q===1)return l.debt?'La decisión de marzo se refleja en tres cuotas de este trimestre.':''
- if(l.q===2)return l.log[1]?.flag==='cert'?'Tu certificado protege tus turnos. El bruto ya incluye el aumento mensual de $40.000.':'Se reducen tus turnos de invierno. Tu sueldo bruto baja $60.000 al mes solo de julio a septiembre. Revisa tu presupuesto.'
- if(l.q===3)return l.log[1]?.flag==='cert'?'Sigue vigente el aumento por certificación.':'Terminó la reducción temporal y recuperaste tu sueldo habitual.'
- return ''
-}
-
-return {storyNames,story,consequence};})();
-modules["finance.js"]=(()=>{
-const {profiles,instruments} = modules["data.js"];
-function salary(gross){
-  const pension=Math.round(gross*.10), fee=Math.round(gross*.01), health=Math.round(gross*.07), insurance=Math.round(gross*.006)
-  const base=gross-pension-fee-health-insurance
-  // Only the two relevant monthly brackets from SII, December 2026.
-  if(base>2184060||gross<0||!Number.isSafeInteger(gross))throw Error('Sueldo fuera del escenario')
-  const tax=Math.max(0,Math.round(base*.04-39313.08))
-  return {gross,pension,fee,health,insurance,base,tax,net:base-tax}
-}
-const {story} = modules["stories.js"];
-function newLife(id=0,edition=0){
-  const p=profiles[id]
-  return {id,edition,stage:'intro',q:0,gross:p.gross,cash:0,reserve:0,debt:0,plan:[...p.base],log:[],pre:[],post:[],choice:null,asset:0,amount:0,reason:null}
-}
-function budget(l){
-  const pay=salary(l.gross).net
-  const expenses=l.plan.slice(0,4).reduce((a,b)=>a+b,0)
-  const saving=l.plan[4],installment=l.debt/3
-  const free=pay-expenses-saving-installment
-  return {pay,expenses,saving,installment,free,cash:l.cash+3*free,reserve:l.reserve+3*saving}
-}
-function afterEvent(l,i){
-  if(l.q>=4)return null
-  const b=budget(l),c=story(l).choices[i]
-  if(!c||c.blocked||b.free<0)return null
-  const cash=b.cash-(c.cost||0)+(c.bonus||0),reserve=b.reserve-(c.reserve||0)+(c.fund||0)
-  if(cash<0||reserve<0)return null
-  const seasonal=l.q===1&&c.flag!=='cert'?-60000:l.q===2&&l.log[1]?.flag!=='cert'?60000:0
-  return {cash,reserve,debt:c.debt||0,gross:l.gross+(c.raise||0)+seasonal}
-}
-function settle(l){
-  const s=afterEvent(l,l.choice), n=l.amount, b=budget(l)
-  if(!s||!Number.isSafeInteger(n)||n<0||n>s.cash||!instruments[l.asset]||(l.asset===0?n!==0:n===0)||![0,1,2].includes(l.reason))return null
-  const gain=Math.round(n*instruments[l.asset].rates[l.q]/100)
-  const result={...s,cash:s.cash+gain}
-  // Compare at the same instant, before the chosen investment earns a return.
-  const scene=story(l),selected=scene.choices[l.choice]
-  const alternatives=scene.choices.map((option,i)=>{
-    const alternative=afterEvent(l,i)
-    if(i===l.choice||!alternative)return null
-    return {i,name:option.name,info:option.info,cash:alternative.cash-s.cash,reserve:alternative.reserve-s.reserve,debt:alternative.debt-s.debt,gross:alternative.gross-s.gross}
-  }).filter(Boolean)
-  const entry={...result,...selected,title:scene.title,alternatives,...bSnapshot(b),gain,asset:l.asset,amount:n,choice:l.choice,reason:l.reason,wealth:result.cash+s.reserve-s.debt}
-  const plan=[...l.plan]
-  if(l.q===1)plan[1]+=15000
-  return {...l,...result,plan,log:[...l.log,entry],stage:'recap',q:l.q+1,asset:0,amount:0,choice:null,reason:null}
-}
-function bSnapshot({pay,expenses,installment,saving}){return {pay,expenses,installment,saving}}
-
-
-return {salary,newLife,budget,afterEvent,settle};})();
 modules["home.js"]=(()=>{
+const {banner} = modules["academy.js"];
 const {icon,logo,pixel,button,line} = modules["ui.js"];
 const activities=[
  ['vida','wallet','Tu primer año independiente','Recibe tu sueldo, organiza tus gastos y enfrenta imprevistos durante cuatro trimestres.','Vida financiera'],
@@ -3476,7 +4159,7 @@ const activities=[
 ]
 function header(page,started,finished){
  return `<div class="wrap bar">${logo}<nav id="nav"><a href="#inicio" class="${page==='inicio'?'active':''}">Inicio</a>
- <a href="#metodo">Cómo funciona</a><div class="drop"><button data-do="dropdown" aria-expanded="false" aria-controls="dropdown">Simuladores ${icon('ChevronDown',15)}</button><div hidden id="dropdown">${activities.map(([hash,,title])=>`<a href="#${hash}">${title}</a>`).join('')}<a href="#diario">Mercado diario</a><a href="#hoy">Mercado hoy</a><a href="#liga">Liga trimestral</a><a href="#simuladores">Ver todos</a></div></div><a href="#docentes">Para docentes</a></nav>
+ <a href="#academia" class="${ /^(academia|reto-|pasaporte|cursos)/.test(page)?'active':'' }">Academia</a><div class="drop"><button data-do="dropdown" aria-expanded="false" aria-controls="dropdown">Simuladores ${icon('ChevronDown',15)}</button><div hidden id="dropdown">${activities.map(([hash,,title])=>`<a href="#${hash}">${title}</a>`).join('')}<a href="#diario">Mercado diario</a><a href="#hoy">Mercado hoy</a><a href="#liga">Liga trimestral</a><a href="#metodo">Cómo funciona</a><a href="#simuladores">Ver todos</a></div></div><a href="#docentes">Para docentes</a></nav>
  <a class="btn navy" href="#demo">Demo rápida ${icon('ArrowRight',18)}</a><button class="mobile" data-do="menu" aria-expanded="false" aria-controls="nav" aria-label="Menú">${icon('Menu',26)}</button></div>`
 }
 const footer=`<div class="wrap foot">${logo}<span>Simulación educativa · Dinero ficticio · Empresas reales · Chile</span>${button('Borrar mis datos','erase','plain','RotateCcw')}${button('Datos y fuentes','sources','plain','Info')}</div>`
@@ -3491,17 +4174,17 @@ function home(l,m,notes){
  <button class="coin" data-do="coin" aria-label="Desafío extra de la moneda">${pixel('coin',56)}<i></i><i></i><i></i></button></section>
  <section class="wrap section" id="simuladores"><div class="kicker">Simuladores</div><h2>Elige tu aventura</h2>
  <div class="adventures">${activities.map(([hash,img,title,desc,label],i)=>`<a class="adventure a${i}" href="#${hash}"><div class="art">${pixel(img,64)}<span>${label}</span><b>${icon('ArrowUpRight',21)}</b></div>
- <h3>${title}</h3><p>${desc}</p><strong>${[started?(l.stage==='finish'?'Ver resultados':'Continuar · '+l.q+' de 4 trimestres'):'Iniciar partida',m.round||m.trades.length?'Mis partidas':'Explorar la bolsa',Object.keys(notes).length?'Revisar mis tesis':'Investigar'][i]} ${icon('ArrowRight',17)}</strong></a>`).join('')}</div><a class="league-link" href="#liga">${icon('Trophy',27)}<span><b>Capital 0 League</b><small>Liga de práctica · Tres meses en una sesión · Dos episodios de Chile</small></span>${icon('ArrowRight')}</a></section>
+ <h3>${title}</h3><p>${desc}</p><strong>${[started?(l.stage==='finish'?'Ver resultados':'Continuar · '+l.q+' de 4 trimestres'):'Iniciar partida',m.round||m.trades.length?'Mis partidas':'Explorar la bolsa',Object.keys(notes).length?'Revisar mis tesis':'Investigar'][i]} ${icon('ArrowRight',17)}</strong></a>`).join('')}</div>${banner()}<a class="league-link" href="#liga">${icon('Trophy',27)}<span><b>Capital 0 League</b><small>Liga de práctica · Tres meses en una sesión · Dos episodios de Chile</small></span>${icon('ArrowRight')}</a></section>
  <section id="metodo"><div class="wrap section"><div class="kicker">Cómo funciona</div><h2>De tu primer sueldo a tu primera inversión</h2><div class="steps">
  ${[['Entiende tus ingresos','Abre tu liquidación y descubre cuánto llega a tu cuenta.'],['Arma tu presupuesto','Ajusta los gastos y decide cuánto guardar para emergencias.'],['Investiga empresas','Compara modelos de negocio y descubre qué podría salir mal.'],['Toma una decisión','Invierte o conserva tu dinero. Revisa qué cambió y vuelve a intentarlo.']].map(([t,d],i)=>`<article><b>0${i+1}</b><h3>${t}</h3><p>${d}</p></article>`).join('')}</div><a class="btn primary" href="#vida">Probar la experiencia ${icon('ArrowRight')}</a></div></section>
  <section id="docentes" class="wrap section teachers"><div><div class="kicker">Para docentes</div><h2>Un año de decisiones en una clase</h2><p>Trabajen en parejas y comparen cómo resolvieron el mismo imprevisto con presupuestos distintos.</p>${button('Ver guía de clase','guide','navy','BookOpen')}</div>
- <div>${line('¿Qué ruta elijo para mi curso?','En 1.º y 2.º medio, elige Fundamentos para practicar con un aporte familiar y una meta de compra. En 3.º y 4.º, Vida independiente incorpora arriendo compartido y un sueldo afecto a impuesto.')}
+ <div>${line('¿Cómo uso la Academia?','En parejas, intenten el reto de crédito. Vuelvan al primer imprevisto de Vida y expliquen qué se gana y qué se sacrifica con cada forma de pago. Revisen el pasaporte y cambien el precio para comprobar si pueden aplicar el concepto a otro caso.')}<a class="textlink" href="#cursos">Cursos y materiales para clase ${icon('ArrowRight',16)}</a>${line('¿Qué ruta elijo para mi curso?','En 1.º y 2.º medio, elige Fundamentos para practicar con un aporte familiar y una meta de compra. En 3.º y 4.º, Vida independiente incorpora arriendo compartido y un sueldo afecto a impuesto.')}
  ${line('¿Cómo revisamos el aprendizaje?','En la liga, usen la misma edición y revisen el diario. En Vida independiente, cada estudiante puede mostrar su diagnóstico, el cierre de cada trimestre y su evaluación final. El historial queda en este navegador. En un equipo compartido, usen «Borrar mis datos» al terminar para quitar también las copias del diario.')}
  ${line('¿Cómo funciona la competencia?','Seleccionen una misma liga y comparen los diarios al cierre. Hay carteras de referencia y una pauta para reconocer argumentos. La clasificación entre compañeros se hace en clase. Las mentorías y la gestión institucional siguen en estudio.')}</div></section>`
 }
 function popup(name){
  const dialogs={
- sources:['Datos y fuentes',`<p>Todo el dinero es ficticio. Los emisores son reales y sus fichas incluyen documentos de archivo. Mercado diario separa su demo ficticia de los cierres reales de Alpha Vantage cuando se importan o autorizan. En las otras partidas, las series de precios, tipos de cambio, empleos, gastos, aumentos y rendimientos se crearon para este ejercicio. En las ligas, la TPM y el IPC corresponden a publicaciones del Banco Central de Chile y del INE. La fuente fechada se revela con cada noticia. No hay operaciones reales ni recomendaciones de inversión.</p><p>Suponemos un contrato indefinido, sueldo íntegramente imponible bajo los topes y comisión AFP ilustrativa del 1 %. Se omiten aportes del empleador. Usamos la tabla de diciembre de 2026 durante todo el año ficticio.</p><ul>
+ sources:['Datos y fuentes',`<p>La Academia contiene ejercicios originales de Capital 0 con fuentes enlazadas. La Biblioteca distingue cursos, convocatorias y recursos externos. El pasaporte se guarda en este navegador. Abrir un sitio externo no registra un logro.</p><p>Todo el dinero es ficticio. Los emisores son reales y sus fichas incluyen documentos de archivo. Mercado diario separa su demo ficticia de los cierres reales de Alpha Vantage cuando se importan o autorizan. En las otras partidas, las series de precios, tipos de cambio, empleos, gastos, aumentos y rendimientos se crearon para este ejercicio. En las ligas, la TPM y el IPC corresponden a publicaciones del Banco Central de Chile y del INE. La fuente fechada se revela con cada noticia. No hay operaciones reales ni recomendaciones de inversión.</p><p>Suponemos un contrato indefinido, sueldo íntegramente imponible bajo los topes y comisión AFP ilustrativa del 1 %. Se omiten aportes del empleador. Usamos la tabla de diciembre de 2026 durante todo el año ficticio.</p><ul>
  <li><a href="https://www.spensiones.cl/portal/institucional/594/w3-propertyvalue-9897.html" target="_blank" rel="noopener">Superintendencia de Pensiones · 10 % y comisión</a></li>
  <li><a href="https://www.chileatiende.gob.cl/fichas/5390" target="_blank" rel="noopener">ChileAtiende · Fonasa 7 %</a></li>
  <li><a href="https://www.afc.cl/empleadores/pagos-y-dudas-sobre-cotizaciones/necesito-cambiar-el-tipo-de-contrato/" target="_blank" rel="noopener">AFC Chile · 0,6 % del trabajador</a></li>
@@ -3514,6 +4197,7 @@ function popup(name){
 
 return {activities,header,footer,home,popup};})();
 modules["life.js"]=(()=>{
+const {learn} = modules["academy.js"];
 const {story,storyNames,consequence} = modules["stories.js"];
 const {profiles,categories,periods,quiz,instruments,reasons} = modules["data.js"];
 const {salary,budget,afterEvent} = modules["finance.js"];
@@ -3565,14 +4249,14 @@ function updateBudget(l){
 }
 function minimum(l,i){return profiles[l.id].min[i]+(l.q>=2&&i===1?15000:0)}
 function planView(l){
- return `<section class="panel"><h2>Distribuye tu sueldo</h2><p>Elige cuánto gastar y ahorrar al mes. Repetiremos tu plan tres veces.</p>${line('¿Por qué importa lo que queda cada mes?','Aunque tengas $90.000 acumulados, una cuota de $40.000 por tres meses exige $120.000. Aquí tu sueldo debe cubrir todos tus compromisos mensuales.')}
+ return `<section class="panel"><h2>Distribuye tu sueldo</h2><p>Elige cuánto gastar y ahorrar al mes. Repetiremos tu plan tres veces.</p>${l.q===2?learn(2,'vida'):learn(0,'vida',budget(l).free<0?'¿Cómo cubro un déficit?':'¿Cuánto ahorro cada mes?')}${line('¿Por qué importa lo que queda cada mes?','Aunque tengas $90.000 acumulados, una cuota de $40.000 por tres meses exige $120.000. Aquí tu sueldo debe cubrir todos tus compromisos mensuales.')}
  ${l.q===2?tip('Subió la canasta de alimentos. Ya sumamos $15.000 al presupuesto inicial de este trimestre.'):''}
  ${row('Ingreso líquido mensual',money(salary(l.gross).net))}
  <div class="sliders">${categories.map(([ic,n],i)=>`<label><span>${icon(ic,18)} ${n}<output id="v${i}">${money(l.plan[i])}</output></span><input aria-label="${n}" type="range" min="${minimum(l,i)}" max="${[650000,l.q>=2?415000:400000,200000,350000,500000][i]}" step="5000" value="${l.plan[i]}" data-plan="${i}"></label>`).join('')}</div><div id="readout" aria-live="polite">${budgetReadout(l)}</div></section>`
 }
 function eventView(l){
  const e=story(l),b=budget(l)
- return `<section class="panel"><div class="symbol">${icon(e.icon,28)}</div><h2>${e.title}</h2><p>${e.intro}</p><div class="balance-pair"><div>Saldo libre<b>${money(b.cash)}</b></div><div>Reserva<b>${money(b.reserve)}</b></div></div>${line('Una pista para decidir',e.lesson)}<div class="choices">${e.choices.map((c,i)=>{
+ return `<section class="panel"><div class="symbol">${icon(e.icon,28)}</div><h2>${e.title}</h2><p>${e.intro}</p><div class="balance-pair"><div>Saldo libre<b>${money(b.cash)}</b></div><div>Reserva<b>${money(b.reserve)}</b></div></div>${l.q===0?learn(1,'vida',l.edition%2?'Comparar el costo del pase':'Comparar cuotas con mi presupuesto'):learn(0,'vida')}${line('Una pista para decidir',e.lesson)}<div class="choices">${e.choices.map((c,i)=>{
  const possible=afterEvent(l,i)
  return `<button class="choice" data-do="choose:${i}" ${possible?'':'disabled'}><strong>${c.name}</strong><span>${c.info}</span>${possible?'':'<small>'+(c.blocked||('Te faltan '+money(c.reserve?c.reserve-b.reserve:c.cost-b.cash)+' en '+(c.reserve?'el fondo.':'tu saldo libre.')))+'</small>'}</button>`}).join('')}</div>${button('Ajustar presupuesto','budget','outline','SlidersHorizontal')}</section>`
 }
@@ -3651,136 +4335,8 @@ function lifeView(l){
 }
 
 return {budgetReadout,updateBudget,minimum,investmentHint,historyView,comparison,lifeView};})();
-modules["episodes.js"]=(()=>{
-// Public release dates and facts are separate from fictional prices and explanations.
-const bank='https://www.bcentral.cl/contenido/-/details/'
-const ine='https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/'
-const editions=[
- {name:'Partida libre',code:'Libre',span:'6 meses',dates:['Inicio','Mes 2','Mes 3','Mes 4','Mes 5','Mes 6','Cierre'],about:'Prueba seis meses ficticios con ocho empresas reales y un ETF.',fx:[800,810,840,800,790,820,850],prices:[
- [2500,2700,2600,2400,2550,2800,3000],[1500,1550,1540,1450,1550,1600,1570],[6000,6020,6300,6600,6450,6370,6300],[100,103,102,98,99,107,110],
- [150,151,144,145,150,156,160],[200,222,180,175,198,215,192],[300,315,295,301,320,328,315],[60,61,62,59,60,62,65],[400,411,380,375,393,420,405]],events:[
- ['Más compras digitales','Hogares y tiendas aceleran la compra de equipos.','El comercio y los proveedores de tecnología captan el entusiasmo del mercado.'],
- ['Expectativas demasiado altas','Los pedidos crecen menos de lo que se esperaba.','El mercado penaliza las promesas de crecimiento. Un dólar más caro amortigua la caída en pesos.'],
- ['Suben los fletes','La energía encarece el transporte.','El mercado teme por los márgenes de las tiendas y favorece al sector de recursos.'],
- ['Se reactivan los pedidos','Una nueva ola de inversión impulsa centros de datos.','Los fabricantes de chips y las plataformas de nube comparten un impulso.'],
- ['El crédito se abarata','La oferta de financiamiento se amplía.','Las tiendas y los bancos podrían ganar por volumen, con riesgo de mora.'],
- ['Nueva competencia en chips','Un proveedor ofrece alternativas de bajo costo.','La tecnología retrocede en dólares. Comprueba cómo el cambio de moneda altera el efecto.']
- ]},
- {name:'Liga Cordillera',code:'C21',span:'Oct – dic 2021',dates:['1 oct 2021','1 nov 2021','1 dic 2021','31 dic 2021'],about:'Tres decisiones en Chile. Mismo millón inicial, precios, noticias y comisiones para el curso.',prices:[[2500,2300,2260,2100],[1500,1470,1410,1430],[6000,6100,6330,6200],[100,104,103,105],
- [150,147,154,150],[200,188,213,191],[300,295,307,290],[60,61,59,60],[400,394,410,398]],fx:[800,820,790,830],
- events:[
-  ['Sube la tasa de política monetaria','El Banco Central subió la TPM desde 1,50 % hasta 2,75 %.','Financiar compras nuevas podría costar más. Falabella cae más que Cencosud, donde pesan las compras básicas. Al banco le favorece un mayor margen supuesto. Las cuotas ya pactadas a tasa fija se mantienen.','13 oct 2021','Banco Central de Chile','https://www.bcentral.cl/documents/33528/3225953/13octubre2021_Comunicado_RPM.pdf/af6dd5e2-ac96-2143-8ada-399496498a21?t=1691758228363'],
-  ['Aumenta el costo del transporte','El IPC de octubre subió 1,3 % mensual. Transporte aumentó 3,9 %.','Las tiendas absorben parte de los costos de reparto. El dólar retrocede y resta valor en pesos a las posiciones de EE. UU.','8 nov 2021','INE',ine+'2021/11/08/ipc-de-octubre-aument%C3%B3-1-3-respecto-al-mes-anterior'],
-  ['Nueva decisión de tasas','El Banco Central elevó la TPM en 125 puntos base hasta 4,00 %.','El comercio a crédito vuelve a resentirse. Las compras habituales amortiguan el efecto en supermercados. Un dólar más alto protege parte de la cartera exterior.','14 dic 2021','Banco Central de Chile',bank+'monetary-policy-meeting-december-2021']
- ]},
- {name:'Liga Pacífico',code:'P23',span:'Jul – sep 2023',dates:['1 jul 2023','1 ago 2023','1 sep 2023','30 sep 2023'],about:'Un segundo trimestre para probar otra estrategia frente a noticias de Chile.',prices:[[2500,2675,2600,2890],[1500,1560,1580,1600],[6000,5970,5800,6020],[100,97,95,98],
- [150,157,150,155],[200,220,194,226],[300,318,304,323],[60,60,62,61],[400,415,398,426]],fx:[800,770,810,750],
- events:[
-  ['El Banco Central recorta la tasa','La TPM bajó 100 puntos base y quedó en 10,25 %.','El mercado del juego anticipa una recuperación de las ventas en cuotas y menos margen para la banca. Un dólar más barato reduce las ganancias en pesos.','28 jul 2023','Banco Central de Chile',bank+'monetary-policy-meeting-july-2023'],
-  ['Sube el precio de los alimentos','El IPC de julio varió 0,4 % mensual. Alimentos y bebidas no alcohólicas subieron 1,2 %.','Se reduce el presupuesto para compras postergables. El supermercado logra trasladar costos al precio. La tecnología corrige por expectativas altas.','8 ago 2023','INE',ine+'2023/08/08/ipc-de-julio-present%C3%B3-una-variaci%C3%B3n-mensual-de-0-4'],
-  ['Nuevo recorte de la TPM','La tasa de política monetaria bajó 75 puntos base hasta 9,50 %.','La demanda de crédito podría mejorar. Las tecnológicas suben en dólares, pero la apreciación del peso diluye la subida. Son hipótesis, no reglas.','5 sep 2023','Banco Central de Chile',bank+'comunicado-rpm-septiembre-2023']
- ]}
-]
-const lessons=[
- ['¿En qué te estás arriesgando?','Si inviertes $800.000 en una sola empresa y cae 10 %, pierdes $80.000 antes de comisiones. Con $200.000 en esa empresa perderías $20.000.'],
- ['¿Qué es la TPM?','Es la tasa de política monetaria del Banco Central. Influye en el costo del crédito. Una empresa con deudas que vencen pronto podría sentir más un cambio de tasa. Un punto porcentual equivale a 100 puntos base.'],
- ['Empresa y precio','Si la utilidad anual por acción es $500, pagar $10.000 equivale a 20 veces esa utilidad. Un precio alto puede reflejar expectativas que luego no se cumplen.'],
- ['El costo de moverse','Comprar y luego vender $100.000 al mismo precio cuesta $600 entre las dos comisiones. Antes de cambiar, identifica qué dato nuevo afecta tu tesis.'],
- ['Riesgos compartidos','Aunque tengas tres acciones, dos pueden depender del mismo factor. Un combustible caro afecta a una empresa de transporte y a un supermercado que paga por distribuir.'],
- ['Plazo y liquidez','El dinero que necesitarás mañana puede perder valor hoy en acciones. Por eso tu reserva familiar queda fuera de esta partida.']
-]
-
-return {editions,lessons};})();
-modules["exchange.js"]=(()=>{
-const {companies} = modules["data.js"];
-const {editions} = modules["episodes.js"];
-const capital=1000000
-function newMarket(mode=0){
- return {mode,round:0,cash:capital,units:companies.map(()=>0),trades:[],history:[],values:[capital]}
-}
-const done=m=>m.round>=editions[m.mode].events.length
-const fx=(m,r=m.round)=>editions[m.mode].fx[r]
-const localPrice=(m,id,r=m.round)=>editions[m.mode].prices[id][r]
-// Cada unidad de EE. UU. representa 1/10 de acción o cuota. Tipos múltiplos de 10.
-const price=(m,id,r=m.round)=>localPrice(m,id,r)*(companies[id].usd?fx(m,r)/10:1)
-const value=m=>m.cash+m.units.reduce((s,n,i)=>s+n*price(m,i),0)
-const fee=gross=>gross?Math.max(1,Math.round(gross*3/1000)):0
-const maxBuy=(cash,p)=>{
- if(!Number.isFinite(cash)||cash<0||!Number.isSafeInteger(p)||p<1)return 0
- let qty=Math.floor(cash/p)
- while(qty>0&&qty*p+fee(qty*p)>cash)qty--
- return qty
-}
-function quote(m,id,qty,side){
- if(done(m)||!Number.isInteger(id)||!companies[id]||!Number.isSafeInteger(qty)||qty<=0||![1,-1].includes(side))return null
- const p=price(m,id),gross=qty*p
- if(!Number.isSafeInteger(gross))return null
- const cost=fee(gross),delta=-gross*side-cost
- return {price:p,gross,cost,delta,valid:side===1?m.cash+delta>=0:m.units[id]>=qty}
-}
-function trade(m,id,qty,side,thesis){
- const q=quote(m,id,qty,side)
- if(!q?.valid||!thesis||!['expect','fact','risk'].every(k=>typeof thesis[k]==='string'&&thesis[k].trim()))return null
- const units=[...m.units]
- units[id]+=qty*side
- const t={id,qty,side,...q,round:m.round,thesis:{...thesis}}
- return {...m,cash:m.cash+q.delta,units,trades:[...m.trades,t]}
-}
-function advance(m,response=''){
- if(done(m))return m
- const n={...m,round:m.round+1}
- const changes=m.units.map((u,i)=>u*(price(n,i)-price(m,i)))
- const fees=m.trades.filter(t=>t.round===m.round).reduce((s,t)=>s+t.cost,0)
- const currency=m.units.reduce((v,u,i)=>v+(companies[i].usd?u*localPrice(n,i)*((fx(n)-fx(m))/10):0),0)
- const record={currency,cash:m.cash,units:[...m.units],changes,fees,response}
- return {...n,history:[...m.history,record],values:[...m.values,value(n)]}
-}
-// All investable benchmarks pay the same commission as a player, hold whole game units
-// and keep unused cash. The index alone is a frictionless theoretical series.
-function indexValue(m,r=m.round){
- return Math.round(capital*companies.reduce((s,c,i)=>s+price(m,i,r)/price(m,i,0),0)/companies.length)
-}
-function reference(m,weights){
- const units=weights.map((w,i)=>maxBuy(Math.floor(capital*w),price(m,i,0)))
- const cash=capital-units.reduce((s,n,i)=>{const v=n*price(m,i,0);return s+v+fee(v)},0)
- return m.values.map((_,r)=>r===0?capital:cash+units.reduce((s,n,i)=>s+n*price(m,i,r),0))
-}
-function drawdown(values){
- let peak=values[0],worst=0
- for(const v of values){peak=Math.max(peak,v);worst=Math.max(worst,(peak-v)/peak)}
- return worst*100
-}
-const balanced=companies.map(()=>1/companies.length)
-const cautious=balanced.map(w=>w*.6)
-function ranking(m){
- const portfolios=[['Equilibrada',balanced],['Cauta',cautious],['Tecnología',companies.map(c=>c.sector==='Tecnología'?1/3:0)],['Solo SPY',companies.map(c=>+(c.code==='SPY'))],['Todo en efectivo',companies.map(()=>0)]]
- return [['Tu cartera',m.values],...portfolios.map(([name,w])=>[name,reference(m,w)])]
-  .map(([name,series])=>({name,final:series.at(-1),drawdown:drawdown(series)})).sort((a,b)=>b.final-a.final)
-}
-function attribution(m){
- const impact=companies.map((_,i)=>m.history.reduce((s,h)=>s+h.changes[i],0))
- const costs=m.trades.reduce((s,t)=>s+t.cost,0)
- const avgCash=m.history.length?m.history.reduce((s,h,r)=>s+h.cash/(m.values[r]-h.fees),0)/m.history.length:0
- // Counterfactual: put the uninvested cash in the same companies each period
- // in equal parts. This is a one-period attribution, without compounding.
- const missed=m.history.reduce((sum,h,r)=>sum+h.cash*companies.reduce((s,c,i)=>s+(price(m,i,r+1)/price(m,i,r)-1)/companies.length,0),0)
- const currency=m.history.reduce((v,h)=>v+h.currency,0)
- return {impact,currency,costs,avgCash,missed:Math.round(missed)}
-}
-
-// Shocks are independent thought experiments and never mutate positions.
-function stress(m,scenario){
- const changes=m.units.map((n,i)=>{
-  const c=companies[i]
-  const rate=scenario===0?(c.usd?-.05:0):scenario===1?(c.sector==='Tecnología'?-.12:i===8?-.03:0):c.sector==='Comercio'?-.08:c.sector==='Banca' ? .02 : 0
-  return Math.round(n*price(m,i)*rate)
- })
- const delta=changes.reduce((a,b)=>a+b,0)
- return {delta,changes,after:value(m)+delta}
-}
-
-return {capital,newMarket,done,fx,localPrice,price,value,fee,maxBuy,quote,trade,advance,indexValue,reference,drawdown,balanced,cautious,ranking,attribution,stress};})();
 modules["market.js"]=(()=>{
+const {learn} = modules["academy.js"];
 const {companies} = modules["data.js"];
 const {editions,lessons} = modules["episodes.js"];
 const {price,value,capital,done,quote,maxBuy,indexValue,drawdown,ranking,attribution,reference,stress,fx,localPrice,cautious} = modules["exchange.js"];
@@ -3972,8 +4528,8 @@ function marketView(m,tab,region=0){
  const exposure=Math.max(...m.units.map((n,i)=>n*price(m,i)))>v/2
  const pane=tab===0?board(m,region):tab===1?assets(m)+shockPanel(m)+plot(m)+impactView(m):journal(m)
  content=`<div class="fastclose">${button('Cerrar mes','advance','navy','ArrowRight')}</div><div class="market-tabs">${tabs(['Mercado','Cartera','Diario'],tab,'view')}</div>
- ${exposure?tip('Más de la mitad de tu cartera está en un solo activo. En Cartera puedes ver el riesgo en pesos.',true):''}
- <div class="split trading"><div class="stack">${pane}</div><div class="stack">${next}${last}</div></div>`
+ ${exposure?tip('Más de la mitad de tu cartera está en un solo activo. En Cartera puedes ver el riesgo en pesos.',true)+learn(4,'bolsa-'+m.mode,'¿Cuánto arriesgas con esta concentración?'):''}
+ <div class="split trading"><div class="stack">${pane}</div><div class="stack">${exposure?'':learn(tab===1||m.units.some((u,i)=>u&&companies[i].usd)?3:4,'bolsa-'+m.mode)}${next}${last}</div></div>`
  }
  return shell(e.name,(m.mode?e.code+' · '+e.span+' · Noticias reales de Chile, precios simulados.':'Empresas reales · Noticias y precios ficticios.')+' CLP · Dólar simulado '+money(fx(m))+'.',switcher+ribbon+content,'resetMarket')
 }
@@ -3984,6 +4540,7 @@ function reveal(m){
 
 return {lobby,orderView,quoteView,advanceView,stressView,marketView,reveal};})();
 modules["lab.js"]=(()=>{
+const {learn} = modules["academy.js"];
 const {companies} = modules["data.js"];
 const {price,fx,localPrice} = modules["exchange.js"];
 const {editions} = modules["episodes.js"];
@@ -3998,7 +4555,7 @@ function labView(id,other,notes,fromLife,m,draft){
  return shell('Laboratorio de empresas','Investiga con información de archivo. Guarda un dato y una razón para cambiar de opinión.',`
  <div class="labbar"><a class="textlink" href="#${fromLife?'vida':'bolsa-'+m.mode}">${icon('ArrowLeft',17)} Volver a ${fromLife?'mi año':edition.name}</a><a class="textlink" href="#hoy">Mercado hoy ${icon('ArrowUpRight',16)}</a></div>
  <div class="split"><div class="stack"><section class="panel">
- <label>Elige un activo<select id="companyPick">${picker(id)}</select></label>
+ ${learn(5,'laboratorio')}<label>Elige un activo<select id="companyPick">${picker(id)}</select></label>
  <div class="stockName"><span class="ticker" style="--t:${c.color}">${icon(c.icon,22)}</span><div><h2>${c.name}</h2><small>${c.code} · ${c.country} · ${c.venue} · ${c.usd?'USD':'CLP'}</small></div></div>
  <p>${c.kind} · ${c.sector}</p><p>${c.model}</p>
  <div class="archive">${tag('FileText','Dato de archivo')}<p>${c.fact}</p>${documentLink(c)}${fallback[id]?`<small>Si el PDF no abre, busca 2020 en <a class="textlink" target="_blank" rel="noopener noreferrer" href="${fallback[id]}">Memorias de la CMF</a>. Omite informes posteriores al turno.</small>`:''}</div>
@@ -4027,6 +4584,7 @@ function labView(id,other,notes,fromLife,m,draft){
 
 return {documentLink,labView};})();
 modules["today.js"]=(()=>{
+const {safeSource} = modules["academy.js"];
 const {companies} = modules["data.js"];
 const {money,shell,button,icon,tip,tag,line} = modules["ui.js"];
 const symbols=[
@@ -4041,7 +4599,7 @@ function todayView(i){
  const [name,code,currency,market]=symbols[i]
  return shell('Mercado hoy','Observa el mercado fuera de la partida. Las consultas son opcionales y necesitan internet.',`
  <div class="labbar"><a href="#bolsa" class="textlink">${icon('ArrowLeft',17)} Volver a Bolsa</a><a href="#laboratorio" class="textlink">Laboratorio ${icon('Search',17)}</a></div>
- <div class="split"><div class="stack"><section class="panel">
+ ${safeSource()}<div class="split"><div class="stack"><section class="panel">
  ${tag('ChartLine','Gráfico externo · TradingView')}
  <label>Empresa, ETF, índice o divisa<select id="symbolPick">${symbols.map(([n,s],k)=>`<option value="${k}" ${i===k?'selected':''}>${n} · ${s}</option>`).join('')}</select></label>
  <h2>${name}</h2><p>${market} · ${currency} · ${code}</p>
@@ -4117,6 +4675,7 @@ const rateUI=async el=>{
 
 return {symbols,todayView,widgetHTML,loadWidget,parseRate,getRate,rateUI};})();
 modules["demo.js"]=(()=>{
+const {learn} = modules["academy.js"];
 const {companies} = modules["data.js"];
 const {documentLink} = modules["lab.js"];
 const {budget,newLife,settle} = modules["finance.js"];
@@ -4141,7 +4700,7 @@ function demoView(stage,i,invest){
 
 
 ${button('Pagar en 3 cuotas','repair:2','outline')}</div>
- <small>Tres cuotas de $66.000 desde abril. Total de $198.000.</small>`)
+ <small>Tres cuotas de $66.000 desde abril. Total de $198.000.</small>${learn(1,'demo','Comparar cuotas')}`)
  else if(stage===1)content=`<div class="duo">${[1,2].map(j=>{
  const a=repair(j),f=budget(a)
  return `<section class="panel ${j===i?'picked':''}">${tag(j===i?'Check':'Scale',j===i?'Tu decisión':'Alternativa disponible')}<h2>${j===1?'Usar la reserva':'Pagar en 3 cuotas'}</h2>
@@ -4174,10 +4733,11 @@ ${button('Pagar en 3 cuotas','repair:2','outline')}</div>
 
 return {repair,demoTrade,demoView};})();
 modules["app.js"]=(()=>{
+const {academyView,newScreen,eduAction,stamp,closed,eraseEd,resetEd} = modules["academy.js"];
 const {dailyView,dayAction,dailyChange,dailyEnter,clearDaily,leaveDaily} = modules["daily.js"];
 const {companies,quiz} = modules["data.js"];
 const {newLife,budget,afterEvent,settle} = modules["finance.js"];
-const {icon,button} = modules["ui.js"];
+const {icon,button,money} = modules["ui.js"];
 const {header,footer,home,popup} = modules["home.js"];
 const {lifeView,updateBudget,investmentHint,historyView,comparison} = modules["life.js"];
 const {lobby,marketView,orderView,advanceView,quoteView,reveal,stressView} = modules["market.js"];
@@ -4223,7 +4783,7 @@ function render(top=true){
  const m=currentMarket()
  $('header').innerHTML=header(current,l.stage!=='intro',l.stage==='finish')
  $('footer').innerHTML=footer
- $('main').innerHTML=current==='diario'?dailyView():current==='demo'?demoView(demo,repair,invest):current==='hoy'?todayView(symbol):current==='vida'?lifeView(l):playing?marketView(m,tab,region):['bolsa','liga'].includes(current)?lobby(markets,current==='liga'):current==='laboratorio'?labView(id,other,notes,fromLife,m,drafts[id]):home(l,m,notes)
+ $('main').innerHTML=academyView(current,l,markets)||(current==='diario'?dailyView():current==='demo'?demoView(demo,repair,invest):current==='hoy'?todayView(symbol):current==='vida'?lifeView(l):playing?marketView(m,tab,region):['bolsa','liga'].includes(current)?lobby(markets,current==='liga'):current==='laboratorio'?labView(id,other,notes,fromLife,m,drafts[id]):home(l,m,notes))
  document.title=($('main').querySelector('h1')?.innerText.replaceAll('\n',' ')||'Simuladores')+' · Capital 0'
  if(!local)$('footer').insertAdjacentHTML('afterbegin','<p>Almacenamiento local bloqueado. Avance temporal.</p>')
  if(top){
@@ -4238,7 +4798,7 @@ function hideNav(){
  $('nav').classList.remove('open')
  for(const el of document.querySelectorAll('header [aria-expanded]'))el.setAttribute('aria-expanded','false')
 }
-window.addEventListener('hashchange',()=>{clearTimeout(timer);$('toast').classList.remove('show');leaveDaily();$('modal').close();$('modal').innerHTML='';render();if(page()==='diario')dailyEnter(render)})
+window.addEventListener('hashchange',()=>{newScreen();clearTimeout(timer);$('toast').classList.remove('show');leaveDaily();$('modal').close();$('modal').innerHTML='';render();if(page()==='diario')dailyEnter(render)})
 document.addEventListener('keydown',e=>{if(e.key==='Escape')hideNav()})
 document.addEventListener('click',e=>{
  const a=e.target.closest('a')
@@ -4254,11 +4814,12 @@ document.addEventListener('click',e=>{
  if(!el){if(!e.target.closest('nav'))hideNav();return}
  const [action,param]=el.dataset.do.split(':'),i=Number(param)
  let top=false,message=''
+ if(action.startsWith('edu'))return eduAction(action,i,page(),render,notify)
  if(action.startsWith('day')){dayAction(action,param,{render,show,notify});return}
  switch(action){
  case 'widget':loadWidget(symbol);return
  case 'getRate':rateUI(el);return
- case 'demoReset':demo=0;render();return
+ case 'demoReset':resetEd();demo=0;render();return
  case 'repair':repair=i;demo=1;render();return
  case 'demoLab':demo=2;render();return
  case 'demoBuy':invest=i;demo=3;render();return
@@ -4269,8 +4830,8 @@ document.addEventListener('click',e=>{
  case 'menu':el.setAttribute('aria-expanded',String($('nav').classList.toggle('open')));return
  case 'coin':case 'guide':case 'sources':show(...popup(action));return
  case 'quick':$('quickFeedback').textContent=i===2?'¡Exacto! El 10 % de $50.000 son $5.000. Ahora necesitas $55.000.':'Inténtalo otra vez. Suma el 10 % del precio inicial al precio original.';return
- case 'erase':show('¿Borrar los datos de esta versión?',`<p>Se borrarán el año, las tres partidas de bolsa, Mercado diario, los diarios, los borradores y las tesis de Capital 0 en este navegador. No se puede deshacer.</p><div class="actions">${button('Borrar todo','eraseAll','primary','X')}${button('Cancelar','close','outline','')}</div>`);return
- case 'eraseAll':clearDaily();demo=0;region=0;symbol=0;
+ case 'erase':show('¿Borrar los datos de esta versión?',`<p>Se borrarán el año, las tres partidas de bolsa, Mercado diario, los diarios, los borradores, la Academia y las tesis de Capital 0 en este navegador. No se puede deshacer.</p><div class="actions">${button('Borrar todo','eraseAll','primary','X')}${button('Cancelar','close','outline','')}</div>`);return
+ case 'eraseAll':eraseEd();clearDaily();demo=0;region=0;symbol=0;
   l=newLife();markets=[0,1,2].map(newMarket);notes={};drafts={};mode=0;id=0;other=1;tab=0;ticket=null;fromLife=false
   $('modal').close()
   try{localStorage.removeItem(key);notify('Se borraron las partidas y las tesis de esta versión.')}catch{notify('No se pudo acceder al almacenamiento local.')}
@@ -4286,6 +4847,7 @@ document.addEventListener('click',e=>{
   l.stage=l.stage==='pre'?'pay':'finish';top=true;break
  case 'pay':case 'budget':case 'event':
   if(action==='event'&&budget(l).free<0)return
+  if(action==='event'){stamp(0,'T'+(l.q+1)+' · Ahorro mensual de '+money(budget(l).saving)+'.');if(l.q===2)stamp(2,'Julio · Alimentos por '+money(l.plan[1])+' al mes.')}
   l.stage=action;top=true;break
  case 'choose':
   if(!afterEvent(l,i))return
@@ -4294,6 +4856,7 @@ document.addEventListener('click',e=>{
  case 'settle':{
   const next=settle(l)
   if(!next)return notify(l.reason==null?'Selecciona el motivo de tu decisión.':'Revisa el monto y el saldo disponible.')
+  if(!l.q)stamp(1,'T1 · '+next.log[0].name+' · Deuda al cierre de '+money(next.debt)+'.')
   l=next;top=true;break
  }
  case 'next':l.stage=l.q===4?'post':'pay';top=true;break
@@ -4318,7 +4881,7 @@ document.addEventListener('click',e=>{
  case 'confirmAdvance':{
   if(!$('response').value){$('orderError').textContent='Elige una respuesta para tu diario.';return}
   const response=[$('response').value,$('reasoning').value.trim()].filter(Boolean).join(' · ')
-  markets[mode]=advance(currentMarket(),response)
+  markets[mode]=advance(currentMarket(),response);closed(currentMarket())
   tab=0;save();$('modal').close();render()
   show(done(currentMarket())?'Última noticia':'Cierre del mes '+currentMarket().round,reveal(currentMarket()))
   return
@@ -4338,6 +4901,7 @@ document.addEventListener('click',e=>{
   const fact=$('fact').value.trim(),risk=$('risk').value.trim()
   if(!fact||!risk)return notify('Incluye un dato y un riesgo para guardar tu tesis.')
   notes[id]={stance:$('stance').value,expect:$('expect').value,argument:$('caseText').value.trim(),fact,risk};delete drafts[id]
+  stamp(5,'Laboratorio · Tesis guardada para '+companies[id].name+'.')
   message='Tesis guardada para '+companies[id].name;break
  }
  case 'deleteNote':show('¿Borrar esta tesis?',`<p>Se eliminará el análisis guardado de ${companies[id].name}.</p><div class="actions">${button('Borrar tesis','clearNote','primary','X')}${button('Cancelar','close','outline','')}</div>`);return
